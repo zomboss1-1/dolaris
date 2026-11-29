@@ -1,0 +1,160 @@
+subdoc_elastic_defense = {
+  track = infantry
+    name = SUBDOCTRINE_ELASTIC_DEFENSE
+    description = SUBDOCTRINE_ELSTIC_DEFENSE_DESC   # Bindable loc
+    #icon = 
+    available = {
+      has_grand_doctrine = doc_stalwart_defense
+    }
+    visible = yes
+
+    xp_cost = 100
+    xp_type = army
+
+    ai_will_do = { }
+
+    # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+
+    rewards = {
+        {
+            
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+    }
+}
+
+subdoc_defense_in_depth = {
+  track = infantry
+    name = SUBDOCTRINE_DEFENSE_IN_DEPTH
+    description = SUBDOCTRINE_DEFENSE_IN_DEPTH_DESC   # Bindable loc
+    #icon = 
+    available = {
+      has_grand_doctrine = doc_stalwart_defense
+    }
+    visible = yes
+
+    xp_cost = 100
+    xp_type = army
+
+    ai_will_do = { }
+
+    # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+
+    rewards = {
+        {
+            
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+    }
+}
+
+subdoc_mass_assault = {
+  track = infantry
+    name = SUBDOCTRINE_MASS_ASSAULT
+    description = SUBDOCTRINE_MASS_ASSAULT_DESC   # Bindable loc
+    #icon = 
+    available = {
+      has_grand_doctrine = doc_aggressive_assault
+    }
+    visible = yes
+
+    xp_cost = 100
+    xp_type = army
+
+    ai_will_do = { }
+
+    # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+
+    rewards = {
+        {
+            
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+    }
+}
+
+subdoc_infiltration = {
+  track = infantry
+    name = SUBDOCTRINE_INFILTRATION
+    description = SUBDOCTRINE_INFILTRATION_DESC   # Bindable loc
+    #icon = 
+    available = yes
+    visible = yes
+
+    xp_cost = 100
+    xp_type = army
+
+    ai_will_do = { }
+
+    # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+
+    rewards = {
+        {
+            
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+    }
+}
+
+subdoc_combined_arms_coordination = {
+  track = infantry
+    name = SUBDOCTRINE_COMBINED_ARMS_COORDINATION_DEFENSE
+    description = SUBDOCTRINE_COMBINED_ARMS_COORDINATION_DESC   # Bindable loc
+    #icon = 
+    available = yes
+    visible = yes
+
+    xp_cost = 100
+    xp_type = army
+
+    ai_will_do = { }
+
+    # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+
+    rewards = {
+        {
+            
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+    }
+}
