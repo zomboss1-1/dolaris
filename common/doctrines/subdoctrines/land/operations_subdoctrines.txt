@@ -1,0 +1,154 @@
+subdoc_war_of_terror = {
+  track = operations
+    name = SUBDOCTRINE_WAR_OF_TERROR
+    description = SUBDOCTRINE_WAR_OF_TERROR_DESC   # Bindable loc
+    #icon = 
+    available = yes
+    visible = yes
+
+    xp_cost = 100
+    xp_type = army
+
+    ai_will_do = { }
+
+    # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+
+    rewards = {
+        {
+            
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+    }
+}
+
+subdoc_war_of_attrition = {
+  track = operations
+    name = SUBDOCTRINE_WAR_OF_ATTRITION
+    description = SUBDOCTRINE_WAR_OF_ATTRITION_DESC   # Bindable loc
+    #icon = 
+    available = yes
+    visible = yes
+
+    xp_cost = 100
+    xp_type = army
+
+    ai_will_do = { }
+
+    # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+
+    rewards = {
+        {
+            
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+    }
+}
+
+subdoc_rapid_strikes = {
+  track = operations
+    name = SUBDOCTRINE_RAPID_STRIKES
+    description = SUBDOCTRINE_RAPID_STRIKES_DESC   # Bindable loc
+    #icon = 
+    available = yes
+    visible = yes
+
+    xp_cost = 100
+    xp_type = army
+
+    ai_will_do = { }
+
+    # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+
+    rewards = {
+        {
+            
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+    }
+}
+
+subdoc_independant_units = {
+  track = operations
+    name = SUBDOCTRINE_INDEPENDANT_UNITS
+    description = SUBDOCTRINE_INDEPENDANT_UNITS_DESC   # Bindable loc
+    #icon = 
+    available = yes
+    visible = yes
+
+    xp_cost = 100
+    xp_type = army
+
+    ai_will_do = { }
+
+    # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+
+    rewards = {
+        {
+            
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+    }
+}
+
+subdoc_to_the_very_last = {
+  track = operations
+    name = SUBDOCTRINE_TO_THE_VERY_LAST
+    description = SUBDOCTRINE_TO_THE_VERY_LAST_DESC   # Bindable loc
+    #icon = 
+    available = yes
+    visible = yes
+
+    xp_cost = 100
+    xp_type = army
+
+    ai_will_do = { }
+
+    # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+
+    rewards = {
+        {
+            
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+    }
+}
