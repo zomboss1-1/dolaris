@@ -1,0 +1,154 @@
+subdoc_targetted_bombardment = {
+  track = support
+    name = SUBDOCTRINE_TARGETTED_BOMBARDMENT
+    description = SUBDOCTRINE_TARGETTED_BOMBARDMENT_DESC   # Bindable loc
+    #icon = 
+    available = yes
+    visible = yes
+
+    xp_cost = 100
+    xp_type = army
+
+    ai_will_do = { }
+
+    # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+
+    rewards = {
+        {
+            
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+    }
+}
+
+subdoc_overwhelming_barrage = {
+  track = support
+    name = SUBDOCTRINE_OVERWHELMING_BARRGE
+    description = SUBDOCTRINE_OVERWHELMING_BARRAGE_DESC   # Bindable loc
+    #icon = 
+    available = yes
+    visible = yes
+
+    xp_cost = 100
+    xp_type = army
+
+    ai_will_do = { }
+
+    # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+
+    rewards = {
+        {
+            
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+    }
+}
+
+subdoc_engineering_operations = {
+  track = support
+    name = SUBDOCTRINE_ENGINEERING_OPERATIONS
+    description = SUBDOCTRINE_ENGINEERING_OPERATIONS_DESC   # Bindable loc
+    #icon = 
+    available = yes
+    visible = yes
+
+    xp_cost = 100
+    xp_type = army
+
+    ai_will_do = { }
+
+    # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+
+    rewards = {
+        {
+            
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+    }
+}
+
+subdoc_vehicular_infantry_support = {
+  track = support
+    name = SUBDOCTRINE_VEHICULAR_INFANTRY_SUPPORT
+    description = SUBDOCTRINE_VEHICULAR_INFANTRY_SUPPORT_DESC   # Bindable loc
+    #icon = 
+    available = yes
+    visible = yes
+
+    xp_cost = 100
+    xp_type = army
+
+    ai_will_do = { }
+
+    # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+
+    rewards = {
+        {
+            
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+    }
+}
+
+subdoc_independant_vehicle_operationa = {
+  track = support
+    name = SUBDOCTRINE_INDEPENDANT_VEHICLE_OPERATIONS
+    description = SUBDOCTRINE_INDEPENDANT_VEHICLE_OPERATIONS_DESC   # Bindable loc
+    #icon = 
+    available = yes
+    visible = yes
+
+    xp_cost = 100
+    xp_type = army
+
+    ai_will_do = { }
+
+    # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+
+    rewards = {
+        {
+            
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+        {
+            # ACTIVATION EFFECTS - SEE GRAND DOCTRINES DOCUMENTATION
+        }
+    }
+}
