@@ -1,5 +1,5 @@
 subdoc_targetted_bombardment = {
-  track = support
+  track = combat_support
     name = SUBDOCTRINE_TARGETTED_BOMBARDMENT
     description = SUBDOCTRINE_TARGETTED_BOMBARDMENT_DESC   # Bindable loc
     #icon = 
@@ -30,7 +30,7 @@ subdoc_targetted_bombardment = {
 }
 
 subdoc_overwhelming_barrage = {
-  track = support
+  track = combat_support
     name = SUBDOCTRINE_OVERWHELMING_BARRGE
     description = SUBDOCTRINE_OVERWHELMING_BARRAGE_DESC   # Bindable loc
     #icon = 
@@ -61,7 +61,7 @@ subdoc_overwhelming_barrage = {
 }
 
 subdoc_engineering_operations = {
-  track = support
+  track = combat_support
     name = SUBDOCTRINE_ENGINEERING_OPERATIONS
     description = SUBDOCTRINE_ENGINEERING_OPERATIONS_DESC   # Bindable loc
     #icon = 
@@ -92,7 +92,7 @@ subdoc_engineering_operations = {
 }
 
 subdoc_vehicular_infantry_support = {
-  track = support
+  track = combat_support
     name = SUBDOCTRINE_VEHICULAR_INFANTRY_SUPPORT
     description = SUBDOCTRINE_VEHICULAR_INFANTRY_SUPPORT_DESC   # Bindable loc
     #icon = 
@@ -123,7 +123,7 @@ subdoc_vehicular_infantry_support = {
 }
 
 subdoc_independant_vehicle_operationa = {
-  track = support
+  track = combat_support
     name = SUBDOCTRINE_INDEPENDANT_VEHICLE_OPERATIONS
     description = SUBDOCTRINE_INDEPENDANT_VEHICLE_OPERATIONS_DESC   # Bindable loc
     #icon = 
