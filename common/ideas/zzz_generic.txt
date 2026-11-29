@@ -92,8 +92,22 @@ ideas = {
 				neutrality_drift = 0.01
 			}
 		}
-		# RELIGION 1
-		# RELIGION 2
+		gen_tealin = {
+			#picture = 
+			modifier = {
+				war_support = -0.10
+				research_speed = -0.10
+				stability = 0.10
+				monthly_population = 0.10
+				consumer_goods_factor = -0.10
+			}
+		}
+		gen_zaltism = {
+			#picture = 
+			modifier = {
+				
+			}
+		}
 		gen_state_atheism = {
 			#picture = 
 			modifier = {
