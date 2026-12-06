@@ -1,0 +1,38 @@
+add_namespace = news
+
+# BELEJAN CIVIL WAR
+news_event = {
+  id = news.1
+  title = news.1.t
+  desc = news.1.d
+
+  is_triggered_only = yes
+  fire_only_once = yes
+
+  # MONARCHIST OPTION
+  option = {
+    name = news.1.a
+    trigger = {
+      has_government = monarchism
+    }
+  }
+
+  # DEMOCRATIC OPTION
+  option = {
+    name = news.1.b
+    trigger = {
+      has_government = democratic
+    }
+  }
+
+  # AND EVERYONE ELSE NOW
+  option = {
+    name = news.1.c
+    trigger = {
+      NOT = {
+        has_government = democratic
+        has_government = monarchism
+      }
+    }
+  }
+}
