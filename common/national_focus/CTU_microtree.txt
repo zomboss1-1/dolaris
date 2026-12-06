@@ -1,0 +1,77 @@
+focus_tree = {
+  id = CTU_microtree
+  country = {
+    factor = 0
+    modifier = {
+      tag = CTU
+      add = 10
+    }
+  }
+
+  focus = {
+    id = CTU_the_union_crisis
+    x = 0
+    y = 0
+    cost = 2
+
+    completion_reward = {
+      country_event = CTU_temp.1
+    }
+  }
+
+  focus = {
+    id = CTU_prepare_for_the_election
+    x = -2
+    y = 1
+    relative_position_id = CTU_the_union_crisis
+    prerequisite = { focus = CTU_the_union_crisis }
+    cost = 2
+
+    mutually_exclusive = { focus = CTU_the_faliures_of_government }
+
+    completion_reward = {
+      country_event = CTU_temp.2
+    }
+  }
+
+  focus = {
+    id = CTU_one_final_election
+    x = 0
+    y = 1
+    relative_position_id = CTU_prepare_for_the_election
+    prerequisite = { focus = CTU_prepare_for_the_election }
+    cost = 5
+
+    completion_reward = {
+      
+    }
+  }
+
+  focus = {
+    id = CTU_the_faliures_of_government
+    x = 2
+    y = 1
+    relative_position_id = CTU_the_union_crisis
+    prerequisite = { focus = CTU_the_union_crisis }
+    cost = 2
+
+    mutually_exclusive = { focus = CTU_prepare_for_the_election }
+
+    completion_reward = {
+      country_event = CTU_temp.3
+    }
+  }
+
+  focus = {
+    id = CTU_the_takeover
+    x = 0
+    y = 1
+    relative_position_id = CTU_the_faliures_of_government
+    prerequisite = { focus = CTU_the_faliures_of_government }
+    cost = 5
+
+    completion_reward = {
+
+    }
+  }
+}
