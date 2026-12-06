@@ -71,5 +71,11 @@ focus_tree = {
       }
       load_focus_tree = generic_focus
     }
+    hidden_effect = {
+      news_event = {
+        id = news.1
+        days = 3
+      }
+    }
   }
 }
