@@ -1,0 +1,67 @@
+add_namespace = BEL_temp
+
+# MONARCHISM AND BELEJAN
+country_event = {
+  id = BEL_temp.1
+  title = BEL_temp.1.t
+  desc = BEL_temp.1.d
+
+  is_triggered_only = yes
+  fire_only_once = yes
+
+  option = {
+    name = BEL_temp.1.a
+  }
+}
+
+# BELEJAN MONARCHISTS ASK FOR ARNORIAN SUPPORT
+country_event = {
+  id = BEL_temp.2
+  title = BEL_temp.2.t
+  desc = BEL_temp.2.d
+
+  is_triggered_only = yes
+  fire_only_once = yes
+
+  # YES
+  option = {
+    name = BEL_temp.2.a
+    BEL = {
+      country_event = BEL_temp.3
+      set_global_flag = BEL_add_equipment_to_stockpiles_on_war
+    }
+  }
+
+  option = {
+    name = BEL_temp.2.b
+    BEL = {
+      country_event = BEL_temp.4
+    }
+  }
+}
+
+country_event = {
+  id = BEL_temp.3
+  title = BEL_temp.3.t
+  desc = BEL_temp.3.d
+
+  is_triggered_only = yes
+  fire_only_once = yes
+
+  option = {
+    name = BEL_temp.3.a
+  }
+}
+
+country_event = {
+  id = BEL_temp.4
+  title = BEL_temp.4.t
+  desc = BEL_temp.4.d
+
+  is_triggered_only = yes
+  fire_only_once = yes
+
+  option = {
+    name = BEL.4.a
+  }
+}
