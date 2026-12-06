@@ -1,0 +1,75 @@
+focus_tree = {
+  id = belejan_microfocus
+  country = {
+    factor = 0
+    modifier = {
+      tag = BEL
+      add = 10
+    }
+  }
+  default = no
+
+  focus = {
+    id = BEL_a_monarchist_future
+    x = 0
+    y =  0
+    cost = 5
+
+    completion_reward = {
+      add_ideas = gen_monarchist_sentiments
+      country_event = BEL_temp.1
+    }
+  }
+
+  focus = {
+    id = BEL_covert_arnorian_support
+    x = 0
+    y = 1
+    relative_position_id = BEL_a_monarchist_future
+    prerequisite = { focus = BEL_a_monarchist_future }
+    cost = 5
+
+    completion_reward = {
+      ARL = {
+        country_event = BEL_temp.2
+      }
+    }
+  }
+
+  focus = {
+    id = BEL_sabatoge_democratic_loyalists
+    x = 0
+    y = 1
+    relative_position_id = BEL_covert_arnorian_support
+    prerequisite = { focus = BEL_covert_arnorian_support }
+    cost = 5
+
+    completion_reward = {
+      add_popularity = {
+        ideology = monarchism
+        popularity = 15
+      }
+    }
+  }
+
+  focus = {
+    id = BEL_our_time_is_now
+    x = 0
+    y = 1
+    relative_position_id = BEL_sabatoge_democratic_loyalists
+    prerequisite = { focus = BEL_sabatoge_democratic_loyalists }
+    cost = 5
+
+    available = {
+      date > 1907.4.1
+    }
+
+    completion_reward = {
+      start_civil_war = {
+        ideology = democratic
+        size = party_popularity@democratic
+      }
+      load_focus_tree = generic_focus
+    }
+  }
+}
