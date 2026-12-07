@@ -211,7 +211,7 @@ focus_tree = {
 
 	focus = {
 		id = gen_our_state_religion
-		#icon = 
+		icon = GFX_focus_our_state_religion
 		x = 0
 		y = 1
 		relative_position_id = gen_independantly_together
@@ -227,7 +227,7 @@ focus_tree = {
 
 	focus = {
 		id = gen_our_economy
-		#icon = 
+		icon = GFX_focus_our_economy
 		x = 0
 		y = 1
 		relative_position_id = gen_our_state_religion
@@ -259,7 +259,7 @@ focus_tree = {
 
 	focus = {
 		id = gen_adopt_goldism
-		#icon = 
+		icon = GFX_focus_adopt_goldism
 		x = 0
 		y = 1
 		relative_position_id = gen_a_faithful_government
@@ -275,7 +275,7 @@ focus_tree = {
 
 	focus = {
 		id = gen_the_peoples_economy
-		#icon = 
+		icon = GFX_focus_the_peoples_economy
 		x = 0
 		y = 1
 		relative_position_id = gen_adopt_goldism
