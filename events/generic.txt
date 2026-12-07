@@ -2,27 +2,27 @@ add_namespace = generic
 
 country_event = {
 	id = generic.1
-	title = "The Shifting Tides"
+	title = generic.1.t
 	desc = generic.1.d
 
 	is_triggered_only = yes
 
 	option = {
-		name = "We need a King!"
+		name = generic.1.a
 		add_popularity = {
 			ideology = monarchism
 			popularity = 0.05
 		}
 	}
 	option = {
-		name = "We should stay out of this"
+		name = generic.1.b
 		add_popularity = {
 			ideology = neutrality
 			popularity = 0.05
 		}
 	}
 	option = {
-		name = " Democracy is the path to strength!"
+		name = generic.1.c
 		add_popularity = {
 			ideology = democratic
 			popularity = 0.05
@@ -32,13 +32,13 @@ country_event = {
 
 country_event = {
 	id = generic.2
-	title = "Should we limit the power of our monarch?"
+	title = generic.2.t
 	desc = generic.2.d
 
 	is_triggered_only = yes
 
 	option = {
-		name = "The King has absolute power!"
+		name = generic.2.a
 		set_country_leader_ideology = absolute_monarchy
 		add_trait = {
 			ideology = absolute_monarchy
@@ -46,7 +46,7 @@ country_event = {
 		}
 	}
 	option = {
-		name = "Perhaps its wise to limit the Monarchs power..."
+		name = generic.2.b
 		set_country_leader_ideology = constitutional_monarchy
 		add_trait = {
 			ideology = constitutional_monarchy
