@@ -11,6 +11,7 @@ focus_tree = {
 
   focus = {
     id = BEL_a_monarchist_future
+    icon = GFX_focus_a_monarchist_future
     x = 0
     y =  0
     cost = 5
@@ -23,6 +24,7 @@ focus_tree = {
 
   focus = {
     id = BEL_covert_arnorian_support
+    icon = GFX_focus_covert_arnorian_support
     x = 0
     y = 1
     relative_position_id = BEL_a_monarchist_future
@@ -38,6 +40,7 @@ focus_tree = {
 
   focus = {
     id = BEL_sabatoge_democratic_loyalists
+    icon = GFX_focus_sabatoge_democratic_loyalists
     x = 0
     y = 1
     relative_position_id = BEL_covert_arnorian_support
@@ -54,6 +57,7 @@ focus_tree = {
 
   focus = {
     id = BEL_our_time_is_now
+    icon = GFX_focus_our_time_is_now
     x = 0
     y = 1
     relative_position_id = BEL_sabatoge_democratic_loyalists
@@ -70,12 +74,12 @@ focus_tree = {
         size = party_popularity@democratic
       }
       load_focus_tree = generic_focus
-    }
-    hidden_effect = {
-      news_event = {
-        id = news.1
-        days = 3
+      hidden_effect = {
+        news_event = {
+          id = news.1
+          days = 3
       }
+     }
     }
   }
 }

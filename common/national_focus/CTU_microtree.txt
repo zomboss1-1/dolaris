@@ -10,6 +10,7 @@ focus_tree = {
 
   focus = {
     id = CTU_the_union_crisis
+    icon = GFX_focus_the_crisis_of_union
     x = 0
     y = 0
     cost = 2
@@ -21,6 +22,7 @@ focus_tree = {
 
   focus = {
     id = CTU_prepare_for_the_election
+    icon = GFX_focus_prepare_for_the_election
     x = -2
     y = 1
     relative_position_id = CTU_the_union_crisis
@@ -36,6 +38,7 @@ focus_tree = {
 
   focus = {
     id = CTU_one_final_election
+    icon = GFX_focus_one_final_election
     x = 0
     y = 1
     relative_position_id = CTU_prepare_for_the_election
@@ -49,6 +52,7 @@ focus_tree = {
 
   focus = {
     id = CTU_the_faliures_of_government
+    icon = GFX_focus_the_failiures_of_the_government
     x = 2
     y = 1
     relative_position_id = CTU_the_union_crisis
@@ -64,6 +68,7 @@ focus_tree = {
 
   focus = {
     id = CTU_the_takeover
+    icon = GFX_focus_the_takeover
     x = 0
     y = 1
     relative_position_id = CTU_the_faliures_of_government
