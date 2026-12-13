@@ -70,4 +70,32 @@ country_event = {
 # PROTEST ENDS IN VIOLENCE
 country_event = {
 	id = ATL.3
+	title = ATL.3.t
+	desc = ATL.3.d
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = ATL.3.a
+		add_timed_idea = {
+			idea = ATL_rising_anger
+			days = 75
+		}
+		hidden_effect = {
+			country_event = {
+				id = ATL.4
+				days = 15
+			}
+			news_event = {
+				id = news.4
+				days = 3
+			}
+		}
+	}
+}
+
+#MASS STRIKES
+country_event = {
+	id = ATL.4
 }
