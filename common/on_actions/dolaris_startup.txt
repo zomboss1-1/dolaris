@@ -1,0 +1,12 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			ATL = {
+				country_event = {
+					id = ATL.1
+					days = 15
+				}
+			}
+		}
+	}
+}

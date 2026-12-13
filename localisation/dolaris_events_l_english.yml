@@ -50,6 +50,12 @@
  # Arnorian Events
 
  # Atlantian Events
+ ATL.1.t:0 "Minor Economic Slip"
+ ATL.1.d:0 "Earlier today, Economists reported that the Atlantian economy had excperienced a small slip. While they say that there will be no lasting effects from this, politicians, and especially Akilla, worry that this could have adverse effects within the colonies. We can only hope that the recovery will be swift and painless, and that we can hold the faith of our subjects."
+ ATL.1.a:0 "We'll be fine"
+ ATL.2.t:0 "Protests in the Colonies"
+ ATL.2.d:0 "Protests have started breaking out within the colonies mere weeks after the Atlantian economic slip. Unhappy that the stability of their nations entierly rely on us, our subjects are demanding greater freedom and autonomy. We won't give them that, of course, but we have to find some way to resolve the protests quickly."
+ ATL.2.a:0 "The Colonial Police will break it up quickly"
 
  # Belejan Events
  BEL_temp.1.t:0 "Monarchism and Belejan"
@@ -72,3 +78,13 @@
  news.1.a:0 "Glory to our Monarchist bretheren!"
  news.1.b:0 "Let freedom fly!"
  news.1.c:0 "Another unfortunate war..."
+ news.2.t:0 "Atlantian Economy Excperiences Minor Slip"
+ news.2.d:0 "A few days ago, the Atlantian Economic Authority reported that their economy had excperienced a small, though worrying, dip. While the effects of this dip won't leave a lasting impact on the Atlantian economy, there is fears within their government that this could lead to future issues with their already unstable colonial situaiton. Already there is unrest in the colonies, whos entire existance is reliant on the stability of Atlantis."
+ news.2.a:0 "It'll blow over quickly"
+ news.2.b:0 "The fools brought this on themselves"
+ news.2.c:0 "Lets hope this doesn't hurt trade too badly..."
+ news.3.t:0 "Atlantian Colonies Break into Protest"
+ news.3.d:0 "Reports have come through the Atlantian borders, which are icnreasingly becoming more closed off to the outside world, that those living within the colonies are starting to break out in protest after the economic dip a few weeks ago. Dissatisfied with their conditions and angry that they rely on Atlantis fully, they are now seeking more of the freedoms and liberties Atlantis claims to promise. Officials say that the situation will die down shortly, but many aren't so sure."
+ news.3.a:0 "The Colonial Police better act quick"
+ news.3.b:0 "Maybe we can take advantage of this"
+ news.3.c:0 "The balance is teetering..."

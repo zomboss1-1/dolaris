@@ -1,0 +1,73 @@
+add_namespace = ATL
+
+# MINOR ECONOMIC SLIP
+country_event = {
+	id = ATL.1
+	title = ATL.1.t
+	desc = ATL.1.d
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = ATL.1.a
+		add_stability = -0.05
+		add_timed_idea = {
+			idea = ATL_economic_slip
+			days = 30
+		}
+		hidden_effect = {
+			every_country = {
+				limit = {
+					OR = {
+						tag = ATL
+						is_subject_of = ATL
+					}
+				}
+				hidden_effect = {
+					country_event = {
+						id = ATL.2
+						days = 20
+					}
+					news_event = {
+						id = news.2
+						days = 3
+					}
+				}
+			}
+		}
+	}
+}
+
+# PROTESTS START
+country_event = {
+	id = ATL.2
+	title = ATL.2.t
+	desc = ATL.2.d
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = ATL.2.a
+		add_timed_idea = {
+			idea = ATL_protests
+			days = 60
+		}
+		hidden_effect = {
+			country_event = {
+				id = ATL.3
+				days = 15
+			}
+			news_event = {
+				id = news.3
+				days = 3
+			}
+		}
+	}
+}
+
+# PROTEST ENDS IN VIOLENCE
+country_event = {
+	id = ATL.3
+}

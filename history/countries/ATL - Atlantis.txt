@@ -16,9 +16,8 @@ set_autonomy = {
 }
 
 set_technology = {
-
-	early_infantry_weapons = 1
-  basic_infantry_weapons
+	early_infantry_arms = 1
+  basic_infantry_arms = 1
 }
 
 recruit_character = ATL_akilla_pretense

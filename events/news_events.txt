@@ -37,3 +37,101 @@ news_event = {
     }
   }
 }
+
+# BELEJAN ECONOMIC SLIP
+news_event = {
+  id = news.2
+  title = news.2.t
+  desc = news.2.d
+
+  fire_only_once = yes
+  is_triggered_only = yes
+
+  # ATLANTIAN OPTION
+  option = {
+    name = news.2.a
+    trigger = {
+      OR = {
+        tag = ATL
+        is_subject_of = ATL
+        is_ally_with = ATL
+      }
+    }
+  }
+
+  # ARNORIAN OPTION
+  option = {
+    name = news.2.b
+    trigger = {
+      OR = {
+        tag = ATL
+        is_subject_of = ATL
+        is_ally_with = ATL
+      }
+    }
+  }
+
+  # EVERYONE ELSE
+  option = {
+    name = news.2.c
+    trigger = {
+      NOT = {
+        tag = ARL
+        tag = ATL
+        is_subject_of = ARL
+        is_subject_of = ATL
+        is_ally_with = ARL
+        is_ally_with = ATL
+      }
+    }
+  }
+}
+
+# ATLANTIAN COLONIES START PROTESTS
+news_event = {
+  id = news.3
+  title = news.3.t
+  desc = news.3.d
+
+  fire_only_once = yes
+  is_triggered_only = yes
+
+  # ATLANTIAN OPTION
+  option = {
+    name = news.3.a
+    trigger = {
+      OR = {
+        tag = ATL
+        is_subject_of = ATL
+        is_ally_with = ATL
+      }
+    }
+  }
+
+  # ARNORIAN OPTION
+  option = {
+    name = news.3.b
+    trigger = {
+      OR = {
+        tag = ATL
+        is_subject_of = ATL
+        is_ally_with = ATL
+      }
+    }
+  }
+
+  # EVERYONE ELSE
+  option = {
+    name = news.3.c
+    trigger = {
+      NOT = {
+        tag = ARL
+        tag = ATL
+        is_subject_of = ARL
+        is_subject_of = ATL
+        is_ally_with = ARL
+        is_ally_with = ATL
+      }
+    }
+  }
+}
