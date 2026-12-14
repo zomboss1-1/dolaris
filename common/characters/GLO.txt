@@ -1,0 +1,54 @@
+characters = {
+	GLO_glorindian_central_authority = {
+		name = GLO_glorindian_central_authority
+		portraits = {
+      		civilian = {
+       			#large = 
+      		}
+   		}
+    	country_leader = {
+      		ideology = colonial_authority
+      		traits = {  }
+     		desc = GLO_glorindian_central_authority_desc
+    	}
+	}
+	GLO_colonial_police = {
+		name = GLO_colonial_police
+		portraits = {
+      		civilian = {
+       			#large = 
+      		}
+   		}
+    	country_leader = {
+      		ideology = colonial_authority
+      		traits = {  }
+     		desc = GLO_colonial_police_desc
+    	}
+	}
+	GLO_kelce_arility = {
+		name = GLO_colonial_police
+		portraits = {
+      		civilian = {
+       			#large = 
+      		}
+   		}
+    	country_leader = {
+      		ideology = absolute_monarchy
+      		traits = {  }
+     		desc = GLO_kelce_arility_desc
+    	}
+	}
+	# GLO_armillio_hayea = {
+	# 	name = GLO_armillio_hayea
+	# 	portraits = {
+	# 		civilian = {
+	# 			large = 
+	# 		}
+	# 	}
+	# 	country_leader = {
+	# 		ideology = revolutionary_socialism
+	# 		traits = { }
+	# 		desc = GLO_armillio_hayea_desc
+	# 	}
+	# }
+}

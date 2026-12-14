@@ -164,3 +164,25 @@
  gen_expand_navy_yards_desc:0 " "
  gen_undersea_research:0 "Undersea Research"
  gen_undersea_research_desc:0 " "
+
+# BELEJAN FOCUS
+ BEL_a_monarchist_future:0 "A Monarchist Future"
+ BEL_a_monarchist_future_desc:0 " "
+ BEL_covert_arnorian_support:0 "Covert Arnorian Support"
+ BEL_covert_arnorian_support_desc:0 " "
+ BEL_sabatoge_democratic_loyalists:0 "Sabatoge Democratic Loyalists"
+ BEL_sabatoge_democratic_loyalists_desc:0 " "
+ BEL_our_time_is_now:0 "Our Time is Now"
+ BEL_our_time_is_now_desc:0 " "
+
+# CTU FOCUSES
+ CTU_the_union_crisis:0 "The Union Crisis"
+ CTU_the_union_crisis_desc:0 " "
+ CTU_prepare_for_the_election:0 "Prepare for the Election"
+ CTU_prepare_for_the_election_desc:0 " "
+ CTU_one_final_election:0 "One Final Election"
+ CTU_one_final_election_desc:0 " "
+ CTU_the_faliures_of_government:0 "The Faliures of the Government"
+ CTU_the_faliures_of_government_desc:0 " "
+ CTU_the_takeover:0 "The Takeover"
+ CTU_the_takeover_desc:0 " "

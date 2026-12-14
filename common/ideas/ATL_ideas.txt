@@ -2,12 +2,67 @@ ideas = {
   country = {
     ATL_treaty_of_atland = {
       picture = ATL_treaty_of_atland
+      modifier = {
+        consumer_goods_factor = -0.20
+        resource_trade_cost_bonus_per_factory = 1
+        production_speed_buildings_factor = 0.10
+      }
     }
     ATL_intense_corruption = {
       picture = ATL_intense_corruption
+      modifier = {
+        consumer_goods_factor = 0.15
+        political_power_factor = -0.10
+        stability_factor = -0.10
+      }
     }
     ATL_suppression_of_thought = {
       picture = ATL_suppression_of_thought
+      modifier = {
+        drift_defence_factor = 0.10
+        stability_factor = -0.05
+        political_power_factor = -0.05
+      }
+    }
+    ATL_economic_slip = {
+      #picture = 
+      modifier = {
+        consumer_goods_factor = 0.10
+        stability_factor = -0.05
+      }
+    }
+    ATL_protests = {
+      #picture = 
+      modifier = {
+        political_power_factor = -0.10
+        stability_factor = -0.10
+        consumer_goods_factor = 0.10
+      }
+    }
+    ATL_rising_anger = {
+      #picture = 
+      modifier = {
+        political_power_factor = -0.15
+        stability_factor = -0.15
+        consumer_goods_factor = 0.15
+      }
+    }
+    ATL_strikes = {
+      #picture = 
+      modifier = {
+        political_power_factor = -0.20
+        stability_factor = -0.20
+        consumer_goods_factor = 0.30
+        production_speed_buildings_factor = -0.10
+        industrial_capacity_factory = -0.10
+        industrial_capacity_dockyard = -0.10
+      }
+    }
+    ATL_mass_arrests = {
+      #picture = 
+      modifier = {
+        
+      }
     }
   }
 }

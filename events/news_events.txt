@@ -64,9 +64,9 @@ news_event = {
     name = news.2.b
     trigger = {
       OR = {
-        tag = ATL
-        is_subject_of = ATL
-        is_ally_with = ATL
+        tag = ARL
+        is_subject_of = ARL
+        is_ally_with = ARL
       }
     }
   }
@@ -113,9 +113,9 @@ news_event = {
     name = news.3.b
     trigger = {
       OR = {
-        tag = ATL
-        is_subject_of = ATL
-        is_ally_with = ATL
+        tag = ARL
+        is_subject_of = ARL
+        is_ally_with = ARL
       }
     }
   }
@@ -123,6 +123,300 @@ news_event = {
   # EVERYONE ELSE
   option = {
     name = news.3.c
+    trigger = {
+      NOT = {
+        tag = ARL
+        tag = ATL
+        is_subject_of = ARL
+        is_subject_of = ATL
+        is_ally_with = ARL
+        is_ally_with = ATL
+      }
+    }
+  }
+}
+
+# PROTEST ENDS IN VIOLENCE
+news_event = {
+  id = news.4
+  title = news.4.t
+  desc = news.4.d
+
+  is_triggered_only = yes
+  fire_only_once = yes
+
+  # ATLANTIAN OPTION
+  option = {
+    name = news.4.a
+    trigger = {
+      OR = {
+        tag = ATL
+        is_subject_of = ATL
+        is_ally_with = ATL
+      }
+    }
+  }
+
+  # ARNORIAN OPTION
+  option = {
+    name = news.4.b
+    trigger = {
+      OR = {
+        tag = ARL
+        is_subject_of = ARL
+        is_ally_with = ARL
+      }
+    }
+  }
+
+  # EVERYONE ELSE
+  option = {
+    name = news.4.c
+    trigger = {
+      NOT = {
+        tag = ARL
+        tag = ATL
+        is_subject_of = ARL
+        is_subject_of = ATL
+        is_ally_with = ARL
+        is_ally_with = ATL
+      }
+    }
+  }
+}
+
+# ATLANTIAN COLONIES ERUPT IN STRIKES
+news_event = {
+  id = news.5
+  title = news.5.t
+  desc = news.5.d
+
+  is_triggered_only = yes
+  fire_only_once = yes
+
+  # ATLANTIAN OPTION
+  option = {
+    name = news.5.a
+    trigger = {
+      OR = {
+        tag = ATL
+        is_subject_of = ATL
+        is_ally_with = ATL
+      }
+    }
+  }
+
+  # ARNORIAN OPTION
+  option = {
+    name = news.5.b
+    trigger = {
+      OR = {
+        tag = ARL
+        is_subject_of = ARL
+        is_ally_with = ARL
+      }
+    }
+  }
+
+  # EVERYONE ELSE
+  option = {
+    name = news.5.c
+    trigger = {
+      NOT = {
+        tag = ARL
+        tag = ATL
+        is_subject_of = ARL
+        is_subject_of = ATL
+        is_ally_with = ARL
+        is_ally_with = ATL
+      }
+    }
+  }
+}
+
+# ATLANTIAN COLONIAL POLICE CONDUCT MASS ARRESTS
+news_event = {
+  id = news.6
+  title = news.6.t
+  desc = news.6.d
+
+  is_triggered_only = yes
+  fire_only_once = yes
+
+  # ATLANTIAN OPTION
+  option = {
+    name = news.6.a
+    trigger = {
+      OR = {
+        tag = ATL
+        is_subject_of = ATL
+        is_ally_with = ATL
+      }
+    }
+  }
+
+  # ARNORIAN OPTION
+  option = {
+    name = news.6.b
+    trigger = {
+      OR = {
+        tag = ARL
+        is_subject_of = ARL
+        is_ally_with = ARL
+      }
+    }
+  }
+
+  # EVERYONE ELSE
+  option = {
+    name = news.6.c
+    trigger = {
+      NOT = {
+        tag = ARL
+        tag = ATL
+        is_subject_of = ARL
+        is_subject_of = ATL
+        is_ally_with = ARL
+        is_ally_with = ATL
+      }
+    }
+  }
+}
+
+# ATLANTIAN FACTORITES SABATOGED ACROSS THE EMPIRE
+news_event = {
+  id = news.7
+  title = news.7.t
+  desc = news.7.d
+
+  is_triggered_only = yes
+  fire_only_once = yes
+
+  # ATLANTIAN OPTION
+  option = {
+    name = news.7.a
+    trigger = {
+      OR = {
+        tag = ATL
+        is_subject_of = ATL
+        is_ally_with = ATL
+      }
+    }
+  }
+
+  # ARNORIAN OPTION
+  option = {
+    name = news.7.b
+    trigger = {
+      OR = {
+        tag = ARL
+        is_subject_of = ARL
+        is_ally_with = ARL
+      }
+    }
+  }
+
+  # EVERYONE ELSE
+  option = {
+    name = news.7.c
+    trigger = {
+      NOT = {
+        tag = ARL
+        tag = ATL
+        is_subject_of = ARL
+        is_subject_of = ATL
+        is_ally_with = ARL
+        is_ally_with = ATL
+      }
+    }
+  }
+}
+
+# ATLANTIAN COLONIAL AUTHORITY LEADERSHIP KILLED
+news_event = {
+  id = news.8
+  title = news.8.t
+  desc = news.8.d
+
+  is_triggered_only = yes
+  fire_only_once = yes
+
+  # ATLANTIAN OPTION
+  option = {
+    name = news.8.a
+    trigger = {
+      OR = {
+        tag = ATL
+        is_subject_of = ATL
+        is_ally_with = ATL
+      }
+    }
+  }
+
+  # ARNORIAN OPTION
+  option = {
+    name = news.8.b
+    trigger = {
+      OR = {
+        tag = ARL
+        is_subject_of = ARL
+        is_ally_with = ARL
+      }
+    }
+  }
+
+  # EVERYONE ELSE
+  option = {
+    name = news.8.c
+    trigger = {
+      NOT = {
+        tag = ARL
+        tag = ATL
+        is_subject_of = ARL
+        is_subject_of = ATL
+        is_ally_with = ARL
+        is_ally_with = ATL
+      }
+    }
+  }
+}
+
+# ATLANTIAN COLONIAL POLICE AUTHORITY IN CONTROL OF COLONIES
+news_event = {
+  id = news.9
+  title = news.9.t
+  desc = news.9.d
+
+  is_triggered_only = yes
+  fire_only_once = yes
+
+  # ATLANTIAN OPTION
+  option = {
+    name = news.9.a
+    trigger = {
+      OR = {
+        tag = ATL
+        is_subject_of = ATL
+        is_ally_with = ATL
+      }
+    }
+  }
+
+  # ARNORIAN OPTION
+  option = {
+    name = news.9.b
+    trigger = {
+      OR = {
+        tag = ARL
+        is_subject_of = ARL
+        is_ally_with = ARL
+      }
+    }
+  }
+
+  # EVERYONE ELSE
+  option = {
+    name = news.9.c
     trigger = {
       NOT = {
         tag = ARL

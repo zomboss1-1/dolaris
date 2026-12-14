@@ -178,6 +178,9 @@ ideologies = {
       junta = {
         
       }
+      colonial_authority = {
+        
+      }
 		}
 
 		dynamic_faction_names = {
