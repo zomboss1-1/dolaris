@@ -13,6 +13,7 @@ set_technology = {
   basic_infantry_arms = 1
 }
 
+recruit_character = GLO_glorindian_central_authority
 
 set_popularities = {
   monarchism = 30

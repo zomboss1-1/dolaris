@@ -12,7 +12,7 @@ focus_tree = {
   focus = {
     id = BEL_a_monarchist_future
     icon = GFX_focus_a_monarchist_future
-    x = 0
+    x = 3
     y =  0
     cost = 5
 

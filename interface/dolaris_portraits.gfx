@@ -23,4 +23,16 @@ spriteTypes = {
         name = GFX_PFZ_arianda_janda
         texturefile = gfx/interface/portraits/PFZ/Arianda_Janda.png
     }
+    spriteType = {
+        name = GFX_GLO_colonial_police
+        texturefile = gfx/interface/portraits/GLO/GLO_colonial_police.png
+    }
+    spriteType = {
+        name = GFX_GLO_glorindian_central_authority
+        texturefile = gfx/interface/portraits/GLO/glorindian_central_authority.png
+    }
+    spriteType = {
+        name = GFX_GLO_kelce_arility
+        texturefile = gfx/interface/portraits/GLO/GLO_kelce_arility.png
+    }
 }

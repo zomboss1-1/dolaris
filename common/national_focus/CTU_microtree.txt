@@ -11,7 +11,7 @@ focus_tree = {
   focus = {
     id = CTU_the_union_crisis
     icon = GFX_focus_the_crisis_of_union
-    x = 0
+    x = 3
     y = 0
     cost = 2
 

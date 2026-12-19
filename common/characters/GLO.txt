@@ -3,7 +3,7 @@ characters = {
 		name = GLO_glorindian_central_authority
 		portraits = {
       		civilian = {
-       			#large = 
+       			large = GFX_GLO_glorindian_central_authority
       		}
    		}
     	country_leader = {
@@ -16,7 +16,7 @@ characters = {
 		name = GLO_colonial_police
 		portraits = {
       		civilian = {
-       			#large = 
+       			large = GFX_GLO_colonial_police
       		}
    		}
     	country_leader = {
@@ -26,10 +26,10 @@ characters = {
     	}
 	}
 	GLO_kelce_arility = {
-		name = GLO_colonial_police
+		name = GLO_kelce_arility
 		portraits = {
       		civilian = {
-       			#large = 
+       			large = GFX_GLO_kelce_arility
       		}
    		}
     	country_leader = {
