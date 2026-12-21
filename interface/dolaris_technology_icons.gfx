@@ -24,63 +24,63 @@ spriteTypes = {
 		texturefile = gfx/technology/infantry_6.png
 	}
 	spriteType = {
-		name = GFX_mobile_flamethrower
+		name = GFX_mobile_flamethrower_medium
 		texturefile = gfx/technology/flamethrower.png
 	}
 	spriteType = {
-		name = GFX_improved_flamethrower
+		name = GFX_improved_flamethrower_medium
 		texturefile = gfx/technology/flamethrower2.png
 	}
 	spriteType = {
-		name = GFX_infantry_kit_I
+		name = GFX_infantry_kit_I_medium
 		texturefile = gfx/technology/infantry_kit.png
 	}
 	spriteType = {
-		name = GFX_infantry_kit_II
+		name = GFX_infantry_kit_II_medium
 		texturefile = gfx/technology/infantry_kit2.png
 	}
 	spriteType = {
-		name = GFX_infantry_kit_III
+		name = GFX_infantry_kit_III_medium
 		texturefile = gfx/technology/infantry_kit3.png
 	}
 	spriteType = {
-		name = GFX_infantry_kit_IV
+		name = GFX_infantry_kit_IV_medium
 		texturefile = gfx/technology/infantry_kit4.png
 	}
 	spriteType = {
-		name = GFX_small_arms_improvement_I
+		name = GFX_small_arms_improvement_I_medium
 		texturefile = gfx/technology/infantry_weapons.png
 	}
 	spriteType = {
-		name = GFX_small_arms_improvement_II
+		name = GFX_small_arms_improvement_II_medium
 		texturefile = gfx/technology/infantry_weapons2.png
 	}
 	spriteType = {
-		name = GFX_small_arms_improvement_III
+		name = GFX_small_arms_improvements_III_medium
 		texturefile = gfx/technology/infantry_weapons3.png
 	}
 	spriteType = {
-		name = GFX_support_I
+		name = GFX_support_I_medium
 		texturefile = gfx/technology/support_weapons.png
 	}
 	spriteType = {
-		name = GFX_support_II
+		name = GFX_support_II_medium
 		texturefile = gfx/technology/support_weapons2.png
 	}
 	spriteType = {
-		name = GFX_support_III
+		name = GFX_support_III_medium
 		texturefile = gfx/technology/support_weapons3.png
 	}
 	spriteType = {
-		name = GFX_support_IV
+		name = GFX_support_IV_medium
 		texturefile = gfx/technology/support_weapons4.png
 	}
 	spriteType = {
-		name = GFX_support_V
+		name = GFX_support_V_medium
 		texturefile = gfx/technology/support_weapons5.png
 	}
 	spriteType = {
-		name = GFX_support_VI
+		name = GFX_support_VI_medium
 		texturefile = gfx/technology/support_weapons6.png
 	}
 }
