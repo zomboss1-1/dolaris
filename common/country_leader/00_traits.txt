@@ -8484,28 +8484,28 @@ leader_traits = {
 	}
 	mobile_warfare_expert = {
 		sprite = 14
-		new_mobile_warfare_mastery_gain_factor = 0.15
+		doc_aggressive_assault_mastery_gain_factor = 0.15
 		ai_will_do = {
 			factor = 1
 		}
 	}
 	superior_firepower_expert = {
 		sprite = 14
-		superior_firepower_mastery_gain_factor = 0.15
+		doc_aggressive_assault_mastery_gain_factor = 0.15
 		ai_will_do = {
 			factor = 1
 		}
 	}
 	grand_battle_plan_expert = {
 		sprite = 14
-		grand_battleplan_mastery_gain_factor = 0.15
+		doc_careful_strategy_mastery_gain_factor = 0.15
 		ai_will_do = {
 			factor = 1
 		}
 	}
 	mass_assault_expert = {
 		sprite = 14
-		mass_assault_mastery_gain_factor = 0.15
+		doc_stalwart_defense_mastery_gain_factor = 0.15
 		ai_will_do = {
 			factor = 1
 		}
@@ -8587,7 +8587,7 @@ leader_traits = {
 				maximum_speed = 0.10
 			}
 		}
-		new_mobile_warfare_mastery_gain_factor = 0.15
+		doc_aggressive_assault_mastery_gain_factor = 0.15
 		ai_will_do = {
 			factor = 5
 		}
@@ -15404,7 +15404,7 @@ leader_traits = {
 		land_doctrine_cost_factor = -0.1
 		air_doctrine_cost_factor = -0.05
 		naval_doctrine_cost_factor = -0.05
-		mass_assault_mastery_gain_factor = 0.1
+		doc_stalwart_defense_mastery_gain_factor = 0.1
 	}
 	council_theorist_2 = {
 		random = no
@@ -15412,7 +15412,7 @@ leader_traits = {
 		land_doctrine_cost_factor = -0.15
 		air_doctrine_cost_factor = -0.1
 		naval_doctrine_cost_factor = -0.1
-		mass_assault_mastery_gain_factor = 0.15
+		doc_stalwart_defense_mastery_gain_factor = 0.15
 	}
 	council_organization_1 = {
 		random = no

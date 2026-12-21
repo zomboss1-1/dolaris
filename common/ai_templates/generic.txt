@@ -268,9 +268,9 @@ mountaineers_generic = {
 		base = 2
 		modifier = {
 			factor = 0
-			NOT = {
-				has_tech = tech_mountaineers
-			}
+			#NOT = {
+				#has_tech = tech_mountaineers
+			#}
 		}
 	}
 	mountaineers_default = {
@@ -302,9 +302,9 @@ marines_generic = {
 		base = 2
 		modifier = {
 			factor = 0
-			NOT = {
-				has_tech = marines
-			}
+			#NOT = {
+				#has_tech = marines
+			#}
 		}
 	}
 	marine_default = {
@@ -375,9 +375,9 @@ paratrooper_generic = {
 		base = 2
 		modifier = {
 			factor = 0
-			NOT = {
-				has_tech = paratroopers
-			}
+			#NOT = {
+				#has_tech = paratroopers
+			#}
 		}
 	}
 	paratrooper_default = {
@@ -407,9 +407,9 @@ rangers_generic = {
 		base = 2
 		modifier = {
 			factor = 0
-			NOT = {
-				has_tech = rangers_tech
-			}
+			#NOT = {
+				#has_tech = rangers_tech
+			#}
 		}
 	}
 	rangers_default = {

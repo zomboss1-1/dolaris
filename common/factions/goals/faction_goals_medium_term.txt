@@ -109,7 +109,7 @@ faction_goal_marine_corps = {
 						faction_members
 						limit = {
 							OR = {
-								has_tech = marines
+								#has_tech = marines
 								has_tech = amphibious_mechanized_infantry
 								has_tech = amphibious_tank
 								has_tech = amphibious_tank_chassis
@@ -240,7 +240,7 @@ faction_goal_airborne_corps = {
 					operators = {
 						faction_members
 						limit = {
-							has_tech = paratroopers
+							#has_tech = paratroopers
 						}
 					}
 					name = ALL_FACTION_MEMBERS_WITH_PARATROOPERS_TECH
@@ -359,7 +359,7 @@ faction_goal_mountaineer_corps = {
 					operators = {
 						faction_members
 						limit = {
-							has_tech = tech_mountaineers
+							#has_tech = tech_mountaineers
 						}
 					}
 					name = ALL_FACTION_MEMBERS_WITH_MOUNTAINEERS_TECH

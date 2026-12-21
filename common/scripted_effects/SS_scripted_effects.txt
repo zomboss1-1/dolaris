@@ -4,34 +4,34 @@ SS_set_templates = {
 			NOT = {
 				has_country_flag = SS_motorised_division
 			}
-			NOT = {
-				has_tech = mechanised_infantry
-			}
+			#NOT = {
+				#has_tech = mechanised_infantry
+			#}
 		}
 		SS_motorised_division = yes
 	}
-	if = {
-		limit = {
-			NOT = {
-				has_country_flag = SS_mechanised_division_early
-			}
-			has_tech = mechanised_infantry
-		}
-		SS_mechanised_division_early = yes
-	}
-	if = {
-		limit = {
-			NOT = {
-				has_country_flag = SS_mechanised_division_late
-			}
-			AND = {
-				has_tech = mechanised_infantry
-				has_tech = basic_medium_td
-				has_tech = basic_medium_art
-			}
-		}
-		SS_mechanised_division_late = yes
-	}
+	#if = {
+		#limit = {
+			#NOT = {
+				#has_country_flag = SS_mechanised_division_early
+			#}
+			#has_tech = mechanised_infantry
+		#}
+		#SS_mechanised_division_early = yes
+	#}
+	#if = {
+		#limit = {
+			#NOT = {
+				#has_country_flag = SS_mechanised_division_late
+			#}
+			#AND = {
+				#has_tech = mechanised_infantry
+				#has_tech = basic_medium_td
+				#has_tech = basic_medium_art
+			#}
+		#}
+		#SS_mechanised_division_late = yes
+	#}
 	if = {
 		limit = {
 			AND = {
@@ -46,9 +46,9 @@ SS_set_templates = {
 						has_tech = basic_medium_tank_chassis
 					}
 				}
-				NOT = {
-					has_tech = mechanised_infantry
-				}
+				#NOT = {
+					#has_tech = mechanised_infantry
+				#}
 			}
 		}
 		SS_armored_division_early = yes
@@ -65,30 +65,30 @@ SS_set_templates = {
 					has_tech = advanced_medium_tank
 					has_tech = basic_medium_tank_chassis
 				}
-				NOT = {
-					has_tech = mechanised_infantry
-				}
+				#NOT = {
+					#has_tech = mechanised_infantry
+				#}
 			}
 		}
 		SS_armored_division_improved = yes
 	}
-	if = {
-		limit = {
-			AND = {
-				NOT = {
-					has_country_flag = SS_armored_division_late
-				}
-				OR = {
-					has_tech = basic_medium_tank
-					has_tech = improved_medium_tank
-					has_tech = advanced_medium_tank
-					has_tech = basic_medium_tank_chassis
-				}
-				has_tech = mechanised_infantry
-			}
-		}
-		SS_armored_division_late = yes
-	}
+	#if = {
+		#limit = {
+			#AND = {
+				#NOT = {
+					#has_country_flag = SS_armored_division_late
+				#}
+				#OR = {
+					#has_tech = basic_medium_tank
+					#has_tech = improved_medium_tank
+					#has_tech = advanced_medium_tank
+					#has_tech = basic_medium_tank_chassis
+				#}
+				#has_tech = mechanised_infantry
+			#}
+		#}
+		#SS_armored_division_late = yes
+	#}
 }
 SS_motorised_division = {
 	set_country_flag = SS_motorised_division

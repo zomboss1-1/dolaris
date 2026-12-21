@@ -12,6 +12,7 @@ add_ideas = {
 
 set_technology = {
   early_infantry_arms = 1
+  gw_artillery = 1
   basic_infantry_arms = 1
 }
 

@@ -19,7 +19,7 @@ types = {
 			has_dlc = "Gotterdammerung"
 		}
 		visible = {
-			has_tech = paratroopers
+			#has_tech = paratroopers
 		}
 		show_target = {
 			NOT = {
@@ -244,7 +244,7 @@ types = {
 			has_dlc = "Gotterdammerung"
 		}
 		visible = {
-			has_tech = paratroopers
+			#has_tech = paratroopers
 		}
 		show_target = {
 			has_war_with = FROM

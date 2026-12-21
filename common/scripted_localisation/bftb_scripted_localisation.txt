@@ -570,37 +570,37 @@ defined_text = {
 }
 defined_text = {
 	name = GetAvailableVehiclesToPurchase
-	text = {
-		trigger = {
-			FROM = {
-				has_tech = mechanised_infantry
-				NOT = {
-					has_tech = armored_car1
-				}
-			}
-		}
-		localization_key = BUL_purchase_vehicles_mechanized_available
-	}
+	#text = {
+		#trigger = {
+			#FROM = {
+				#has_tech = mechanised_infantry
+				#NOT = {
+					#has_tech = armored_car1
+				#}
+			#}
+		#}
+		#localization_key = BUL_purchase_vehicles_mechanized_available
+	#}
 	text = {
 		trigger = {
 			FROM = {
 				has_tech = armored_car1
-				NOT = {
-					has_tech = mechanised_infantry
-				}
+				#NOT = {
+					#has_tech = mechanised_infantry
+				#}
 			}
 		}
 		localization_key = BUL_purchase_vehicles_armored_car_available
 	}
-	text = {
-		trigger = {
-			FROM = {
-				has_tech = mechanised_infantry
-				has_tech = armored_car1
-			}
-		}
-		localization_key = BUL_purchase_vehicles_everything_available
-	}
+	#text = {
+		#trigger = {
+			#FROM = {
+				#has_tech = mechanised_infantry
+				#has_tech = armored_car1
+			#}
+		#}
+		#localization_key = BUL_purchase_vehicles_everything_available
+	#}
 	text = {
 		localization_key = BUL_purchase_vehicles_only_motorized_available
 	}

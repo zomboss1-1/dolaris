@@ -11,7 +11,7 @@ mountaineers_1 = {
 		categories = { category_mountaineers }
 	}
 	available = {
-		has_tech = tech_mountaineers
+		#has_tech = tech_mountaineers
 	}
 	visible = {
 		has_dlc = "Arms Against Tyranny"
@@ -82,7 +82,7 @@ mountaineers_2 = {
 		categories = { category_mountaineers }
 	}
 	available = {
-		has_tech = tech_mountaineers
+		#has_tech = tech_mountaineers
 	}
 	visible = {
 		has_dlc = "Arms Against Tyranny"
@@ -171,7 +171,7 @@ marines_1 = {
 		categories = { category_marines_and_amphibious }
 	}
 	available = {
-		has_tech = marines
+		#has_tech = marines
 	}
 	visible = {
 		has_dlc = "Arms Against Tyranny"
@@ -252,7 +252,7 @@ marines_2 = {
 		categories = { category_marines_and_amphibious }
 	}
 	available = {
-		has_tech = marines
+		#has_tech = marines
 	}
 	visible = {
 		has_dlc = "Arms Against Tyranny"
@@ -340,7 +340,7 @@ paratroopers_1 = {
 		categories = { category_paratroopers }
 	}
 	available = {
-		has_tech = paratroopers
+		#has_tech = paratroopers
 	}
 	visible = {
 		has_dlc = "Arms Against Tyranny"
@@ -419,7 +419,7 @@ paratroopers_2 = {
 		categories = { category_paratroopers }
 	}
 	available = {
-		has_tech = paratroopers
+		#has_tech = paratroopers
 	}
 	visible = {
 		has_dlc = "Arms Against Tyranny"
@@ -484,7 +484,7 @@ rangers_1 = {
 		categories = { category_rangers }
 	}
 	available = {
-		has_tech = rangers_tech
+		#has_tech = rangers_tech
 	}
 	visible = {
 		has_dlc = "No Compromise, No Surrender"
@@ -575,7 +575,7 @@ rangers_2 = {
 		categories = { category_rangers }
 	}
 	available = {
-		has_tech = rangers_tech
+		#has_tech = rangers_tech
 	}
 	visible = {
 		has_dlc = "No Compromise, No Surrender"
