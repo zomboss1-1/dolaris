@@ -3,11 +3,9 @@ sp_nuclear_reactor = {
 	icon = GFX_sp_nuclear_reactor
 	complexity = sp_complexity.large
 	project_tags = sp_tag_nuclear_power
-	allowed = { }
+	allowed = { always = no }
 	available = {
-		FROM = {
-			has_tech = atomic_research
-		}
+		always = no
 	}
 	resource_cost = {
 		resources = {
@@ -245,12 +243,10 @@ sp_commercial_nuclear_reactor = {
 		}
 	}
 	allowed = {
-		has_dlc = "Gotterdammerung"
+		always = no
 	}
 	available = {
-		FROM = {
-			has_tech = construction4
-		}
+		always = no
 	}
 	project_output = {
 		country_effects = {
@@ -370,9 +366,9 @@ sp_nuclear_engines = {
 	}
 	special_project_parent = { sp_commercial_nuclear_reactor }
 	allowed = {
-		has_dlc = "Gotterdammerung"
+		always = no
 	}
-	available = { }
+	available = { always = no }
 	project_output = {
 		country_effects = { }
 		enable_equipment_modules = { sub_ship_nuclear_engine_1 heavy_ship_nuclear_engine_1 carrier_ship_nuclear_engine_1 }
@@ -397,8 +393,8 @@ sp_nuclear_bomb = {
 		}
 	}
 	special_project_parent = { sp_nuclear_reactor }
-	allowed = { }
-	available = { }
+	allowed = { always = no }
+	available = { always = no }
 	ai_will_do = {
 		base = 1
 		modifier = {
@@ -605,9 +601,9 @@ sp_thermo_nuclear_bomb = {
 	}
 	special_project_parent = { sp_nuclear_bomb }
 	allowed = {
-		has_dlc = "Gotterdammerung"
+		always = no
 	}
-	available = { }
+	available = { always = no }
 	project_output = {
 		country_effects = {
 			custom_effect_tooltip = sp_thermo_nuclear_bomb_tt
@@ -683,9 +679,9 @@ sp_nuclear_warheads = {
 	}
 	special_project_parent = { sp_nuclear_bomb sp_rockets_medium_range_ballistic_missile }
 	allowed = {
-		has_dlc = "Gotterdammerung"
+		always = no
 	}
-	available = { }
+	available = { always = no }
 	project_output = {
 		country_effects = { }
 		enable_equipments = { nuclear_missile_equipment_1 }

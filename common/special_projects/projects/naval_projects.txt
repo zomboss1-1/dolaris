@@ -9,17 +9,7 @@ sp_naval_cruiser_submarine = {
 	allowed = { }
 	special_project_parent = { }
 	available = {
-		FROM = {
-			if = {
-				limit = {
-					has_dlc = "Man the Guns"
-				}
-				has_tech = early_ship_hull_submarine
-			}
-			else = {
-				has_tech = early_submarine
-			}
-		}
+		always = no
 	}
 	breakthrough_cost = {
 		specialization_naval = 1
@@ -138,17 +128,7 @@ sp_naval_fleet_submarine = {
 	complexity = sp_complexity.medium
 	prototype_time = sp_time.prototype.long
 	available = {
-		FROM = {
-			if = {
-				limit = {
-					has_dlc = "Man the Guns"
-				}
-				has_tech = improved_ship_hull_submarine
-			}
-			else = {
-				has_tech = improved_submarine
-			}
-		}
+		always = no
 	}
 	special_project_parent = { sp_naval_cruiser_submarine }
 	resource_cost = {
@@ -282,7 +262,7 @@ sp_naval_nuclear_submarine = {
 	complexity = sp_complexity.insane
 	prototype_time = sp_time.prototype.long
 	allowed = {
-		has_dlc = "Gotterdammerung"
+		always = no
 	}
 	special_project_parent = { sp_naval_fleet_submarine sp_nuclear_engines }
 	available = { }
@@ -436,7 +416,7 @@ sp_naval_rocket_launching_submarine = {
 	complexity = sp_complexity.medium
 	prototype_time = sp_time.prototype.long
 	allowed = {
-		has_dlc = "Gotterdammerung"
+		always = no
 	}
 	special_project_parent = { sp_naval_fleet_submarine sp_rockets_ballistic_missile }
 	available = { }
@@ -585,7 +565,7 @@ sp_naval_nuclear_missile_submarine = {
 	complexity = sp_complexity.large
 	prototype_time = sp_time.prototype.very_long
 	allowed = {
-		has_dlc = "Gotterdammerung"
+		always = no
 	}
 	special_project_parent = { sp_naval_nuclear_submarine sp_naval_rocket_launching_submarine }
 	available = { }
@@ -716,15 +696,10 @@ sp_naval_nuclear_torpedo = {
 	complexity = sp_complexity.large
 	prototype_time = sp_time.prototype.long
 	allowed = {
-		AND = {
-			has_dlc = "Gotterdammerung"
-			has_dlc = "Man the Guns"
-		}
+		always = no
 	}
 	available = {
-		FROM = {
-			has_tech = modern_ship_torpedo_launcher
-		}
+		always = no
 	}
 	special_project_parent = { sp_naval_nuclear_submarine }
 	breakthrough_cost = {
@@ -786,17 +761,7 @@ sp_naval_midget_submarine = {
 	}
 	allowed = { }
 	available = {
-		FROM = {
-			if = {
-				limit = {
-					has_dlc = "Man the Guns"
-				}
-				has_tech = early_ship_hull_submarine
-			}
-			else = {
-				has_tech = early_submarine
-			}
-		}
+		always = no
 	}
 	complexity = sp_complexity.medium
 	prototype_time = sp_time.prototype.short
@@ -962,20 +927,10 @@ sp_naval_aip_engine = {
 		}
 	}
 	allowed = {
-		has_dlc = "Gotterdammerung"
+		always = no
 	}
 	available = {
-		FROM = {
-			if = {
-				limit = {
-					has_dlc = "Man the Guns"
-				}
-				has_tech = basic_ship_hull_submarine
-			}
-			else = {
-				has_tech = basic_submarine
-			}
-		}
+		always = no
 	}
 	breakthrough_cost = {
 		specialization_naval = 2
@@ -1077,20 +1032,10 @@ sp_naval_anechoic_tiles = {
 		}
 	}
 	allowed = {
-		has_dlc = "Gotterdammerung"
+		always = no
 	}
 	available = {
-		FROM = {
-			if = {
-				limit = {
-					has_dlc = "Man the Guns"
-				}
-				has_tech = basic_ship_hull_submarine
-			}
-			else = {
-				has_tech = basic_submarine
-			}
-		}
+		always = no
 	}
 	breakthrough_cost = {
 		specialization_naval = 1
@@ -1187,22 +1132,10 @@ sp_naval_submarine_carrier = {
 		}
 	}
 	allowed = {
-		has_dlc = "No Compromise, No Surrender"
+		always = no
 	}
 	available = {
-		FROM = {
-			if = {
-				limit = {
-					has_dlc = "Man the Guns"
-				}
-				has_tech = basic_ship_hull_carrier
-				has_tech = improved_ship_hull_submarine
-			}
-			else = {
-				has_tech = basic_carrier
-				has_tech = improved_submarine
-			}
-		}
+		always = no
 	}
 	resource_cost = {
 		resources = {
@@ -1299,19 +1232,9 @@ sp_naval_torpedo_cruiser = {
 			factor = 2
 		}
 	}
-	allowed = { }
+	allowed = { always = no }
 	available = {
-		FROM = {
-			if = {
-				limit = {
-					has_dlc = "Man the Guns"
-				}
-				has_tech = early_ship_hull_cruiser
-			}
-			else = {
-				has_tech = early_light_cruiser
-			}
-		}
+		always = no
 	}
 	complexity = sp_complexity.small
 	prototype_time = sp_time.prototype.medium
@@ -1464,19 +1387,9 @@ sp_naval_super_heavy_battleship = {
 			factor = 5
 		}
 	}
-	allowed = { }
+	allowed = { always = no }
 	available = {
-		FROM = {
-			if = {
-				limit = {
-					has_dlc = "Man the Guns"
-				}
-				has_tech = early_ship_hull_heavy
-			}
-			else = {
-				has_tech = early_battleship
-			}
-		}
+		always = no
 	}
 	complexity = sp_complexity.medium
 	prototype_time = sp_time.prototype.medium
@@ -1764,20 +1677,10 @@ sp_naval_modern_battleship = {
 		base = 1
 	}
 	allowed = {
-		has_dlc = "Gotterdammerung"
+		always = no
 	}
 	available = {
-		FROM = {
-			if = {
-				limit = {
-					has_dlc = "Man the Guns"
-				}
-				has_tech = advanced_ship_hull_heavy
-			}
-			else = {
-				has_tech = advanced_battleship
-			}
-		}
+		always = no
 	}
 	complexity = sp_complexity.large
 	prototype_time = sp_time.prototype.long
@@ -2052,20 +1955,10 @@ sp_naval_modern_carrier = {
 		base = 1
 	}
 	allowed = {
-		has_dlc = "Gotterdammerung"
+		always = no
 	}
 	available = {
-		FROM = {
-			if = {
-				limit = {
-					has_dlc = "Man the Guns"
-				}
-				has_tech = advanced_ship_hull_carrier
-			}
-			else = {
-				has_tech = advanced_carrier
-			}
-		}
+		always = no
 	}
 	breakthrough_cost = {
 		specialization_naval = 2
@@ -2335,20 +2228,10 @@ sp_naval_ice_carrier = {
 		base = 1
 	}
 	allowed = {
-		has_dlc = "Gotterdammerung"
+		always = no
 	}
 	available = {
-		FROM = {
-			if = {
-				limit = {
-					has_dlc = "Man the Guns"
-				}
-				has_tech = improved_ship_hull_carrier
-			}
-			else = {
-				has_tech = improved_carrier
-			}
-		}
+		always = no
 	}
 	resource_cost = {
 		resources = {
@@ -2507,15 +2390,10 @@ sp_naval_underway_replenishment = {
 		base = 1
 	}
 	allowed = {
-		has_dlc = "Gotterdammerung"
+		always = no
 	}
 	available = {
-		FROM = {
-			OR = {
-				has_doctrine = new_base_strike
-				has_doctrine = new_fleet_in_being
-			}
-		}
+		always = no
 	}
 	resource_cost = {
 		resources = {
@@ -2596,12 +2474,10 @@ sp_naval_proximity_fuze = {
 		base = 1
 	}
 	allowed = {
-		has_dlc = "Gotterdammerung"
+		always = no
 	}
 	available = {
-		FROM = {
-			has_tech = improved_radio
-		}
+		always = no
 	}
 	resource_cost = {
 		resources = {
@@ -2676,20 +2552,10 @@ sp_naval_support_ships = {
 		base = 1
 	}
 	allowed = {
-		has_dlc = "No Compromise, No Surrender"
+		always = no
 	}
 	available = {
-		FROM = {
-			if = {
-				limit = {
-					has_dlc = "Man the Guns"
-				}
-				has_tech = mtg_transport
-			}
-			else = {
-				has_tech = transport
-			}
-		}
+		always = no
 	}
 	resource_cost = {
 		resources = {
@@ -2824,20 +2690,10 @@ sp_naval_escort_carrier = {
 		base = 1
 	}
 	allowed = {
-		has_dlc = "No Compromise, No Surrender"
+		always = no
 	}
 	available = {
-		FROM = {
-			if = {
-				limit = {
-					has_dlc = "Man the Guns"
-				}
-				has_tech = basic_ship_hull_carrier
-			}
-			else = {
-				has_tech = basic_carrier
-			}
-		}
+		always = no
 	}
 	resource_cost = {
 		resources = {
