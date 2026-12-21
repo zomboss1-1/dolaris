@@ -1,0 +1,15 @@
+characters = {
+	YAK_anatoly_pepelyayev = {
+		name = "Anatoly Pepelyayev"
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Anatoly_Pepelyayev
+			}
+		}
+		country_leader = {
+			ideology = oligarchism
+			expire = "1960.1.1.1"
+			id = -1
+		}
+	}
+}

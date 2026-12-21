@@ -1,0 +1,378 @@
+western_europe = {
+	name = theater_western_europe
+	regions = { 19 5 7 6 18 1 20 42 21 }
+	cancel = {
+		OR = {
+			has_war = no
+		}
+	}
+	ai_will_do = {
+		base = 0
+		modifier = {
+			add = 1
+			capital_scope = {
+				is_on_continent = europe
+			}
+		}
+		modifier = {
+			factor = 0
+			has_war = no
+		}
+	}
+}
+eastern_europe = {
+	name = theater_eastern_europe
+	regions = { 8 38 22 39 37 27 }
+	cancel = {
+		has_war = no
+	}
+	ai_will_do = {
+		base = 0
+		modifier = {
+			add = 1
+			capital_scope = {
+				is_on_continent = europe
+			}
+		}
+		modifier = {
+			factor = 0
+			has_war = no
+		}
+	}
+}
+barbarossa_north = {
+	name = theater_barbarossa_north
+	regions = { 37 9 13 12 46 }
+	cancel = { }
+	ai_will_do = {
+		base = 0
+	}
+}
+barbarossa_center = {
+	name = theater_barbarossa_center
+	regions = { 8 38 39 40 22 14 }
+	cancel = { }
+	ai_will_do = {
+		base = 0
+	}
+}
+barbarossa_south = {
+	name = theater_barbarossa_south
+	regions = { 26 27 30 }
+	cancel = { }
+	ai_will_do = {
+		base = 0
+	}
+}
+north_sea_region = {
+	name = theater_north_sea_region
+	regions = { 16 11 2 3 4 45 44 10 }
+	cancel = {
+		has_war = no
+	}
+	ai_will_do = {
+		base = 0
+		modifier = {
+			factor = 0
+			has_war = no
+		}
+	}
+}
+southern_europe = {
+	name = theater_southern_europe
+	regions = { 23 24 25 21 29 68 }
+	cancel = {
+		has_war = no
+	}
+	ai_will_do = {
+		base = 0
+		modifier = {
+			add = 1
+			capital_scope = {
+				is_on_continent = europe
+			}
+		}
+		modifier = {
+			factor = 0
+			has_war = no
+		}
+	}
+}
+black_sea_region = {
+	name = theater_black_sea_region
+	regions = { 30 26 25 }
+	cancel = {
+		has_war = no
+	}
+	ai_will_do = {
+		base = 0
+		modifier = {
+			factor = 0
+			has_war = no
+		}
+	}
+}
+north_africa_uk = {
+	name = theater_north_africa
+	regions = { 29 48 68 69 100 }
+	cancel = { }
+	ai_will_do = {
+		base = 0
+		modifier = {
+			factor = 0
+			has_war = no
+			date < 1938.1.1
+		}
+	}
+}
+west_africa = {
+	name = theater_west_africa
+	regions = { 62 61 }
+	cancel = {
+		has_war = no
+	}
+	ai_will_do = {
+		base = 0
+		modifier = {
+			add = 1
+			capital_scope = {
+				is_on_continent = africa
+			}
+		}
+		modifier = {
+			factor = 0
+			has_war = no
+		}
+	}
+}
+south_africa = {
+	name = theater_south_africa
+	regions = { 65 }
+	cancel = {
+		has_war = no
+	}
+	ai_will_do = {
+		base = 0
+		modifier = {
+			add = 1
+			capital_scope = {
+				is_on_continent = africa
+			}
+		}
+		modifier = {
+			factor = 0
+			has_war = no
+		}
+	}
+}
+middle_east = {
+	name = middle_east
+	regions = { 28 }
+	cancel = {
+		has_war = no
+	}
+	ai_will_do = {
+		base = 0
+		modifier = {
+			add = 1
+			capital_scope = {
+				is_on_continent = middle_east
+			}
+		}
+		modifier = {
+			add = 1
+			any_enemy_country = {
+				capital_scope = {
+					is_on_continent = middle_east
+				}
+			}
+		}
+		modifier = {
+			factor = 0
+			has_war = no
+		}
+	}
+}
+persia = {
+	name = theater_persia
+	regions = { 28 }
+	cancel = {
+		has_war = no
+	}
+	ai_will_do = {
+		base = 0
+		modifier = {
+			add = 1
+			capital_scope = {
+				is_on_continent = middle_east
+			}
+		}
+		modifier = {
+			factor = 0
+			has_war = no
+		}
+	}
+}
+chinese_coastline = {
+	name = theater_chinese_coastline
+	regions = { 77 76 75 }
+	cancel = {
+		has_war = no
+	}
+	ai_will_do = {
+		base = 0
+		modifier = {
+			add = 2
+		}
+		modifier = {
+			factor = 0
+			has_war = no
+		}
+	}
+}
+south_east_asia = {
+	name = theater_south_east_asia
+	regions = { 72 73 }
+	cancel = {
+		has_war = no
+	}
+	ai_will_do = {
+		base = 0
+		modifier = {
+			factor = 0
+			has_war = no
+		}
+	}
+}
+bengal = {
+	name = theater_bengal
+	regions = { 31 }
+	cancel = {
+		has_war = no
+	}
+	ai_will_do = {
+		base = 0
+		modifier = {
+			factor = 0
+			has_war = no
+		}
+	}
+}
+central_pacific = {
+	name = theater_central_pacific
+	regions = { 95 96 97 94 }
+	cancel = {
+		always = no
+	}
+	ai_will_do = {
+		base = 0
+		modifier = {
+			factor = 0
+			has_war = no
+		}
+	}
+}
+south_pacific = {
+	name = theater_south_pacific
+	regions = { 84 93 83 81 80 75 94 86 }
+	cancel = {
+		has_war = no
+	}
+	ai_will_do = {
+		base = 0
+		modifier = {
+			add = 1
+			OR = {
+				capital_scope = {
+					is_on_continent = asia
+					is_on_continent = australia
+					is_on_continent = north_america
+					is_on_continent = south_america
+				}
+			}
+			has_navy_size = {
+				size > 150
+			}
+		}
+		modifier = {
+			factor = 0
+			has_war = no
+		}
+	}
+}
+japanese_home_islands = {
+	name = theater_japanese_home_islands
+	regions = { 79 90 76 87 94 78 }
+	cancel = {
+		has_war = no
+	}
+	ai_will_do = {
+		base = 0
+		modifier = {
+			factor = 0
+			has_war = no
+		}
+	}
+}
+us_east_coast = {
+	name = theater_us_east_coast
+	regions = { 54 55 }
+	cancel = {
+		has_war = no
+	}
+	ai_will_do = {
+		base = 0
+		modifier = {
+			factor = 0
+			has_war = no
+		}
+	}
+}
+central_america = {
+	name = theater_central_america
+	regions = { 53 52 34 }
+	cancel = {
+		has_war = no
+	}
+	ai_will_do = {
+		base = 0
+		modifier = {
+			factor = 0
+			has_war = no
+		}
+	}
+}
+south_south_america = {
+	name = theater_south_south_america
+	regions = { 35 63 64 }
+	cancel = {
+		has_war = no
+	}
+	ai_will_do = {
+		base = 0
+		modifier = {
+			add = 1
+			OR = {
+				has_war_with = URU
+			}
+		}
+		modifier = {
+			factor = 0
+			has_war = no
+		}
+	}
+}
+brazil = {
+	name = theater_brazil
+	regions = { 61 66 }
+	cancel = {
+		has_war = no
+	}
+	ai_will_do = {
+		base = 0
+		modifier = {
+			factor = 0
+			has_war = no
+		}
+	}
+}

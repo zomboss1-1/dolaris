@@ -1,0 +1,21 @@
+ideas = {
+	country = {
+		PAR_febrerista_land_reform = {
+			allowed = {
+				always = yes
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = gre_agricultural_communes
+			modifier = {
+				democratic_drift = -0.03
+				production_speed_buildings_factor = 0.15
+				local_resources_factor = 0.1
+				consumer_goods_factor = -0.05
+				stability_factor = -0.1
+			}
+		}
+	}
+}

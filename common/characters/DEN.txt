@@ -1,0 +1,133 @@
+characters = {
+	DEN_christian_x = {
+		name = DEN_christian_x
+		portraits = {
+			civilian = {
+				large = GFX_portrait_DEN_christian_x
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { DEN_the_king }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	DEN_aksel_larsen = {
+		instance = {
+			allowed = {
+				has_dlc = "Arms Against Tyranny"
+			}
+			name = DEN_aksel_larsen
+			portraits = {
+				civilian = {
+					large = GFX_portrait_DEN_aksel_larsen
+					small = GFX_portrait_DEN_aksel_larsen_small
+				}
+			}
+			country_leader = {
+				ideology = leninism
+				traits = { DEN_kommunist }
+				expire = "1965.1.1.1"
+				id = -1
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Arms Against Tyranny"
+				}
+			}
+			name = DEN_aksel_larsen
+			portraits = {
+				civilian = {
+					large = GFX_portrait_Aksel_Larsen
+				}
+			}
+			country_leader = {
+				ideology = leninism
+				expire = "1965.1.1.1"
+				id = -1
+			}
+		}
+	}
+	DEN_ebbe_gortz = {
+		instance = {
+			allowed = {
+				has_dlc = "Arms Against Tyranny"
+			}
+			name = DEN_ebbe_gortz
+			portraits = {
+				army = {
+					large = GFX_portrait_DEN_ebbe_gortz
+					small = GFX_portrait_DEN_ebbe_gortz_small
+				}
+			}
+			field_marshal = {
+				traits = { organisational_leader career_officer trait_cautious }
+				skill = 2
+				attack_skill = 1
+				defense_skill = 2
+				planning_skill = 1
+				logistics_skill = 3
+				legacy_id = -1
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Arms Against Tyranny"
+				}
+			}
+			name = DEN_ebbe_gortz
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_army_europe_1"
+				}
+			}
+		}
+	}
+	DEN_aage_vedel = {
+		instance = {
+			allowed = {
+				has_dlc = "Arms Against Tyranny"
+			}
+			name = DEN_aage_vedel
+			portraits = {
+				navy = {
+					large = GFX_portrait_DEN_aage_vedel
+					small = GFX_portrait_DEN_aage_vedel_small
+				}
+			}
+			navy_leader = {
+				traits = { superior_tactician navy_media_personality fleet_protector }
+				skill = 3
+				attack_skill = 2
+				defense_skill = 3
+				maneuvering_skill = 3
+				coordination_skill = 3
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Arms Against Tyranny"
+				}
+			}
+			name = DEN_aage_vedel
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_navy_europe_2"
+				}
+			}
+		}
+	}
+	DEN_ejnar_warum = {
+		name = DEN_ejnar_warum
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_political_advisor_europe_1"
+			}
+		}
+	}
+}

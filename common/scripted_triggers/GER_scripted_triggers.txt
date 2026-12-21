@@ -1,0 +1,27 @@
+GER_is_RKO_state = {
+	OR = {
+		state = 11
+		state = 12
+		state = 13
+	}
+}
+GER_is_RKN_state = {
+	OR = {
+		state = 7
+	}
+}
+GER_is_RKB_state = {
+	OR = {
+		state = 6
+	}
+}
+GER_is_RKH_state = {
+	OR = {
+		state = 9
+	}
+}
+GER_is_GEN_state = {
+	OR = {
+		state = 10
+	}
+}

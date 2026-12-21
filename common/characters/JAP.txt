@@ -1,0 +1,113 @@
+characters = {
+	JAP_akira_muto = {
+		name = JAP_akira_muto
+		portraits = {
+			army = {
+				large = GFX_portrait_JAP_akira_muto
+				small = GFX_portrait_JAP_akira_muto_small
+			}
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = 0
+		}
+	}
+	JAP_otozo_yamada = {
+		name = JAP_otozo_yamada
+		portraits = {
+			army = {
+				large = GFX_portrait_JAP_otozo_yamada
+				small = GFX_portrait_JAP_otozo_yamada_small
+			}
+		}
+		corps_commander = {
+			traits = { career_officer cavalry_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = 0
+		}
+	}
+	JAP_iwane_matsui = {
+		name = JAP_iwane_matsui
+		portraits = {
+			army = {
+				large = GFX_portrait_JAP_iwane_matsui
+				small = GFX_portrait_JAP_iwane_matsui_small
+			}
+		}
+		corps_commander = {
+			traits = { old_guard trait_reckless }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 0
+		}
+	}
+	JAP_isoroku_yamamoto = {
+		name = JAP_isoroku_yamamoto
+		portraits = {
+			navy = {
+				large = GFX_portrait_JAP_isoroku_yamamoto
+				small = GFX_idea_isoroku_yamamoto
+			}
+		}
+		navy_leader = {
+			traits = { bold aviation_enthusiast superior_tactician spotter air_controller flight_deck_manager }
+			skill = 5
+			attack_skill = 5
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 6
+			legacy_id = 0
+			visible = {
+				NOT = {
+					has_country_flag = JAP_yamamoto_shot_down_flag
+				}
+			}
+		}
+	}
+	JAP_kanin_kotohito = {
+		name = JAP_kanin_kotohito
+		portraits = {
+			army = {
+				large = GFX_portrait_JAP_kanin_kotohito
+				small = GFX_portrait_JAP_kanin_kotohito_small
+			}
+		}
+		field_marshal = {
+			traits = { politically_connected JAP_samurai_lineage offensive_doctrine JAP_royal_lineage }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+	JAP_fushimi_hiroyasu = {
+		name = JAP_fushimi_hiroyasu
+		portraits = {
+			army = {
+				small = GFX_idea_fushimi_hiroyasu
+			}
+		}
+	}
+	JAP_osami_nagano = {
+		name = JAP_osami_nagano
+		portraits = {
+			army = {
+				small = GFX_idea_osami_nagano
+			}
+		}
+	}
+}

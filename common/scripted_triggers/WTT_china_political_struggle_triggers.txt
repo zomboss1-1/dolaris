@@ -1,0 +1,8 @@
+WTT_is_ROOT_current_leader_of_china = {
+	custom_trigger_tooltip = {
+		tooltip = is_current_leader_of_china
+		event_target:WTT_current_china_leader = {
+			tag = ROOT
+		}
+	}
+}

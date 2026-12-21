@@ -1,0 +1,84 @@
+characters = {
+	PER_ahmad_khan_nakhjavan = {
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Graveyard of Empires"
+				}
+			}
+			name = PER_ahmad_khan_nakhjavan
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_air_arab_1"
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				has_dlc = "Graveyard of Empires"
+			}
+			name = PER_ahmad_khan_nakhjavan
+			portraits = {
+				army = {
+					small = GFX_portrait_PER_ahmad_khan_nakhjavan_small
+				}
+			}
+		}
+	}
+	PER_ali_razmara = {
+		name = PER_ali_razmara
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_arab_3"
+			}
+		}
+	}
+	PER_ahmad_mira_khosravani = {
+		name = PER_ahmad_mira_khosravani
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_navy_arab_1"
+			}
+		}
+	}
+	PER_ahmad_khan_nakhjaavan = {
+		name = PER_ahmad_khan_nakhjaavan
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_navy_arab_1"
+			}
+		}
+	}
+	PER_abdolreza_afkhami = {
+		name = PER_abdolreza_afkhami
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_arab_3"
+			}
+		}
+	}
+	PER_ali_akbar_deiva = {
+		name = PER_ali_akbar_deiva
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_arab_2"
+			}
+		}
+	}
+	PER_ali_zohayli = {
+		name = PER_ali_zohayli
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_political_advisor_arab_3"
+			}
+		}
+	}
+	PER_ali_khan_mansour = {
+		name = PER_ali_khan_mansour
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_political_advisor_arab_3"
+			}
+		}
+	}
+}

@@ -1,0 +1,300 @@
+characters = {
+	SWE_axel_pehrssonbramstorp = {
+		name = SWE_axel_pehrssonbramstorp
+		portraits = {
+			civilian = {
+				large = GFX_portrait_SWE_axel_pehrsson_bramstorp
+				small = "GFX_portrait_SWE_axel_pehrsson_bramstorp_small"
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			expire = "1965.1.1.1"
+			traits = { SWE_support_party_in_power SWE_rearnament_proponent }
+			id = -1
+		}
+	}
+	SWE_nils_flyg = {
+		name = SWE_nils_flyg
+		portraits = {
+			civilian = {
+				large = GFX_portrait_SWE_nils_flyg
+				small = "GFX_portrait_SWE_nils_flyg_small"
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			expire = "1965.1.1.1"
+			traits = { dislikes_soviet likes_germany anti_stalinist_marxist }
+			id = -1
+		}
+	}
+	SWE_ernst_wigforss = {
+		instance = {
+			allowed = {
+				has_dlc = "Arms Against Tyranny"
+			}
+			name = SWE_ernst_wigforss
+			portraits = {
+				army = {
+					large = "GFX_portrait_SWE_ernst_wigforss"
+					small = "GFX_portrait_SWE_ernst_wigforss_small"
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Arms Against Tyranny"
+				}
+			}
+			name = SWE_ernst_wigforss
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_political_advisor_europe_3"
+				}
+			}
+		}
+	}
+	SWE_erik_af_edholm = {
+		name = SWE_erik_af_edholm
+		portraits = {
+			army = {
+				large = GFX_portrait_SWE_erik_af_edholm
+				small = GFX_portrait_SWE_erik_af_edholm_small
+			}
+		}
+		corps_commander = {
+			traits = { hill_fighter }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 1
+			planning_skill = 4
+			logistics_skill = 4
+			legacy_id = 0
+		}
+	}
+	SWE_exiled_revolutionaries = {
+		name = SWE_exiled_revolutionaries
+		portraits = {
+			army = {
+				small = "GFX_idea_SPR_anarchist_council"
+			}
+		}
+	}
+	SWE_erik_palmstierna = {
+		name = SWE_erik_palmstierna
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_political_advisor_europe_1"
+			}
+		}
+	}
+	SWE_olof_thornell = {
+		name = SWE_olof_thornell
+		portraits = {
+			army = {
+				small = "GFX_portrait_SWE_olof_thornell_small"
+				large = "GFX_portrait_SWE_olof_thornell"
+			}
+		}
+		corps_commander = {
+			traits = { politically_connected old_guard harsh_leader }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 0
+		}
+	}
+	SWE_ivar_holmquist = {
+		name = SWE_ivar_holmquist
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_europe_1"
+			}
+		}
+	}
+	SWE_axel_rappe = {
+		instance = {
+			allowed = {
+				has_dlc = "Arms Against Tyranny"
+			}
+			name = SWE_axel_rappe
+			portraits = {
+				army = {
+					small = "GFX_portrait_SWE_axel_rappe_small"
+					large = "GFX_portrait_SWE_axel_rappe"
+				}
+			}
+			corps_commander = {
+				traits = { politically_connected war_hero engineer_officer }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 2
+				planning_skill = 2
+				logistics_skill = 1
+				legacy_id = 0
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Arms Against Tyranny"
+				}
+			}
+			name = SWE_axel_rappe
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_army_europe_1"
+				}
+			}
+		}
+	}
+	SWE_oscar_nygren = {
+		instance = {
+			allowed = {
+				has_dlc = "Arms Against Tyranny"
+			}
+			name = SWE_oscar_nygren
+			portraits = {
+				army = {
+					small = "GFX_portrait_SWE_oscar_nygren_small"
+					large = "GFX_portrait_SWE_oscar_nygren"
+				}
+			}
+			field_marshal = {
+				traits = { winter_specialist }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 1
+				planning_skill = 1
+				logistics_skill = 2
+				legacy_id = 0
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Arms Against Tyranny"
+				}
+			}
+			name = SWE_oscar_nygren
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_army_europe_3"
+				}
+			}
+		}
+	}
+	SWE_axel_ljungdahl = {
+		instance = {
+			allowed = {
+				has_dlc = "Arms Against Tyranny"
+			}
+			name = SWE_axel_ljungdahl
+			portraits = {
+				army = {
+					small = "GFX_portrait_SWE_axel_ljungdahl_small"
+					large = "GFX_portrait_SWE_axel_ljungdahl"
+				}
+			}
+			corps_commander = {
+				traits = { }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 1
+				planning_skill = 1
+				logistics_skill = 1
+				legacy_id = 0
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Arms Against Tyranny"
+				}
+			}
+			name = SWE_axel_ljungdahl
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_air_europe_2"
+				}
+			}
+		}
+	}
+	SWE_archibald_douglas = {
+		instance = {
+			allowed = {
+				has_dlc = "Arms Against Tyranny"
+			}
+			name = SWE_archibald_douglas
+			portraits = {
+				army = {
+					small = "GFX_portrait_SWE_archibald_douglas_small"
+					large = "GFX_portrait_SWE_archibald_douglas"
+				}
+			}
+			corps_commander = {
+				traits = { cavalry_leader war_hero }
+				skill = 3
+				attack_skill = 2
+				defense_skill = 3
+				planning_skill = 2
+				logistics_skill = 3
+				legacy_id = 0
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Arms Against Tyranny"
+				}
+			}
+			name = SWE_archibald_douglas
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_army_europe_2"
+				}
+			}
+		}
+	}
+	SWE_osten_unden = {
+		instance = {
+			allowed = {
+				has_dlc = "Arms Against Tyranny"
+			}
+			name = SWE_osten_unden
+			portraits = {
+				civilian = {
+					small = "GFX_portrait_SWE_osten_unden"
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Arms Against Tyranny"
+				}
+			}
+			name = SWE_osten_unden
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_political_advisor_europe_2"
+				}
+			}
+		}
+	}
+	SWE_king_gustaf_v = {
+		name = SWE_king_gustaf_v
+		portraits = {
+			civilian = {
+				small = "GFX_idea_SWE_king_gustaf"
+			}
+			army = {
+				large = "GFX_portrait_SWE_king_gustaf_v"
+			}
+		}
+	}
+}

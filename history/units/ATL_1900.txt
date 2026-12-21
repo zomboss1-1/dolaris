@@ -11,7 +11,7 @@ division_template = {
 instant_effect = {
   add_equipment_production = {
      equipment = {
-	      type = infantry_equipment_0
+	      type = early_infantry_arms
 	      creator = "ATL"
   	}
 	  requested_factories = 1

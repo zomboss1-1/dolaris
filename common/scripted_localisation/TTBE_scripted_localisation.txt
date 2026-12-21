@@ -1,0 +1,258 @@
+defined_text = {
+	name = GetRomaniaRelation
+	text = {
+		trigger = {
+			check_variable = {
+				ROM_relation_var > 4.5
+			}
+		}
+		localization_key = ROM_numeral_v
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				ROM_relation_var > 3.5
+			}
+		}
+		localization_key = ROM_numeral_iv
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				ROM_relation_var > 2.5
+			}
+		}
+		localization_key = ROM_numeral_iii
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				ROM_relation_var > 1.5
+			}
+		}
+		localization_key = ROM_numeral_ii
+	}
+	text = {
+		localization_key = ROM_numeral_i
+	}
+}
+defined_text = {
+	name = ROMGetRelationsManagingLoc
+	text = {
+		localization_key = ROM_manage_relations_country
+	}
+}
+defined_text = {
+	name = ROM_get_decreasing_relation_loc
+	text = {
+		trigger = {
+			OR = {
+				AND = {
+					check_variable = {
+						ROM_relation_var > 1.5
+					}
+					check_variable = {
+						ROM_relation_var < 1.7
+					}
+				}
+				AND = {
+					check_variable = {
+						ROM_relation_var > 2.5
+					}
+					check_variable = {
+						ROM_relation_var < 2.7
+					}
+				}
+				AND = {
+					check_variable = {
+						ROM_relation_var > 3.5
+					}
+					check_variable = {
+						ROM_relation_var < 3.7
+					}
+				}
+				AND = {
+					check_variable = {
+						ROM_relation_var > 4.5
+					}
+					check_variable = {
+						ROM_relation_var < 4.7
+					}
+				}
+			}
+		}
+		localization_key = ROM_relation_about_to_decrease_loc
+	}
+	text = {
+		trigger = {
+			has_country_flag = ROM_maintaining_relations_high
+		}
+		localization_key = ROM_reduced_cost_loc
+	}
+	text = {
+		localization_key = empty_key
+	}
+}
+defined_text = {
+	name = ROMGetRelationsBuildingLoc
+	text = {
+		trigger = {
+			has_country_flag = ROM_improving_relations
+		}
+		localization_key = ROM_build_relations_active
+	}
+	text = {
+		localization_key = ROM_build_relations_default
+	}
+}
+defined_text = {
+	name = ROMGetMaxRelationsLoc
+	text = {
+		trigger = {
+			check_variable = {
+				ROM_relation_var > 4.5
+			}
+		}
+		localization_key = empty_key
+	}
+	text = {
+		localization_key = [ROMGetMaxIdea]
+	}
+}
+defined_text = {
+	name = ROMGetCurrIdea
+	text = {
+		trigger = {
+			check_variable = {
+				ROM_relation_var > 4.5
+			}
+		}
+		localization_key = [ROMGetTierV_Idea]
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				ROM_relation_var > 3.5
+			}
+		}
+		localization_key = [ROMGetTierIV_Idea]
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				ROM_relation_var > 2.5
+			}
+		}
+		localization_key = [ROMGetTierIII_Idea]
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				ROM_relation_var > 1.5
+			}
+		}
+		localization_key = [ROMGetTierII_Idea]
+	}
+}
+defined_text = {
+	name = ROMGetTierII_Idea
+}
+defined_text = {
+	name = ROMGetTierIII_Idea
+}
+defined_text = {
+	name = ROMGetTierIV_Idea
+}
+defined_text = {
+	name = ROMGetTierV_Idea
+}
+defined_text = {
+	name = ROMGetMaxIdea
+}
+defined_text = {
+	name = ROM_Get_Default_Arms_Industry_Upgrade_Loc
+	text = {
+		trigger = {
+			has_dynamic_modifier = {
+				modifier = ROM_developed_arms_industry
+			}
+		}
+		localization_key = ROM_developed_arms_industry_dynamic_modifier_tt
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_dynamic_modifier = {
+					modifier = ROM_developing_arms_industry_no_navy
+				}
+				has_dynamic_modifier = {
+					modifier = ROM_developing_arms_industry
+				}
+			}
+		}
+		localization_key = ROM_developing_arms_industry_dynamic_modifier_tt
+	}
+	text = {
+		localization_key = ROM_underdeveloped_arms_industry_dynamic_modifier_tt
+	}
+}
+defined_text = {
+	name = ROM_Get_Upgrade_Point_Arms_Industry_Upgrade_Loc
+	text = {
+		trigger = {
+			has_dynamic_modifier = {
+				modifier = ROM_developed_arms_industry
+			}
+		}
+		localization_key = ROM_developed_arms_industry_dynamic_modifier_tt
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_dynamic_modifier = {
+					modifier = ROM_developing_arms_industry_no_navy
+				}
+				has_dynamic_modifier = {
+					modifier = ROM_developing_arms_industry
+				}
+			}
+		}
+		localization_key = ROM_developing_arms_industry_dynamic_modifier_tt
+	}
+	text = {
+		localization_key = ROM_underdeveloped_arms_industry_dynamic_modifier_tt
+	}
+}
+defined_text = {
+	name = ROM_Get_Navy_Arms_Industry_Upgrade_Loc
+	text = {
+		trigger = {
+			has_dynamic_modifier = {
+				modifier = ROM_developed_arms_industry
+			}
+		}
+		localization_key = ROM_developed_arms_industry_dynamic_modifier_tt
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_dynamic_modifier = {
+					modifier = ROM_developing_arms_industry_no_navy
+				}
+				has_dynamic_modifier = {
+					modifier = ROM_developing_arms_industry
+				}
+			}
+		}
+		localization_key = ROM_developing_arms_industry_dynamic_modifier_tt
+	}
+	text = {
+		localization_key = ROM_underdeveloped_arms_industry_dynamic_modifier_tt
+	}
+}
+defined_text = {
+	name = ROMPOLGetAlliancePicture
+	text = {
+		localization_key = GFX_report_event_generic_polish_machinegunners
+	}
+}

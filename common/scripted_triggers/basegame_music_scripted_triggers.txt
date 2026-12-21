@@ -1,0 +1,6 @@
+ETH_is_horn_of_africa_original_tag = {
+	always = no
+}
+ITA_is_italian_tag_for_music = {
+	always = no
+}

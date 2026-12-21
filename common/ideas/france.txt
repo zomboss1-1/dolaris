@@ -1,0 +1,51 @@
+ideas = {
+	country = {
+		FRA_scw_intervention_republicans_focus = {
+			picture = FRA_scw_intervention_republicans_focus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				NOT = {
+					has_government = fascism
+				}
+			}
+			modifier = {
+				send_volunteer_divisions_required = -0.5
+				send_volunteers_tension = -0.5
+			}
+		}
+		FRA_scw_intervention_nationalists_focus = {
+			picture = FRA_scw_intervention_nationalists_focus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				NOT = {
+					has_government = communism
+				}
+			}
+			modifier = {
+				send_volunteer_divisions_required = -0.5
+				send_volunteers_tension = -0.5
+			}
+		}
+		FRA_factory_strikes = {
+			picture = generic_production_bonus
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				NOT = {
+					has_government = communism
+				}
+			}
+			modifier = {
+				industrial_capacity_factory = -0.9
+				industrial_capacity_dockyard = -0.9
+				stability_factor = -0.1
+				war_support_factor = -0.1
+			}
+		}
+	}
+}

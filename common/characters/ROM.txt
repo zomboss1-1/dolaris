@@ -1,0 +1,173 @@
+characters = {
+	ROM_corneliu_codreanu = {
+		name = ROM_corneliu_codreanu
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_ROM_corneliu_codreanu"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = { ROM_nationalist_symbol }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	ROM_armand_calinescu = {
+		instance = {
+			allowed = {
+				has_dlc = "To The Bitter End"
+			}
+			name = ROM_armand_calinescu
+			portraits = {
+				civilian = {
+					large = "GFX_Portrait_romania_armand_calinescu"
+				}
+				army = {
+					small = "GFX_idea_ROM_armand_calinescu"
+				}
+			}
+			country_leader = {
+				ideology = centrism
+				expire = "1965.1.1.1"
+				id = -1
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "To The Bitter End"
+				}
+			}
+			name = ROM_armand_calinescu
+			portraits = {
+				civilian = {
+					large = "GFX_Portrait_romania_armand_calinescu"
+				}
+				army = {
+					small = "GFX_idea_ROM_armand_calinescu"
+				}
+			}
+			country_leader = {
+				ideology = centrism
+				expire = "1965.1.1.1"
+				id = -1
+			}
+		}
+	}
+	ROM_octavian_goga = {
+		instance = {
+			allowed = {
+				has_dlc = "To The Bitter End"
+			}
+			name = ROM_octavian_goga
+			portraits = {
+				civilian = {
+					large = "GFX_portrait_ROM_octavian_goga"
+				}
+				army = {
+					small = "GFX_idea_ROM_octavian_goga"
+				}
+			}
+			country_leader = {
+				ideology = fascism_ideology
+				traits = { anti_democrat }
+				expire = "1965.1.1.1"
+				id = -1
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "To The Bitter End"
+				}
+			}
+			name = ROM_octavian_goga
+			portraits = {
+				civilian = {
+					large = "GFX_Portrait_romania_octavian_goga"
+				}
+			}
+			country_leader = {
+				ideology = fascism_ideology
+				traits = { anti_democrat }
+				expire = "1965.1.1.1"
+				id = -1
+			}
+		}
+	}
+	ROM_emanoil_ionescu = {
+		name = ROM_emanoil_ionescu
+		portraits = {
+			army = {
+				small = "GFX_idea_ROM_emanoil_ionescu"
+			}
+		}
+	}
+	ROM_ion_antonescu = {
+		instance = {
+			allowed = {
+				has_dlc = "To The Bitter End"
+			}
+			name = ROM_ion_antonescu
+			portraits = {
+				army = {
+					small = "GFX_idea_ROM_ion_antonescu"
+					large = "GFX_portrait_ROM_ion_antonescu"
+				}
+				civilian = {
+					large = "GFX_portrait_ROM_ion_antonescu"
+				}
+			}
+			corps_commander = {
+				traits = { organizer skilled_staffer }
+				skill = 4
+				attack_skill = 4
+				defense_skill = 4
+				planning_skill = 2
+				logistics_skill = 3
+				legacy_id = -1
+				visible = {
+					NOT = {
+						has_government = communism
+						has_country_flag = ROM_antonescu_gang_arrested
+					}
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "To The Bitter End"
+				}
+			}
+			name = ROM_ion_antonescu
+			portraits = {
+				army = {
+					small = "GFX_idea_ROM_ion_antonescu"
+					large = "GFX_Portrait_romania_ion_antonescu"
+				}
+				civilian = {
+					large = "GFX_Portrait_romania_ion_antonescu"
+				}
+			}
+			corps_commander = {
+				traits = { organizer skilled_staffer }
+				skill = 4
+				attack_skill = 4
+				defense_skill = 4
+				planning_skill = 2
+				logistics_skill = 3
+				legacy_id = -1
+			}
+		}
+	}
+	ROM_ermil_gheorghiu = {
+		name = ROM_ermil_gheorghiu
+		portraits = {
+			army = {
+				small = "GFX_idea_ROM_ermil_gheorghiu"
+			}
+		}
+	}
+}

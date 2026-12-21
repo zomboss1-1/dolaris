@@ -1,0 +1,111 @@
+technology_sharing_group = {
+	id = NORDIC_research_tech_sharing
+	name = NORDIC_research_tech_sharing_name
+	desc = us_research_desc
+	picture = GFX_technology_sharing_default
+	research_sharing_per_country_bonus = 0.05
+	available = {
+		NORDIC_basic_joint_trigger = yes
+	}
+}
+technology_sharing_group = {
+	id = continuous_tech_share
+	name = continuous_tech_share_group_name
+	desc = continuous_tech_share_group_desc
+	picture = GFX_technology_sharing_default
+	research_sharing_per_country_bonus = 0.1
+	is_faction_sharing = yes
+	available = {
+		is_in_faction = yes
+	}
+}
+technology_sharing_group = {
+	id = SOV_soviet_academies_of_sciences_joint_program
+	name = SOV_soviet_academies_of_sciences_joint_program_name
+	desc = SOV_soviet_academies_of_sciences_joint_program_desc
+	picture = GFX_technology_sharing_default
+	research_sharing_per_country_bonus = 0.15
+	categories = { industry electronics nuclear rocketry }
+	available = { }
+}
+technology_sharing_group = {
+	id = SOV_imperial_academies_of_sciences_joint_program
+	name = SOV_imperial_academies_of_sciences_joint_program_name
+	desc = SOV_imperial_academies_of_sciences_joint_program_desc
+	picture = GFX_technology_sharing_default
+	research_sharing_per_country_bonus = 0.15
+	categories = { industry electronics nuclear rocketry }
+	available = { }
+}
+technology_sharing_group = {
+	id = ITA_anglo_italian_tech_sharing
+	name = ITA_anglo_italian_tech_sharing_name
+	desc = ITA_anglo_italian_tech_sharing_desc
+	picture = GFX_technology_sharing_default
+	research_sharing_per_country_bonus = 0.15
+	categories = { naval_equipment air_equipment }
+	available = {
+		always = yes
+	}
+}
+technology_sharing_group = {
+	id = ITA_franco_italian_tech_sharing
+	name = ITA_franco_italian_tech_sharing_name
+	desc = ITA_franco_italian_tech_sharing_desc
+	picture = GFX_technology_sharing_default
+	research_sharing_per_country_bonus = 0.15
+	categories = { armor infantry_weapons }
+	available = {
+		always = yes
+	}
+}
+technology_sharing_group = {
+	id = ger_chi_research
+	name = ger_chi_research_name
+	desc = ger_chi_research_desc
+	picture = GFX_technology_sharing_default
+	research_sharing_per_country_bonus = 0.1
+	available = {
+		always = yes
+	}
+}
+technology_sharing_group = {
+	id = ger_mitteleuropa_research
+	name = ger_mitteleuropa_research_name
+	desc = ger_mitteleuropa_research_desc
+	picture = GFX_technology_sharing_default
+	research_sharing_per_country_bonus = 0.1
+	available = {
+		always = yes
+	}
+}
+technology_sharing_group = {
+	id = RAJ_naval_tech_sharing_group
+	name = RAJ_naval_tech_sharing_group_name
+	desc = RAJ_naval_tech_sharing_group_desc
+	picture = GFX_technology_sharing_default
+	research_sharing_per_country_bonus = 0.15
+	available = {
+		always = yes
+	}
+}
+technology_sharing_group = {
+	id = jap_usa_japan_research
+	name = jap_usa_japan_research_name
+	desc = jap_usa_japan_research_desc
+	picture = GFX_technology_sharing_default
+	research_sharing_per_country_bonus = 0.15
+	available = {
+		always = yes
+	}
+}
+technology_sharing_group = {
+	id = CZE_balkan_tech_sharing_group
+	name = CZE_balkan_tech_sharing_group_name
+	desc = CZE_balkan_tech_sharing_group_desc
+	picture = GFX_technology_sharing_default
+	research_sharing_per_country_bonus = 0.15
+	available = {
+		always = yes
+	}
+}

@@ -1,0 +1,556 @@
+characters = {
+	ETH_haile_selassie = {
+		name = ETH_haile_selassie
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ETH_haile_selassie
+				small = GFX_portrait_ETH_haile_selassie_imprisoned_small
+			}
+			army = {
+				large = GFX_portrait_ETH_haile_selassie_field_marshal
+				small = GFX_portrait_ETH_haile_selassie_field_marshal_small
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1.1"
+			traits = { king_of_kings }
+			id = -1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ETH_haile_selassie
+			allowed = { }
+			available = {
+				NOT = {
+					has_character_flag = ETH_imprisoned_flag
+				}
+			}
+			traits = { imprisoned_emperor }
+			visible = {
+				has_character_flag = ETH_imprisoned_flag
+			}
+		}
+	}
+	ETH_haile_selassie_gugsa = {
+		instance = {
+			allowed = {
+				has_dlc = "By Blood Alone"
+			}
+			name = ETH_haile_selassie_gugsa
+			portraits = {
+				civilian = {
+					large = GFX_portrait_ETH_haile_selassie_gugsa
+				}
+				army = {
+					large = GFX_portrait_ETH_haile_selassie_gugsa
+					small = GFX_portrait_ETH_haile_selassie_gugsa_small
+				}
+			}
+			allowed_civil_war = {
+				has_government = fascism
+			}
+			country_leader = {
+				ideology = fascism_ideology
+				expire = "1965.1.1.1"
+				traits = { crowned_adder }
+				id = -1
+			}
+			field_marshal = {
+				traits = { }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 1
+				planning_skill = 1
+				logistics_skill = 1
+				visible = {
+					OR = {
+						has_country_leader = {
+							ruling_only = yes
+							character = ETH_haile_selassie_gugsa
+						}
+					}
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "By Blood Alone"
+				}
+			}
+			name = ETH_haile_selassie_gugsa
+			portraits = {
+				civilian = {
+					large = GFX_Portrait_Africa_Generic_3
+				}
+			}
+			country_leader = {
+				ideology = fascism_ideology
+				expire = "1965.1.1.1"
+				traits = { }
+				id = -1
+			}
+		}
+	}
+	ETH_hailu_tekle_haymanot = {
+		name = ETH_hailu_tekle_haymanot
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ETH_hailu_tekle_haymanot
+			}
+			army = {
+				large = GFX_portrait_ETH_hailu_tekle_haymanot
+				small = GFX_portrait_ETH_hailu_tekle_hayamot_small
+			}
+		}
+		allowed_civil_war = {
+			has_government = fascism
+		}
+		field_marshal = {
+			traits = { hill_fighter }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			visible = {
+				OR = {
+					has_country_leader = {
+						ruling_only = yes
+						character = ETH_hailu_tekle_haymanot
+					}
+				}
+			}
+		}
+	}
+	ETH_abba_jofir = {
+		name = ETH_abba_jofir
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ETH_abba_jofir
+			}
+			army = {
+				small = GFX_portrait_ETH_abba_jofir_small
+			}
+		}
+		allowed_civil_war = {
+			has_government = fascism
+		}
+		field_marshal = {
+			traits = { desert_fox }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+			visible = {
+				OR = {
+					has_country_leader = {
+						ruling_only = yes
+						character = ETH_abba_jofir
+					}
+				}
+			}
+		}
+	}
+	ETH_alemework_beyene = {
+		instance = {
+			allowed = {
+				has_dlc = "By Blood Alone"
+			}
+			name = ETH_alemework_beyene
+			portraits = {
+				civilian = {
+					large = GFX_portrait_ETH_alemework_beyene
+				}
+				army = {
+					small = GFX_portrait_ETH_alemework_beyene_small
+				}
+			}
+			country_leader = {
+				ideology = anarchist_communism
+				expire = "1965.1.1.1"
+				traits = { gallant_doctor }
+				id = -1
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "By Blood Alone"
+				}
+			}
+			name = ETH_alemework_beyene
+			portraits = {
+				civilian = {
+					large = GFX_Portrait_Africa_Generic_1
+				}
+			}
+			country_leader = {
+				ideology = anarchist_communism
+				expire = "1965.1.1.1"
+				traits = { }
+				id = -1
+			}
+		}
+	}
+	ETH_anarchist_council = {
+		name = ETH_anarchist_council
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ETH_anarchist_council
+			}
+		}
+		country_leader = {
+			ideology = anarchist_communism
+			expire = "1965.1.1.1"
+			traits = { anarcho_communist_council }
+			id = -1
+		}
+	}
+	ETH_prov_mil_admin = {
+		name = ETH_prov_mil_admin
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ETH_military_communists
+			}
+		}
+		country_leader = {
+			ideology = stalinism
+			expire = "1965.1.1.1"
+			traits = { revolutionary_council }
+			id = -1
+		}
+	}
+	ETH_ras_imru_haile_selassie = {
+		instance = {
+			allowed = {
+				has_dlc = "By Blood Alone"
+			}
+			allowed_civil_war = {
+				NOT = {
+					has_government = fascism
+				}
+			}
+			name = ETH_ras_imru_haile_selassie
+			portraits = {
+				civilian = {
+					large = GFX_portrait_ETH_ras_imru_haile_selassie
+				}
+				army = {
+					small = GFX_portrait_ETH_ras_imru_haile_selassie_small
+				}
+			}
+			country_leader = {
+				ideology = socialism
+				expire = "1965.1.1.1"
+				traits = { the_red_ras }
+				id = -1
+			}
+			corps_commander = {
+				traits = { infantry_officer }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 2
+				planning_skill = 2
+				logistics_skill = 2
+				legacy_id = 0
+				visible = {
+					NOT = {
+						has_government = fascism
+					}
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "By Blood Alone"
+				}
+			}
+			name = ETH_ras_imru_haile_selassie
+			portraits = {
+				civilian = {
+					large = GFX_Portrait_Arabia_Generic_3
+				}
+				army = {
+					small = GFX_idea_generic_political_advisor_arab_1
+				}
+			}
+			country_leader = {
+				ideology = socialism
+				expire = "1965.1.1.1"
+				traits = { the_red_ras }
+				id = -1
+			}
+		}
+	}
+	ETH_amha_selassie = {
+		name = ETH_amha_selassie
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ETH_amha_selassie
+			}
+		}
+	}
+	ETH_abebe_aregai = {
+		instance = {
+			allowed = {
+				has_dlc = "La Resistance"
+			}
+			name = ETH_abebe_aregai
+			allowed_civil_war = {
+				NOT = {
+					has_government = fascism
+				}
+			}
+			portraits = {
+				army = {
+					large = GFX_portrait_ETH_abebe_aregai
+					small = GFX_portrait_ETH_abebe_aregai_small
+				}
+			}
+			corps_commander = {
+				traits = { trickster }
+				skill = 1
+				attack_skill = 2
+				defense_skill = 1
+				planning_skill = 1
+				logistics_skill = 1
+				legacy_id = -1
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "La Resistance"
+				}
+			}
+			name = ETH_abebe_aregai
+			allowed_civil_war = {
+				NOT = {
+					has_government = fascism
+				}
+			}
+			portraits = {
+				army = {
+					large = GFX_portrait_ETH_abebe_aregai
+					small = GFX_portrait_ETH_abebe_aregai_small
+				}
+			}
+			corps_commander = {
+				traits = { trickster }
+				skill = 1
+				attack_skill = 2
+				defense_skill = 1
+				planning_skill = 1
+				logistics_skill = 1
+				legacy_id = -1
+			}
+		}
+	}
+	ETH_ayalew_birru = {
+		name = ETH_ayalew_birru
+		allowed_civil_war = {
+			has_government = neutrality
+		}
+		portraits = {
+			army = {
+				large = GFX_portrait_ETH_ayalew_birru
+				small = GFX_portrait_ETH_ayalew_birru_small
+			}
+		}
+		corps_commander = {
+			traits = { trait_mountaineer }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = -1
+			visible = {
+				NOT = {
+					has_character_flag = ETH_imprisoned_flag
+				}
+			}
+		}
+	}
+	ETH_abuna_qerellos_iv = {
+		name = ETH_abuna_qerellos_iv
+		allowed_civil_war = {
+			OR = {
+				has_government = neutrality
+				has_government = democratic
+			}
+		}
+		portraits = {
+			army = {
+				small = GFX_portrait_ETH_abuna_qerellos_iv_small
+			}
+		}
+	}
+	ETH_heruy_wolde_selassie = {
+		name = ETH_heruy_wolde_selassie
+		allowed_civil_war = {
+			OR = {
+				has_government = neutrality
+				has_government = democratic
+			}
+		}
+		portraits = {
+			army = {
+				small = GFX_portrait_ETH_heruy_wolde_selassie_small
+			}
+		}
+	}
+	ETH_menen_asfaw = {
+		name = ETH_menen_asfaw
+		allowed_civil_war = {
+			has_government = neutrality
+		}
+		portraits = {
+			army = {
+				small = GFX_portrait_ETH_menen_asfaw_small
+			}
+		}
+	}
+	ETH_abuna_abraham = {
+		name = ETH_abuna_abraham
+		allowed_civil_war = {
+			has_government = fascism
+		}
+		portraits = {
+			army = {
+				small = GFX_portrait_ETH_abuna_abraham_small
+			}
+		}
+	}
+	ETH_amare_makonnen = {
+		name = ETH_amare_makonnen
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ETH_amare_makonnen
+			}
+		}
+		country_leader = {
+			ideology = stalinism
+			expire = "1942.1.1.12"
+			id = -1
+		}
+	}
+	ETH_haile_mariam = {
+		name = ETH_haile_mariam
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ETH_haile_mariam
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = { captain_of_industry }
+			expire = "1942.1.1.12"
+			id = -1
+		}
+	}
+	ETH_haile_abba_mersa = {
+		name = ETH_haile_abba_mersa
+		portraits = {
+			army = {
+				small = GFX_idea_generic_army_arab_3
+			}
+		}
+	}
+	ETH_random_leader_3 = {
+		portraits = {
+			army = {
+				small = GFX_portrait_ETH_generic_female_5_small
+			}
+		}
+		gender = female
+	}
+	ETH_random_leader_5 = {
+		portraits = {
+			army = {
+				small = GFX_portrait_ETH_generic_female_4_small
+			}
+		}
+		gender = female
+	}
+	ETH_random_leader_6 = {
+		portraits = {
+			army = {
+				small = GFX_portrait_ETH_generic_female_2_small
+			}
+		}
+		gender = female
+	}
+	ETH_senedu_gebru = {
+		portraits = {
+			civilian = {
+				small = GFX_portrait_ETH_senedu_gebru_small
+			}
+		}
+		gender = female
+	}
+	ETH_random_general_2 = {
+		portraits = {
+			army = {
+				large = GFX_portrait_ETH_generic_female_1
+				small = GFX_portrait_ETH_generic_female_1_small
+			}
+		}
+		gender = female
+		corps_commander = {
+			traits = { trait_cautious }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+			visible = {
+				has_character_flag = ETH_visible_random_general_flag
+			}
+		}
+	}
+	ETH_random_general_4 = {
+		portraits = {
+			army = {
+				large = GFX_portrait_ETH_generic_female_2
+				small = GFX_portrait_ETH_generic_female_2_small
+			}
+		}
+		gender = female
+		corps_commander = {
+			traits = { trait_cautious }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+			visible = {
+				has_character_flag = ETH_visible_random_general_flag
+			}
+		}
+	}
+	ETH_random_general_6 = {
+		portraits = {
+			army = {
+				large = GFX_portrait_ETH_generic_female_3
+				small = GFX_portrait_ETH_generic_female_3_small
+			}
+		}
+		gender = female
+		corps_commander = {
+			traits = { trickster }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			visible = {
+				has_character_flag = ETH_visible_random_general_flag
+			}
+		}
+	}
+}

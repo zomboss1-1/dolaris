@@ -1,0 +1,37 @@
+ideas = {
+	country = {
+		BOL_toll_of_the_chaco_war = {
+			allowed = {
+				always = yes
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = ENG_the_war_to_end_all_wars
+			modifier = {
+				justify_war_goal_time = 0.3
+				conscription_factor = -0.15
+				war_support_factor = -0.15
+				army_attack_factor = -0.1
+			}
+		}
+		BOL_toll_of_the_chaco_war_2 = {
+			allowed = {
+				always = yes
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = ENG_the_war_to_end_all_wars
+			modifier = {
+				justify_war_goal_time = 0.4
+				conscription_factor = -0.25
+				war_support_factor = -0.2
+				army_attack_factor = -0.1
+				command_power_gain_mult = -0.3
+			}
+		}
+	}
+}

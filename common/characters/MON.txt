@@ -1,0 +1,31 @@
+characters = {
+	MON_anandyn_amar = {
+		name = MON_anandyn_amar
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_mon_anandyn_amar"
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	MON_ulanhu = {
+		name = MON_ulanhu
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_asia_2"
+			}
+		}
+	}
+	MON_olziytrygyn_badrak = {
+		name = MON_olziytrygyn_badrak
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_asia_4"
+			}
+		}
+	}
+}

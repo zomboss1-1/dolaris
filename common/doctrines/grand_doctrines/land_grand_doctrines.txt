@@ -30,7 +30,7 @@ doc_aggressive_assault = {
 		{
 			#Infantry
 			org_loss_when_moving = -0.15
-			initiative = 0.10
+			initiative_factor = 0.10
 
 			effect = {
 				if = {
@@ -48,7 +48,7 @@ doc_aggressive_assault = {
 		}
 		{
 			#Support
-			artillery_attack = 0.10
+			army_artillery_attack_factor = 0.10
 			artillery_organisation = 0.15
 
 			effect = {
@@ -68,7 +68,7 @@ doc_aggressive_assault = {
 		{
 			#Operations
 			planning_speed = 0.10
-			excperience_loss_factor = -0.10
+			experience_loss_factor = -0.10
 						
 			effect = {
 				if = {
@@ -117,7 +117,7 @@ doc_stalwart_defense = {
 		{
 			#Infantry
 			max_dig_in_factor = 0.05
-			org_loss_at_low_factor = 0.05
+			org_loss_at_low_org_factor = 0.05
 			effect = {
 				if = {
 					limit = {
@@ -151,7 +151,7 @@ doc_stalwart_defense = {
 		}
 		{
 			#Operations
-			recon_bonus_while_entrenched = 0.10
+			recon_factor_while_entrenched = 0.10
 			effect = {
 				if = {
 					limit = {

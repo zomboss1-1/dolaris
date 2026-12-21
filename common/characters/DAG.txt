@@ -1,0 +1,15 @@
+characters = {
+	DAG_adil_girey_takhtarov = {
+		name = "Adil-Girey Takhtarov"
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Adil-Girey_Takhtarov
+			}
+		}
+		country_leader = {
+			ideology = stalinism
+			expire = "1950.1.1.1"
+			id = -1
+		}
+	}
+}

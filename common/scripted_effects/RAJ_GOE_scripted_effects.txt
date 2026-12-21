@@ -1,0 +1,2 @@
+bathe_in_hellfire_nuclear = { }
+bathe_in_hellfire_thermonuclear = { }

@@ -1,0 +1,34 @@
+characters = {
+	COS_hugo_montes_ramirez = {
+		name = "Hugo Montés Ramirez"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_south_america_3"
+			}
+		}
+	}
+	COS_oscar_padilla_sellean = {
+		name = "Oscar Padilla Sellean"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_south_america_1"
+			}
+		}
+	}
+	COS_hugo_siedler_mendoza = {
+		name = "Hugo Siedler Mendoza"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_navy_south_america_3"
+			}
+		}
+	}
+	COS_otto_cortes_fernandez = {
+		name = "Otto Cortes Fernandez"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_political_advisor_south_america_3"
+			}
+		}
+	}
+}

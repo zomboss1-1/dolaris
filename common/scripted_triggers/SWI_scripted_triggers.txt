@@ -1,0 +1,5 @@
+SWI_is_country_to_balance = {
+	custom_trigger_tooltip = {
+		tooltip = SWI_country_to_balance_TT
+	}
+}

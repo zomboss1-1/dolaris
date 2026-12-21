@@ -1,0 +1,47 @@
+characters = {
+	MAN_aisin_gioro_puyi = {
+		name = MAN_aisin_gioro_puyi
+		portraits = {
+			civilian = {
+				large = GFX_portrait_MAN_aisin_gioro_puyi
+			}
+			army = {
+				small = GFX_idea_MAN_manchuria_henry_pu_yi
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { warrior_code }
+			expire = "1960.1.1.1"
+			id = -1
+		}
+	}
+	MAN_aisin_gioro_xiqia = {
+		name = MAN_aisin_gioro_xiqia
+		portraits = {
+			army = {
+				large = GFX_portrait_man_aisin_gioro_xiqia
+				small = GFX_idea_MAN_aisin_gioro_xiqia
+			}
+		}
+	}
+	MAN_yoshiko_kawashima = {
+		name = MAN_yoshiko_kawashima
+		portraits = {
+			army = {
+				large = GFX_portrait_man_yoshiko_kawashima
+				small = GFX_idea_MAN_yoshiko_kawashima
+			}
+		}
+		gender = female
+		corps_commander = {
+			traits = { cavalry_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+}

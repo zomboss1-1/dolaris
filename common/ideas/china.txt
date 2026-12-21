@@ -1,0 +1,31 @@
+ideas = {
+	country = {
+		german_advisors = {
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				NOT = {
+					has_government = communism
+				}
+			}
+			removal_cost = -1
+			modifier = {
+				land_doctrine_cost_factor = -0.10
+			}
+		}
+		idea_CHI_central_government_integration_pressure = {
+			picture = ast_classify_aliens
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				autonomy_gain = -2
+			}
+		}
+	}
+}

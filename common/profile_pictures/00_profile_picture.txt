@@ -1,0 +1,29 @@
+profile_pictures = {
+	1 = {
+		icon = GFX_profile_picture_goal_continuous_armor_production
+	}
+	2 = {
+		icon = GFX_profile_picture_goal_continuous_air_production
+	}
+	3 = {
+		icon = GFX_profile_picture_goal_generic_air_bomber
+	}
+	8 = {
+		icon = GFX_profile_picture_goal_generic_air_fighter
+	}
+	72 = {
+		icon = GFX_profile_picture_focus_generic_air_carrier
+	}
+	73 = {
+		icon = GFX_profile_picture_focus_generic_sheep
+	}
+	74 = {
+		icon = GFX_profile_picture_focus_HABSBURG_for_the_glory_of_the_empire
+	}
+	106 = {
+		icon = GFX_profile_picture_focus_generic_nuclear_development
+	}
+	107 = {
+		icon = GFX_profile_picture_focus_generic_phoenix
+	}
+}

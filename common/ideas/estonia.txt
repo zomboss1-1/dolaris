@@ -1,0 +1,71 @@
+ideas = {
+	country = {
+		EST_vaps_idea_1 = {
+			picture = EST_vaps_1
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = no
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = -0.1
+				stability_factor = -0.1
+				mobilization_laws_cost_factor = 0.25
+				fascism_drift = 0.025
+			}
+		}
+		EST_vaps_idea_2 = {
+			picture = EST_vaps_2
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = no
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = -0.2
+				stability_factor = -0.15
+				mobilization_laws_cost_factor = 0.5
+				fascism_drift = 0.05
+				land_doctrine_cost_factor = 0.25
+			}
+		}
+		EST_vaps_idea_3 = {
+			picture = EST_vaps_3
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = no
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = -0.3
+				stability_factor = -0.2
+				mobilization_laws_cost_factor = 0.75
+				fascism_drift = 0.1
+				land_doctrine_cost_factor = 0.5
+			}
+		}
+		EST_vaps_idea_4 = {
+			picture = EST_vaps_4
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = no
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = -0.5
+				stability_factor = -0.4
+				mobilization_laws_cost_factor = 1
+				fascism_drift = 0.2
+				land_doctrine_cost_factor = 0.75
+			}
+		}
+	}
+}

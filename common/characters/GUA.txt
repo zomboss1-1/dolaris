@@ -1,0 +1,10 @@
+characters = {
+	GUA_eduardo_villagran_ariza = {
+		name = "Eduardo Villagran Ariza"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_political_advisor_south_america_1"
+			}
+		}
+	}
+}

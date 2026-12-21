@@ -1,0 +1,261 @@
+characters = {
+	SWI_federal_assembly = {
+		name = SWI_federal_assembly
+		portraits = {
+			civilian = {
+				large = GFX_portrait_SWI_federal_assembly
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	SWI_federal_council = {
+		name = SWI_federal_council
+		portraits = {
+			civilian = {
+				large = GFX_portrait_SWI_federal_council
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	SWI_ernest_beuin = {
+		name = SWI_ernest_beuin
+		portraits = {
+			civilian = {
+				large = GFX_portrait_SWI_ernest_beuin
+			}
+		}
+		country_leader = {
+			ideology = centrism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	SWI_henri_guisan = {
+		name = SWI_henri_guisan
+		portraits = {
+			army = {
+				large = GFX_portrait_SWI_henri_guisan
+				small = GFX_portrait_SWI_henri_guisan_small
+			}
+		}
+		corps_commander = {
+			traits = { winter_specialist }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+		}
+	}
+	SWI_ernst_laur = {
+		instance = {
+			allowed = {
+				has_dlc = "By Blood Alone"
+			}
+			name = SWI_ernst_laur
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_army_europe_1"
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "By Blood Alone"
+				}
+			}
+			name = SWI_ernst_laur
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_army_europe_1"
+				}
+			}
+		}
+	}
+	SWI_etienne_primault = {
+		instance = {
+			allowed = {
+				has_dlc = "By Blood Alone"
+			}
+			name = SWI_etienne_primault
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_air_europe_2"
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "By Blood Alone"
+				}
+			}
+			name = SWI_etienne_primault
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_air_europe_2"
+				}
+			}
+		}
+	}
+	SWI_eugen_bircher = {
+		instance = {
+			allowed = {
+				has_dlc = "By Blood Alone"
+			}
+			name = SWI_eugen_bircher
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_army_europe_2"
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "By Blood Alone"
+				}
+			}
+			name = SWI_eugen_bircher
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_army_europe_2"
+				}
+			}
+		}
+	}
+	SWI_oskar_bider = {
+		instance = {
+			allowed = {
+				has_dlc = "By Blood Alone"
+			}
+			name = SWI_oskar_bider
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_air_europe_1"
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "By Blood Alone"
+				}
+			}
+			name = SWI_oskar_bider
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_air_europe_1"
+				}
+			}
+		}
+	}
+	SWI_albert_meyer = {
+		name = SWI_albert_meyer
+		portraits = {
+			army = {
+				small = "GFX_portrait_SWI_albert_meyer_small"
+				large = "GFX_portrait_SWI_albert_meyer"
+			}
+		}
+	}
+	SWI_eduard_von_steiger = {
+		name = SWI_eduard_von_steiger
+		portraits = {
+			civilian = {
+				small = "GFX_portrait_SWI_eduard_von_steiger_small"
+				large = "GFX_portrait_SWI_eduard_von_steiger"
+			}
+		}
+	}
+	SWI_august_lindt = {
+		name = SWI_august_lindt
+		portraits = {
+			civilian = {
+				small = "GFX_portrait_SWI_august_lindt_small"
+				large = "GFX_portrait_SWI_august_lindt"
+			}
+		}
+	}
+	SWI_enrico_celio = {
+		name = SWI_enrico_celio
+		portraits = {
+			civilian = {
+				small = "GFX_portrait_SWI_enrico_celio_small"
+				large = "GFX_portrait_SWI_enrico_celio"
+			}
+		}
+	}
+	SWI_ernst_nobs = {
+		name = SWI_ernst_nobs
+		portraits = {
+			civilian = {
+				small = "GFX_portrait_SWI_ernst_nobs_small"
+				large = "GFX_portrait_SWI_ernst_nobs"
+			}
+		}
+	}
+	SWI_adolf_brunner = {
+		name = SWI_adolf_brunner
+		portraits = {
+			civilian = {
+				small = "GFX_idea_generic_political_advisor_europe_2"
+			}
+		}
+	}
+	SWI_adolf_furrer = {
+		name = SWI_adolf_furrer
+		portraits = {
+			civilian = {
+				small = "GFX_portrait_SWI_adolf_furrer_small"
+				large = "GFX_portrait_SWI_adolf_furrer"
+			}
+		}
+	}
+	SWI_clara_thalmann = {
+		name = SWI_clara_thalmann
+		portraits = {
+			civilian = {
+				small = "GFX_portrait_IA_clara_thalmann_small"
+				large = "GFX_portrait_IA_clara_thalmann"
+			}
+		}
+	}
+	SWI_ernst_wetter = {
+		instance = {
+			allowed = {
+				has_dlc = "By Blood Alone"
+			}
+			name = SWI_ernst_wetter
+			portraits = {
+				army = {
+					small = "GFX_portrait_SWI_ernst_wetter_small"
+					large = "GFX_portrait_SWI_ernst_wetter"
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "By Blood Alone"
+				}
+			}
+			name = SWI_ernst_wetter
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_political_advisor_europe_3"
+				}
+			}
+		}
+	}
+}

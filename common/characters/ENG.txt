@@ -1,0 +1,258 @@
+characters = {
+	ENG_winston_churchill = {
+		name = ENG_winston_churchill
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ENG_winston_churchill
+			}
+			army = {
+				small = "GFX_idea_ENG_winston_churchill"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { british_bulldog }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	ENG_oswald_mosley = {
+		name = ENG_oswald_mosley
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ENG_oswald_mosley
+			}
+			army = {
+				small = "GFX_idea_ENG_oswald_mosley"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = { champion_of_peace_1 economic_reformer }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	ENG_alan_brooke = {
+		name = ENG_alan_brooke
+		portraits = {
+			army = {
+				small = "GFX_idea_alan_brooke"
+			}
+			army = {
+				large = GFX_portrait_ENG_alan_brooke
+			}
+		}
+		field_marshal = {
+			traits = { career_officer trait_cautious defensive_doctrine }
+			skill = 5
+			attack_skill = 3
+			defense_skill = 5
+			planning_skill = 5
+			logistics_skill = 3
+			legacy_id = 997
+		}
+	}
+	ENG_alan_cunningham = {
+		name = ENG_alan_cunningham
+		portraits = {
+			army = {
+				large = GFX_portrait_ENG_alan_cunningham
+				small = GFX_portrait_ENG_alan_cunningham_small
+			}
+		}
+		corps_commander = {
+			skill = 4
+			attack_skill = 4
+			defense_skill = 1
+			planning_skill = 4
+			logistics_skill = 4
+			legacy_id = 0
+		}
+	}
+	ENG_arthur_percival = {
+		name = ENG_arthur_percival
+		portraits = {
+			army = {
+				large = GFX_portrait_ENG_arthur_percival
+				small = GFX_portrait_ENG_arthur_percival_small
+			}
+		}
+		corps_commander = {
+			traits = { trait_cautious }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = 0
+		}
+	}
+	ENG_oliver_leese = {
+		name = ENG_oliver_leese
+		portraits = {
+			army = {
+				large = GFX_portrait_ENG_oliver_leese
+				small = GFX_portrait_ENG_oliver_leese_small
+			}
+		}
+		corps_commander = {
+			traits = { harsh_leader armor_officer politically_connected }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 4
+			legacy_id = 993
+		}
+	}
+	ENG_archibald_wavell = {
+		name = ENG_archibald_wavell
+		portraits = {
+			army = {
+				small = "GFX_idea_archibald_wavell"
+			}
+			army = {
+				large = GFX_portrait_ENG_archibald_wavell
+			}
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 4
+			legacy_id = 998
+		}
+	}
+	ENG_andrew_cunningham = {
+		name = ENG_andrew_cunningham
+		portraits = {
+			navy = {
+				small = "GFX_idea_andrew_cunningham"
+			}
+			army = {
+				large = GFX_portrait_ENG_andrew_cunningham
+			}
+		}
+		navy_leader = {
+			traits = { gunnery_expert bold navy_career_officer blockade_runner superior_tactician }
+			skill = 5
+			attack_skill = 5
+			defense_skill = 4
+			maneuvering_skill = 3
+			coordination_skill = 4
+			legacy_id = 985
+		}
+	}
+	ENG_algernon_willis = {
+		name = ENG_algernon_willis
+		portraits = {
+			army = {
+				large = GFX_portrait_ENG_algernon_willis
+				small = GFX_portrait_ENG_algernon_willis_small
+			}
+		}
+		navy_leader = {
+			traits = { battleship_adherent spotter }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 2
+			legacy_id = 991
+		}
+	}
+	ENG_arthur_power = {
+		name = ENG_arthur_power
+		portraits = {
+			army = {
+				large = GFX_portrait_ENG_arthur_power
+				small = GFX_portrait_ENG_arthur_power_small
+			}
+		}
+		navy_leader = {
+			traits = { gunnery_expert }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 2
+			legacy_id = 992
+		}
+	}
+	ENG_arthur_harris = {
+		name = ENG_arthur_harris
+		portraits = {
+			army = {
+				small = "GFX_idea_arthur_harris"
+			}
+		}
+	}
+	ENG_edmund_ironside = {
+		name = ENG_edmund_ironside
+		portraits = {
+			army = {
+				small = "GFX_idea_edmund_ironside"
+			}
+		}
+	}
+	ENG_ernle_chatfield = {
+		name = ENG_ernle_chatfield
+		portraits = {
+			army = {
+				small = "GFX_idea_ernle_chatfield"
+			}
+		}
+	}
+	ENG_edward_ellington = {
+		name = ENG_edward_ellington
+		portraits = {
+			army = {
+				small = "GFX_idea_edward_ellington"
+			}
+		}
+	}
+	ENG_ernest_bevin = {
+		name = ENG_ernest_bevin
+		portraits = {
+			army = {
+				small = "GFX_idea_ENG_ernest_bevin"
+			}
+		}
+	}
+	ENG_mary_sophia_allen = {
+		name = ENG_mary_sophia_allen
+		portraits = {
+			army = {
+				small = "GFX_idea_ENG_mary_sophia_allen"
+			}
+		}
+	}
+	ENG_sylvia_pankhurst = {
+		name = ENG_sylvia_pankhurst
+		portraits = {
+			army = {
+				small = "GFX_idea_ENG_sylvia_pankhurst"
+			}
+		}
+		gender = female
+	}
+	ENG_corgis_3 = {
+		name = ENG_corgis_3
+		portraits = {
+			army = {
+				small = "GFX_idea_ENG_corgis_3"
+			}
+		}
+	}
+	ENG_alan_turing = {
+		name = ENG_alan_turing
+		portraits = {
+			army = {
+				small = "GFX_idea_eng_alan_turing"
+			}
+		}
+	}
+}

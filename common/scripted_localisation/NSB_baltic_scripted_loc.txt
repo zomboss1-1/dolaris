@@ -1,0 +1,203 @@
+defined_text = {
+	name = Get_Forest_Focus_Loc
+}
+defined_text = {
+	name = Get_Forest_Focus_desc_Loc
+	text = {
+		localization_key = EST_forest_brothers_desc
+	}
+}
+defined_text = {
+	name = Get_Beyond_Baltic_Focus_Loc
+}
+defined_text = {
+	name = Get_Beyond_Baltic_Focus_desc_Loc
+	text = {
+		localization_key = EST_beyond_the_baltic_desc
+	}
+}
+defined_text = {
+	name = Get_Join_Allies_Focus_Loc
+}
+defined_text = {
+	name = Get_Join_Allies_Focus_desc_Loc
+	text = {
+		localization_key = EST_join_the_allies_desc
+	}
+}
+defined_text = {
+	name = Get_Baltic_Entente_Focus_Loc
+}
+defined_text = {
+	name = Get_Baltic_Entente_Focus_desc_Loc
+	text = {
+		localization_key = EST_formalize_baltic_entente_desc
+	}
+}
+defined_text = {
+	name = Get_Look_North_Focus_Loc
+}
+defined_text = {
+	name = Get_Look_North_Focus_desc_Loc
+	text = {
+		localization_key = EST_look_north_desc
+	}
+}
+defined_text = {
+	name = Get_Threat_Border_Focus_Loc
+}
+defined_text = {
+	name = Get_Threat_Border_Focus_desc_Loc
+	text = {
+		localization_key = EST_threat_on_our_border_desc
+	}
+}
+defined_text = {
+	name = Get_Ready_Resistance_Focus_Loc
+}
+defined_text = {
+	name = Get_Ready_Resistance_Focus_desc_Loc
+	text = {
+		localization_key = EST_prepare_for_the_inevitable_desc
+	}
+}
+defined_text = {
+	name = Get_Underground_Resistance_Focus_Loc
+}
+defined_text = {
+	name = Get_Underground_Resistance_Focus_desc_Loc
+	text = {
+		localization_key = EST_prepare_underground_resistance_desc
+	}
+}
+defined_text = {
+	name = Get_Covert_Resistance_Focus_Loc
+}
+defined_text = {
+	name = Get_Covert_Resistance_Focus_desc_Loc
+	text = {
+		localization_key = EST_prepare_covert_resistance_desc
+	}
+}
+defined_text = {
+	name = Get_Enemy_Pressure_Focus_Loc
+}
+defined_text = {
+	name = Get_Enemy_Pressure_Focus_desc_Loc
+	text = {
+		localization_key = EST_cave_to_enemy_pressure_desc
+	}
+}
+defined_text = {
+	name = GetNaturaResource_BAL
+}
+defined_text = {
+	name = GetExtraction_BAL
+}
+defined_text = {
+	name = GetBelarusClaimStrength
+	text = {
+		trigger = {
+			check_variable = {
+				BALTIC_claims < 0
+			}
+		}
+		localization_key = BALT_belarus_claims_tooltip
+	}
+	text = {
+		localization_key = SOV_belarus_claims_tooltip
+	}
+}
+defined_text = {
+	name = GetLithuanianPowerIdeaAdj
+	text = {
+		localization_key = LIT_Nation_Powers_Presidential
+	}
+}
+defined_text = {
+	name = GetLithuanianLeaderTitle
+	text = {
+		localization_key = president
+	}
+}
+defined_text = {
+	name = GetBalticAxisInvesmentsDesc
+	text = {
+		trigger = {
+			suitable_fascist_major_in_europe = yes
+		}
+		localization_key = BALTIC_axis_investments_desc_fasc_eur
+	}
+	text = {
+		localization_key = BALTIC_axis_investments_desc_fasc_int
+	}
+}
+defined_text = {
+	name = GetBalticAxisInvesmentsAdj
+	text = {
+		trigger = {
+			suitable_fascist_major_in_europe = yes
+		}
+		localization_key = fascism
+	}
+	text = {
+		localization_key = fascism
+	}
+}
+defined_text = {
+	name = GetBalticRenewAlliedTradeDesc
+	text = {
+		localization_key = BALTIC_renew_allied_trade_desc_international
+	}
+}
+defined_text = {
+	name = GetBalticRenewAlliedTradeTitle
+	text = {
+		localization_key = BALTIC_renew_allied_trade_alt
+	}
+}
+defined_text = {
+	name = GetGermanWarEconomicsDesc
+	text = {
+		localization_key = BALTIC_german_war_economics_desc_alt
+	}
+}
+defined_text = {
+	name = GetGermanTankLicencesDesc
+	text = {
+		localization_key = BALTIC_german_tank_licences_desc_alt
+	}
+}
+defined_text = {
+	name = GetGermanBalticIndustryDesc
+	text = {
+		localization_key = BALTIC_german_baltic_industry_desc_alt
+	}
+}
+defined_text = {
+	name = GetRequestGermanSupportDesc
+	text = {
+		localization_key = BALTIC_request_german_support_desc_alt
+	}
+}
+defined_text = {
+	name = GetBritAircraftManufTitle
+	text = {
+		localization_key = BALTIC_british_aircraft_alt
+	}
+}
+defined_text = {
+	name = GetBritAircraftManufDesc
+	text = {
+		localization_key = BALTIC_british_aircraft_desc_alt
+	}
+}
+defined_text = {
+	name = GetExtraBalticTerritories
+	text = {
+		trigger = {
+			has_global_flag = BALTIC_more_than_one_territory
+		}
+		localization_key = BALTIC_events.19.extra
+	}
+}

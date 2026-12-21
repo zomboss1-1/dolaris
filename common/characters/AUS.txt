@@ -1,0 +1,208 @@
+characters = {
+	AUS_arthur_seyss-inquart = {
+		instance = {
+			allowed = {
+				has_dlc = "Gotterdammerung"
+			}
+			name = AUS_arthur_seyss-inquart
+			portraits = {
+				civilian = {
+					large = "GFX_portrait_AUS_arthur_seyss_inquart"
+					small = "GFX_portrait_AUS_arthur_seyss_inquart_small"
+				}
+			}
+			country_leader = {
+				ideology = nazism
+				expire = "1965.1.1.1"
+				id = -1
+				traits = { nazi_sympathizer }
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Gotterdammerung"
+				}
+			}
+			name = AUS_arthur_seyss-inquart
+			portraits = {
+				civilian = {
+					large = GFX_portrait_AUS_arthur_seyss-inquart
+					small = GFX_portrait_AUS_arthur_seyss-inquart_small
+				}
+			}
+			country_leader = {
+				ideology = nazism
+				expire = "1965.1.1.1"
+				id = -1
+			}
+		}
+	}
+	AUS_alfred_klahr = {
+		instance = {
+			allowed = {
+				has_dlc = "Gotterdammerung"
+			}
+			name = AUS_alfred_klahr
+			portraits = {
+				civilian = {
+					large = "GFX_portrait_AUS_alfred_klahr"
+					small = "GFX_portrait_AUS_alfred_klahr_small"
+				}
+			}
+			country_leader = {
+				ideology = marxism
+				expire = "1965.1.1.1"
+				id = -1
+				traits = { marxist_philosopher }
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Gotterdammerung"
+				}
+			}
+			name = AUS_alfred_klahr
+			portraits = {
+				civilian = {
+					large = "GFX_portrait_AUS_alfred_klahr"
+					small = "GFX_portrait_AUS_alfred_klahr_small"
+				}
+			}
+			country_leader = {
+				ideology = marxism
+				expire = "1965.1.1.1"
+				id = -1
+			}
+		}
+	}
+	AUS_ernst_kaltenbrunner = {
+		instance = {
+			allowed = {
+				has_dlc = "La Resistance"
+			}
+			name = AUS_ernst_kaltenbrunner
+			portraits = {
+				civilian = {
+					small = "GFX_portrait_AUS_ernst_kaltenbrunner_small"
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "La Resistance"
+				}
+			}
+			portraits = {
+				civilian = {
+					small = "GFX_portrait_AUS_ernst_kaltenbrunner_small"
+				}
+			}
+		}
+	}
+	AUS_odilo_globocnik = {
+		name = AUS_odilo_globocnik
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_europe_1"
+			}
+		}
+	}
+	AUS_eduard_freiherr = {
+		name = AUS_eduard_freiherr
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_europe_1"
+			}
+		}
+	}
+	AUS_alexander_lohr = {
+		instance = {
+			allowed = {
+				has_dlc = "Gotterdammerung"
+			}
+			name = AUS_alexander_lohr
+			portraits = {
+				army = {
+					small = "GFX_portrait_AUS_alexander_lohr_small"
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Gotterdammerung"
+				}
+			}
+			name = AUS_alexander_lohr
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_air_europe_1"
+				}
+			}
+		}
+	}
+	AUS_otto_schobel = {
+		instance = {
+			allowed = {
+				has_dlc = "Gotterdammerung"
+			}
+			name = AUS_otto_schobel
+			portraits = {
+				army = {
+					small = "GFX_portrait_AUS_otto_schobel_small"
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Gotterdammerung"
+				}
+			}
+			name = AUS_otto_schobel
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_air_europe_2"
+				}
+			}
+		}
+	}
+	AUS_otto_meixner_von_zweienstamm = {
+		name = AUS_otto_meixner_von_zweienstamm
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_europe_3"
+			}
+		}
+	}
+	AUS_eugen_beyer = {
+		instance = {
+			allowed = {
+				has_dlc = "Gotterdammerung"
+			}
+			name = AUS_eugen_beyer
+			portraits = {
+				army = {
+					large = "GFX_portrait_AUS_eugen_beyer"
+					small = "GFX_portrait_AUS_eugen_beyer_small"
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Gotterdammerung"
+				}
+			}
+			name = AUS_eugen_beyer
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_army_europe_5"
+				}
+			}
+		}
+	}
+}

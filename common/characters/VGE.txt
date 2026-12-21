@@ -1,0 +1,15 @@
+characters = {
+	VGE_aleksander_heck = {
+		name = "Alexander Heckman"
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Alexander_Heckman
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			expire = "1950.1.1.1"
+			id = -1
+		}
+	}
+}

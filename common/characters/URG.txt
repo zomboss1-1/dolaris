@@ -1,0 +1,166 @@
+characters = {
+	URG_gabriel_terra = {
+		instance = {
+			allowed = {
+				has_dlc = "Trial of Allegiance"
+			}
+			portraits = {
+				civilian = {
+					large = "GFX_portrait_uruguay_portrait_gabriel_terra"
+				}
+			}
+			country_leader = {
+				ideology = despotism
+				traits = { batllista_traditionalist }
+				expire = "1965.1.1.1"
+				id = -1
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Trial of Allegiance"
+				}
+			}
+			portraits = {
+				civilian = {
+					large = "GFX_portrait_uruguay_portrait_gabriel_terra"
+				}
+			}
+			country_leader = {
+				ideology = despotism
+				expire = "1965.1.1.1"
+				id = -1
+			}
+		}
+	}
+	URG_alfredo_baldomir_ferrari = {
+		instance = {
+			allowed = {
+				has_dlc = "Trial of Allegiance"
+			}
+			portraits = {
+				civilian = {
+					large = GFX_portrait_URG_alfredo_baldomir_ferrari
+				}
+			}
+			country_leader = {
+				ideology = liberalism
+				traits = { pro_allied_politician }
+				expire = "1965.1.1.1"
+				id = -1
+			}
+			corps_commander = {
+				traits = { brilliant_strategist }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 1
+				planning_skill = 1
+				logistics_skill = 1
+				legacy_id = -1
+				visible = {
+					OR = {
+						has_government = democratic
+						has_government = neutrality
+					}
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Trial of Allegiance"
+				}
+			}
+			portraits = {
+				civilian = {
+					large = GFX_portrait_Alfredo_Baldomir_Ferrari
+				}
+			}
+			country_leader = {
+				ideology = liberalism
+				expire = "1965.1.1.1"
+				id = -1
+			}
+		}
+	}
+	URG_ernesto_sanchez_elizondo = {
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_political_advisor_south_america_2"
+			}
+		}
+	}
+	URG_a_martin_de_la_flores = {
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_south_america_2"
+			}
+		}
+	}
+	URG_hector_lopez_camara = {
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_south_america_2"
+			}
+		}
+	}
+	URG_enrico_amancias_rodriguez = {
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_south_america_3"
+			}
+		}
+	}
+	URG_eleazar_diaz_caminate = {
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_south_america_1"
+			}
+		}
+	}
+	URG_alfredo_baldomir = {
+		instance = {
+			allowed = {
+				has_dlc = "Trial of Allegiance"
+			}
+			portraits = {
+				civilian = {
+					small = "GFX_portrait_URG_alfredo_baldomir_ferrari_small"
+				}
+				army = {
+					small = "GFX_portrait_URG_alfredo_baldomir_ferrari_small"
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Trial of Allegiance"
+				}
+			}
+			portraits = {
+				civilian = {
+					small = "GFX_idea_generic_political_advisor_south_america_2"
+				}
+				army = {
+					small = "GFX_idea_generic_political_advisor_south_america_2"
+				}
+			}
+		}
+	}
+	URG_horacio_arredondo = {
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_political_advisor_south_america_1"
+			}
+		}
+	}
+	URG_emilio_frugoni = {
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_political_advisor_south_america_2"
+			}
+		}
+	}
+}

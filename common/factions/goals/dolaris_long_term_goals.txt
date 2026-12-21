@@ -5,7 +5,7 @@ victory_over_atlantis_goal = {
 	category = long_term
 
 	allowed = {
-		has_government = monarchism
+		has_government = fascism
 	}
 
 	completed = {

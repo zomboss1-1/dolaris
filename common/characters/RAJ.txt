@@ -1,0 +1,101 @@
+characters = {
+	RAJ_mahatma_mohandas_gandhi = {
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Graveyard of Empires"
+				}
+			}
+			name = RAJ_mahatma_mohandas_gandhi
+			portraits = {
+				army = {
+					small = "GFX_idea_RAJ_mahatma_mohandas_gandhi"
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				has_dlc = "Graveyard of Empires"
+			}
+			name = RAJ_mahatma_mohandas_gandhi
+			portraits = {
+				civilian = {
+					small = GFX_portrait_RAJ_mohandas_gandi_small
+					large = GFX_portrait_RAJ_mohandas_gandi
+				}
+			}
+			country_leader = {
+				ideology = liberalism
+				expire = "1965.1.1.1"
+				id = -1
+			}
+		}
+	}
+	RAJ_lakshmi_sahgal = {
+		name = RAJ_lakshmi_sahgal
+		portraits = {
+			army = {
+				large = "GFX_RAJ_lakshmi_sahgal"
+				small = GFX_portrait_RAJ_lakshmi_sahgal_small
+			}
+		}
+		gender = female
+	}
+	RAJ_orde_wingate = {
+		name = RAJ_orde_wingate
+		portraits = {
+			army = {
+				large = "GFX_RAJ_orde_wingate"
+				small = GFX_portrait_RAJ_orde_wingate_small
+			}
+		}
+	}
+	RAJ_anyang_bhula = {
+		name = RAJ_anyang_bhula
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_arab_1"
+			}
+		}
+	}
+	RAJ_arthur_a_barrett = {
+		name = RAJ_arthur_a_barrett
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_europe_2"
+			}
+		}
+	}
+	RAJ_archibald_wavell = {
+		name = RAJ_archibald_wavell
+		portraits = {
+			army = {
+				small = "GFX_idea_RAJ_archibald_wavell"
+			}
+		}
+	}
+	RAJ_arjan_singh_vibhusan = {
+		name = RAJ_arjan_singh_vibhusan
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_arab_3"
+			}
+		}
+	}
+	RAJ_aspy_merwan_engineer = {
+		name = RAJ_aspy_merwan_engineer
+		portraits = {
+			army = {
+				small = "GFX_idea_RAJ_aspy_merwan_engineer"
+			}
+		}
+	}
+	RAJ_agha_khan_iii = {
+		name = RAJ_agha_khan_iii
+		portraits = {
+			army = {
+				small = "GFX_idea_RAJ_agha_khan_iii"
+			}
+		}
+	}
+}

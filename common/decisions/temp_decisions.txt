@@ -10,7 +10,7 @@
 # 			date > 1907.4.7
 #       original_tag = BEL
 #       NOT = {
-#         has_government = monarchism
+#         has_government = fascism
 #       }
 # 		}
 # 		icon = mission_icon
@@ -18,8 +18,8 @@
 # 		days_mission_timeout = 30
 # 		timeout_effect = {
 # 			start_civil_war = {
-# 				ideology = monarchism
-# 				size = party_popularity@monarchism
+# 				ideology = fascism
+# 				size = party_popularity@fascism
 # 				capital = 820
 # 			}
 # 		}
@@ -50,12 +50,12 @@
 #       has_completed_focus = gen_by_legal_means_only
 #     }
 #     available = {
-#       monarchism > 0.49
+#       fascism > 0.49
 #     }
 #     cost = 150
 #     complete_effect = {
 #       set_politics = {
-#         ruling_party = monarchism
+#         ruling_party = fascism
 #         elections_allowed = no
 #       }
 #     }

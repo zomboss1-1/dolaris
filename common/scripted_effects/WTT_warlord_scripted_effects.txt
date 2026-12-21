@@ -1,0 +1,205 @@
+PRC_soviet_tribute_clear_all = {
+	effect_tooltip = {
+		remove_ideas = PRC_soviet_tribute_1
+	}
+	hidden_effect = {
+		remove_ideas = { PRC_soviet_tribute_1 PRC_soviet_tribute_2 PRC_soviet_tribute_3 PRC_soviet_tribute_4 PRC_soviet_tribute_5 PRC_soviet_tribute_6 }
+	}
+}
+PRC_soviet_tribute_level_up = {
+	if = {
+		limit = {
+			has_idea = PRC_soviet_tribute_5
+		}
+		swap_ideas = {
+			remove_idea = PRC_soviet_tribute_5
+			add_idea = PRC_soviet_tribute_6
+		}
+		set_variable = {
+			WTT_communist_china_integration_cost = 50
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = PRC_soviet_tribute_4
+		}
+		swap_ideas = {
+			remove_idea = PRC_soviet_tribute_4
+			add_idea = PRC_soviet_tribute_5
+		}
+		set_variable = {
+			WTT_communist_china_integration_cost = 100
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = PRC_soviet_tribute_3
+		}
+		swap_ideas = {
+			remove_idea = PRC_soviet_tribute_3
+			add_idea = PRC_soviet_tribute_4
+		}
+		set_variable = {
+			WTT_communist_china_integration_cost = 150
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = PRC_soviet_tribute_2
+		}
+		swap_ideas = {
+			remove_idea = PRC_soviet_tribute_2
+			add_idea = PRC_soviet_tribute_3
+		}
+		set_variable = {
+			WTT_communist_china_integration_cost = 200
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = PRC_soviet_tribute_1
+		}
+		swap_ideas = {
+			remove_idea = PRC_soviet_tribute_1
+			add_idea = PRC_soviet_tribute_2
+		}
+		set_variable = {
+			WTT_communist_china_integration_cost = 250
+		}
+	}
+	else_if = {
+		limit = {
+			NOT = {
+				has_idea = PRC_soviet_tribute_1
+			}
+		}
+		add_ideas = PRC_soviet_tribute_1
+		set_variable = {
+			WTT_communist_china_integration_cost = 300
+		}
+	}
+	set_country_flag = {
+		flag = PRC_soviet_tribute_commitment_flag
+		value = 1
+		days = 90
+	}
+}
+PRC_soviet_tribute_level_down = {
+	if = {
+		limit = {
+			has_idea = PRC_soviet_tribute_1
+		}
+		effect_tooltip = {
+			swap_ideas = {
+				remove_idea = PRC_soviet_tribute_2
+				add_idea = PRC_soviet_tribute_1
+			}
+		}
+		hidden_effect = {
+			remove_ideas = PRC_soviet_tribute_1
+		}
+	}
+	if = {
+		limit = {
+			has_idea = PRC_soviet_tribute_2
+		}
+		swap_ideas = {
+			remove_idea = PRC_soviet_tribute_2
+			add_idea = PRC_soviet_tribute_1
+		}
+		set_variable = {
+			WTT_communist_china_integration_cost = 300
+		}
+	}
+	if = {
+		limit = {
+			has_idea = PRC_soviet_tribute_3
+		}
+		swap_ideas = {
+			remove_idea = PRC_soviet_tribute_3
+			add_idea = PRC_soviet_tribute_2
+		}
+		set_variable = {
+			WTT_communist_china_integration_cost = 250
+		}
+	}
+	if = {
+		limit = {
+			has_idea = PRC_soviet_tribute_4
+		}
+		swap_ideas = {
+			remove_idea = PRC_soviet_tribute_4
+			add_idea = PRC_soviet_tribute_3
+		}
+		set_variable = {
+			WTT_communist_china_integration_cost = 200
+		}
+	}
+	if = {
+		limit = {
+			has_idea = PRC_soviet_tribute_5
+		}
+		swap_ideas = {
+			remove_idea = PRC_soviet_tribute_5
+			add_idea = PRC_soviet_tribute_4
+		}
+		set_variable = {
+			WTT_communist_china_integration_cost = 150
+		}
+	}
+	if = {
+		limit = {
+			has_idea = PRC_soviet_tribute_6
+		}
+		swap_ideas = {
+			remove_idea = PRC_soviet_tribute_6
+			add_idea = PRC_soviet_tribute_5
+		}
+		set_variable = {
+			WTT_communist_china_integration_cost = 100
+		}
+	}
+}
+warlord_rule_all_parties = {
+	hidden_effect = { }
+}
+RNG_add_or_modify_state_shintoism = {
+	if = {
+		limit = {
+			NOT = {
+				has_dynamic_modifier = {
+					modifier = RNG_state_shintoism_dm
+				}
+			}
+		}
+		custom_effect_tooltip = RNG_add_state_shinotism_modifier_tt
+		hidden_effect = {
+			add_dynamic_modifier = {
+				modifier = RNG_state_shintoism_dm
+			}
+		}
+	}
+	else = {
+		custom_effect_tooltip = RNG_modify_state_shinotism_modifier_tt
+	}
+}
+ma_clique_remove_the_collective_effect = {
+	if = {
+		limit = {
+			has_dynamic_modifier = {
+				modifier = CHI_ma_clique_collective
+			}
+		}
+		remove_dynamic_modifier = {
+			modifier = CHI_ma_clique_collective
+		}
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_country_flag = cast_off_ma_ties_or_became_china_flag
+			}
+		}
+		set_country_flag = cast_off_ma_ties_or_became_china_flag
+	}
+}

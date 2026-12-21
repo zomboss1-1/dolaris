@@ -1,0 +1,18 @@
+ITA_is_monarchist_ai = {
+	OR = {
+		has_country_flag = ITA_AI_RANDOM_MONARCHIST
+		has_game_rule = {
+			rule = ITA_ai_behavior
+			option = ITA_MONARCHIST_ROMAN_EMPIRE
+		}
+	}
+}
+ITA_is_christian_democracy_ai = {
+	OR = {
+		has_country_flag = ITA_AI_RANDOM_CHRISTIAN_DEMOCRACY
+		has_game_rule = {
+			rule = ITA_ai_behavior
+			option = ITA_CHRISTIAN_DEMOCRACY
+		}
+	}
+}

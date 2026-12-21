@@ -1,0 +1,74 @@
+characters = {
+	NZL_elsie_farrelly = {
+		name = NZL_elsie_farrelly
+		portraits = {
+			civilian = {
+				large = "GFX_NZL_elsie_farrelly"
+			}
+		}
+		gender = female
+		country_leader = {
+			ideology = marxism
+			expire = "1965.1.1.1"
+			traits = { ARG_socialist_feminist }
+			id = -1
+		}
+	}
+	NZL_edmund_rupert_drummond = {
+		name = NZL_edmund_rupert_drummond
+		portraits = {
+			army = {
+				large = "GFX_NZL_edmund_drummond"
+				small = GFX_portrait_NZL_edmund_rupert_drummond_small
+			}
+		}
+		navy_leader = {
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 2
+			legacy_id = -1
+		}
+	}
+	NZL_arthur_dawes = {
+		name = NZL_arthur_dawes
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_political_advisor_europe_1"
+			}
+		}
+	}
+	NZL_edward_puttick = {
+		name = NZL_edward_puttick
+		portraits = {
+			army = {
+				small = "GFX_idea_NZL_edward_puttick"
+			}
+		}
+	}
+	NZL_eric_prendergast = {
+		name = NZL_eric_prendergast
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_navy_europe_3"
+			}
+		}
+	}
+	NZL_a_j_stallworthy = {
+		name = NZL_a_j_stallworthy
+		portraits = {
+			army = {
+				small = "GFX_idea_NZL_a_j_stallworthy"
+			}
+		}
+	}
+	NZL_a_e_davy = {
+		name = NZL_a_e_davy
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_political_advisor_europe_1"
+			}
+		}
+	}
+}

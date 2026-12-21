@@ -1,0 +1,74 @@
+characters = {
+	ALB_king_zog = {
+		name = ALB_king_zog
+		portraits = {
+			civilian = {
+				large = GFX_portrait_King_Zog
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	ALB_enver_hoxha = {
+		name = ALB_enver_hoxha
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Enver_Hoxha
+			}
+		}
+		country_leader = {
+			ideology = stalinism
+			traits = { staunch_stalinist }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	ALB_eqrem_belishi = {
+		name = ALB_eqrem_belishi
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Eqrem_Belishi
+			}
+		}
+		country_leader = {
+			ideology = socialism
+			expire = "1941.1.1.12"
+			id = -1
+		}
+	}
+	ALB_ismael_ghaxa = {
+		name = "Ismael Ghaxa"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_navy_arab_3"
+			}
+		}
+	}
+	ALB_alexander_mori = {
+		name = "Alexander Mori"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_arab_2"
+			}
+		}
+	}
+	ALB_aziz_sulejmani = {
+		name = "Aziz Sulejmani"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_arab_2"
+			}
+		}
+	}
+	ALB_eqrem_libohova = {
+		name = ALB_eqrem_libohova
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_arab_1"
+			}
+		}
+	}
+}

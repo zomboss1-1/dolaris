@@ -1,0 +1,71 @@
+scripted_gui = {
+	ROM_diplomacy_ui_container = {
+		context_type = decision_category
+		window_name = "ROM_diplomacy_ui_container"
+		visible = {
+			is_ai = no
+		}
+		ai_enabled = {
+			always = no
+		}
+		dynamic_lists = {
+			rom_diplomacy_list_gridbox = {
+				array = global.rom_diplomacy_partners
+				entry_container = rom_diplomacy_list_entry
+				change_scope = yes
+			}
+		}
+		properties = {
+			rom_diplomacy_partner_flag_icon = {
+				image = [THIS.GetFlag]
+			}
+		}
+		triggers = {
+			rom_diplomacy_partner_flag_icon_click_enabled = {
+				exists = yes
+			}
+			rom_relation_background_click_enabled = {
+				exists = yes
+			}
+			rom_nearly_decreasing_relation_visible = {
+				OR = {
+					AND = {
+						check_variable = {
+							ROM_relation_var > 1.5
+						}
+						check_variable = {
+							ROM_relation_var < 1.7
+						}
+					}
+					AND = {
+						check_variable = {
+							ROM_relation_var > 2.5
+						}
+						check_variable = {
+							ROM_relation_var < 2.7
+						}
+					}
+					AND = {
+						check_variable = {
+							ROM_relation_var > 3.5
+						}
+						check_variable = {
+							ROM_relation_var < 3.7
+						}
+					}
+					AND = {
+						check_variable = {
+							ROM_relation_var > 4.5
+						}
+						check_variable = {
+							ROM_relation_var < 4.7
+						}
+					}
+				}
+			}
+		}
+		effects = {
+			rom_diplomacy_partner_flag_icon_click = { }
+		}
+	}
+}

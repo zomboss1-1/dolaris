@@ -1,0 +1,190 @@
+characters = {
+	MEX_adolfo_de_la_huerta = {
+		name = MEX_adolfo_de_la_huerta
+		portraits = {
+			army = {
+				large = "GFX_Portrait_MEX_Adolfo_de_la_Huerta"
+			}
+			civilian = {
+				large = "GFX_Portrait_MEX_Adolfo_de_la_Huerta"
+			}
+		}
+	}
+	MEX_maria_de_iturbide = {
+		name = MEX_maria_de_iturbide
+		portraits = {
+			civilian = {
+				large = GFX_portrait_MEX_maria_de_iturbide
+				small = GFX_portrait_MEX_maria_de_iturbide_small
+			}
+		}
+	}
+	MEX_hernan_laborde = {
+		name = MEX_hernan_laborde
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_MEX_hernan_laborde"
+			}
+		}
+		country_leader = {
+			ideology = leninism
+			traits = { devoted_trotskyist }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	MEX_heliodoro_charis = {
+		name = MEX_heliodoro_charis
+		portraits = {
+			army = {
+				large = "GFX_portrait_MEX_heliodoro_charis"
+				small = "GFX_portrait_MEX_heliodoro_charis_small"
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = 700
+		}
+	}
+	MEX_abelardo_rodriguez = {
+		name = MEX_abelardo_rodriguez
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_MEX_abelardo_rodriguez"
+			}
+			army = {
+				large = "GFX_portrait_MEX_abelardo_rodriguez"
+				small = "GFX_portrait_MEX_abelardo_rodriguez_small"
+			}
+		}
+		corps_commander = {
+			traits = { politically_connected }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = 704
+		}
+	}
+	MEX_othon_blanco = {
+		name = MEX_othon_blanco
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_MEX_othon_blanco"
+			}
+			army = {
+				large = "GFX_portrait_MEX_othon_blanco"
+				small = "GFX_idea_MEX_othon_blanco"
+			}
+		}
+		navy_leader = {
+			traits = { old_guard_navy }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 3
+			legacy_id = 706
+		}
+	}
+	MEX_heriberto_corona = {
+		name = MEX_heriberto_corona
+		portraits = {
+			army = {
+				large = "GFX_portrait_MEX_heriberto_corona"
+				small = "GFX_portrait_MEX_heriberto_corona_small"
+			}
+		}
+		navy_leader = {
+			traits = { navy_media_personality }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+			legacy_id = 707
+		}
+	}
+	MEX_alberto_gorostieta_vega = {
+		name = MEX_alberto_gorostieta_vega
+		portraits = {
+			army = {
+				large = GFX_portrait_MEX_alberto_gorostieta_vega
+				small = GFX_portrait_MEX_alberto_gorostieta_vega_small
+			}
+		}
+	}
+	MEX_enrique_estrada = {
+		name = MEX_enrique_estrada
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_political_advisor_south_america_1"
+			}
+		}
+	}
+	MEX_agustin_olachea = {
+		name = MEX_agustin_olachea
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_europe_3"
+			}
+		}
+	}
+	MEX_leon_trotsky = {
+		name = MEX_leon_trotsky
+		portraits = {
+			civilian = {
+				large = GFX_portrait_MEX_leon_trotsky
+			}
+			army = {
+				small = "GFX_idea_MEX_leon_trotsky"
+			}
+		}
+	}
+	MEX_antonio_cardenas_rodriguez = {
+		name = MEX_antonio_cardenas_rodriguez
+		portraits = {
+			army = {
+				small = "GFX_idea_MEX_antonio_cardenas_rodriguez"
+			}
+		}
+	}
+	MEX_hector_meixueiro = {
+		name = MEX_hector_meixueiro
+		portraits = {
+			army = {
+				small = GFX_portrait_MEX_hector_meixueiro_small
+			}
+		}
+	}
+	MEX_aaron_saenz = {
+		name = MEX_aaron_saenz
+		portraits = {
+			army = {
+				small = GFX_portrait_MEX_aaron_saenz_small
+			}
+		}
+	}
+	MEX_eduardo_hay = {
+		name = MEX_eduardo_hay
+		portraits = {
+			army = {
+				small = "GFX_idea_MEX_eduardo_hay"
+			}
+		}
+	}
+	MEX_alberto_pani = {
+		name = MEX_alberto_pani
+		portraits = {
+			army = {
+				small = GFX_portrait_MEX_alberto_pani_small
+			}
+		}
+	}
+}

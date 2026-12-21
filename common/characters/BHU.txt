@@ -1,0 +1,24 @@
+characters = {
+	BHU_andruk_tashi = {
+		name = BHU_andruk_tashi
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Andruk_Tashi
+			}
+		}
+		country_leader = {
+			ideology = rexism
+			traits = { hawk financial_expert }
+			expire = "1956.1.1.12"
+			id = -1
+		}
+	}
+	BHU_ugyen_tenzin = {
+		name = BHU_ugyen_tenzin
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_navy_asia_2"
+			}
+		}
+	}
+}

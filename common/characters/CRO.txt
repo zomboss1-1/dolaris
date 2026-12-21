@@ -1,0 +1,42 @@
+characters = {
+	CRO_ante_pavelic = {
+		name = CRO_ante_pavelic
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Ante_Pavelic
+			}
+			army = {
+				small = GFX_idea_CRO_ante_pavelic
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = { CRO_poglavnik_trait }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+		field_marshal = {
+			traits = { harsh_leader politically_connected thorough_planner }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+			visible = {
+				has_country_leader = {
+					ruling_only = yes
+					character = CRO_ante_pavelic
+				}
+			}
+		}
+	}
+	CRO_joseph_francis = {
+		name = CRO_joseph_francis
+		portraits = {
+			civilian = {
+				large = GFX_portrait_CRO_joseph_francis
+			}
+		}
+	}
+}

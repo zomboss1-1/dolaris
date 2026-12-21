@@ -1,0 +1,49 @@
+defined_text = {
+	name = GetDiscoveredInfiltration
+	text = {
+		trigger = {
+			OR = {
+				283 = {
+					has_state_flag = discovered_infiltration
+				}
+				597 = {
+					has_state_flag = discovered_infiltration
+				}
+				598 = {
+					has_state_flag = discovered_infiltration
+				}
+				607 = {
+					has_state_flag = discovered_infiltration
+				}
+				608 = {
+					has_state_flag = discovered_infiltration
+				}
+				614 = {
+					has_state_flag = discovered_infiltration
+				}
+				615 = {
+					has_state_flag = discovered_infiltration
+				}
+				621 = {
+					has_state_flag = discovered_infiltration
+				}
+				744 = {
+					has_state_flag = discovered_infiltration
+				}
+				746 = {
+					has_state_flag = discovered_infiltration
+				}
+			}
+		}
+		localization_key = CHI_communist_infiltration_states
+	}
+	text = {
+		localization_key = CHI_communist_infiltration_none
+	}
+}
+defined_text = {
+	name = GetNameIfInfiltration
+}
+defined_text = {
+	name = GetCommaIfMoreInfiltration
+}

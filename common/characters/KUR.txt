@@ -1,0 +1,16 @@
+characters = {
+	KUR_ahmed_barzani = {
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_political_advisor_arab_3"
+			}
+		}
+	}
+	KUR_ihsan_nuri = {
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_arab_1"
+			}
+		}
+	}
+}

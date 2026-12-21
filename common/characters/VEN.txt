@@ -1,0 +1,47 @@
+characters = {
+	VEN_eleazar_lópez_contreras = {
+		name = "Eleazar López Contreras"
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Eleazar_Lopez_Contreras
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	VEN_isaias_medina_angarita = {
+		name = "Isaias Medina Angarita"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_south_america_4"
+			}
+		}
+	}
+	VEN_humberto_santabria_villa = {
+		name = "Humberto Santabria Villa"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_navy_south_america_2"
+			}
+		}
+	}
+	VEN_antonio_casas_gonzalez = {
+		name = "Antonio Casas Gonzalez"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_navy_south_america_1"
+			}
+		}
+	}
+	VEN_isidoro_ruiz_tuerro = {
+		name = "Isidoro Ruiz Tuerro"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_political_advisor_south_america_2"
+			}
+		}
+	}
+}

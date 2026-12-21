@@ -23,10 +23,10 @@ set_technology = {
 recruit_character = ATL_akilla_pretense
 
 set_popularities = {
-  monarchism = 20
+  fascism = 20
   democratic = 60
   neutrality = 17
-  anarchism = 3
+  communism = 3
 }
 
 set_politics = {

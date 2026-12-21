@@ -1,0 +1,66 @@
+defined_text = {
+	name = GetElectionCampaignDesc
+	text = {
+		trigger = {
+			ROOT = {
+				has_country_flag = DEN_snap_election_flag
+			}
+		}
+		localization_key = denmark_political_events.3.desc_snap_election
+	}
+	text = {
+		localization_key = denmark_political_events.3.desc_annual_election
+	}
+}
+defined_text = {
+	name = GetCanceledTradeTitle
+	text = {
+		trigger = {
+			always = yes
+		}
+		localization_key = denmark_trade_deal.8.t_war_cancelation_partner
+	}
+	text = {
+		localization_key = denmark_trade_deal.8.t_war_cancelation_denmark
+	}
+}
+defined_text = {
+	name = GetCanceledTradeDesc
+	text = {
+		trigger = {
+			always = yes
+		}
+		localization_key = denmark_trade_deal.8.desc_war_cancelation_partner
+	}
+	text = {
+		localization_key = denmark_trade_deal.8.desc_war_cancelation_denmark
+	}
+}
+defined_text = {
+	name = GetDanishIndependenceTitle
+	text = {
+		trigger = {
+			var:DEN.DEN_overlord_nation = {
+				has_country_flag = DEN_accepted_danish_allegiance_flag
+			}
+		}
+		localization_key = denmark_occupation_event.6.t_asks_for_independence
+	}
+	text = {
+		localization_key = denmark_occupation_event.6.t_declares_independence
+	}
+}
+defined_text = {
+	name = GetDanishIndependenceDesc
+	text = {
+		trigger = {
+			var:DEN.DEN_overlord_nation = {
+				has_country_flag = DEN_accepted_danish_allegiance_flag
+			}
+		}
+		localization_key = denmark_occupation_event.6.desc_asks_for_independence
+	}
+	text = {
+		localization_key = denmark_occupation_event.6.desc_declares_independence
+	}
+}

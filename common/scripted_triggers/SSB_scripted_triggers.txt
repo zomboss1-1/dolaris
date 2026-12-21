@@ -1,0 +1,10 @@
+SSB_basic_available_trigger = {
+	is_subject = no
+	exists = yes
+	custom_trigger_tooltip = {
+		tooltip = SSB_basic_available_trigger_tt
+	}
+	has_dynamic_modifier = {
+		modifier = SSB_saadabad_pact
+	}
+}

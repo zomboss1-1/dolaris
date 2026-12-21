@@ -1,0 +1,127 @@
+defined_text = {
+	name = Get_Yugo_Uprising_strength
+	text = {
+		trigger = {
+			check_variable = {
+				yug_total_com_size < 0.3
+			}
+		}
+		localization_key = YUG_weak_communists
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				yug_total_com_size > 0.29
+			}
+			check_variable = {
+				yug_total_com_size < 0.6
+			}
+		}
+		localization_key = YUG_average_communists
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				yug_total_com_size > 0.59
+			}
+			check_variable = {
+				yug_total_com_size < 0.8
+			}
+		}
+		localization_key = YUG_strong_communists
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				yug_total_com_size > 0.79
+			}
+		}
+		localization_key = YUG_very_strong_communists
+	}
+}
+defined_text = {
+	name = GetRomanianStrengthinState
+	text = {
+		trigger = {
+			check_variable = {
+				claim_strength_ROM > 0
+			}
+		}
+		localization_key = ROM_strength
+	}
+}
+defined_text = {
+	name = GetGermanStrengthinState
+	text = {
+		trigger = {
+			check_variable = {
+				claim_strength_GER > 0
+			}
+		}
+		localization_key = GER_strength
+	}
+}
+defined_text = {
+	name = GetItalianStrengthinState
+	text = {
+		trigger = {
+			check_variable = {
+				claim_strength_ITA > 0
+			}
+		}
+		localization_key = ITA_strength
+	}
+}
+defined_text = {
+	name = GetHungarianStrengthinState
+	text = {
+		trigger = {
+			check_variable = {
+				claim_strength_HUN > 0
+			}
+		}
+		localization_key = HUN_strength
+	}
+}
+defined_text = {
+	name = GetPrincessName
+}
+defined_text = {
+	name = GetFamilyName
+}
+defined_text = {
+	name = GetAlliesName
+	text = {
+		localization_key = Allies
+	}
+}
+defined_text = {
+	name = GetLondonBelgrade
+	text = {
+		trigger = {
+			has_war = yes
+		}
+		localization_key = VICTORY_POINTS_6103
+	}
+	text = {
+		trigger = {
+			has_war = no
+		}
+		localization_key = VICTORY_POINTS_11586
+	}
+}
+defined_text = {
+	name = GetWeddingGoodBad
+	text = {
+		trigger = {
+			has_war = yes
+		}
+		localization_key = YUG_wedding_bad
+	}
+	text = {
+		trigger = {
+			has_war = no
+		}
+		localization_key = YUG_wedding_good
+	}
+}

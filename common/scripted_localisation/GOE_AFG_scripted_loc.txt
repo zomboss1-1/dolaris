@@ -1,0 +1,9 @@
+defined_text = {
+	name = AFG_get_turkik_people_name_key
+	text = {
+		trigger = {
+			always = yes
+		}
+		localization_key = not_afg_turkik_people_name_key
+	}
+}

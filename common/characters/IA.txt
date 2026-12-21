@@ -1,0 +1,34 @@
+characters = {
+	IA_emma_goldman = {
+		name = IA_emma_goldman
+		portraits = {
+			army = {
+				small = GFX_portrait_IA_emma_goldman_small
+			}
+		}
+	}
+	IA_sakutaro_iwasa = {
+		name = IA_sakutaro_iwasa
+		portraits = {
+			army = {
+				small = GFX_portrait_IA_sakutaro_iwasa_small
+			}
+		}
+	}
+	IA_sanshiro_ishikawa = {
+		name = IA_sanshiro_ishikawa
+		portraits = {
+			army = {
+				small = GFX_portrait_IA_sanshiro_ishikawa_small
+			}
+		}
+	}
+	IA_olga_taratuta = {
+		name = IA_olga_taratuta
+		portraits = {
+			army = {
+				small = GFX_portrait_IA_olga_taratuta_small
+			}
+		}
+	}
+}

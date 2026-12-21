@@ -1,0 +1,44 @@
+characters = {
+	IRE_Éamon_de_valera = {
+		name = "Éamon de Valera"
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Eamon_de_Valera
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	IRE_eoin_oduffy = {
+		name = "Eoin O'Duffy"
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Eoin_ODuffy
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	IRE_a_t_lawlor = {
+		name = "A.T. Lawlor"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_navy_europe_2"
+			}
+		}
+	}
+	IRE_oscar_traynor = {
+		name = "Oscar Traynor"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_political_advisor_europe_2"
+			}
+		}
+	}
+}

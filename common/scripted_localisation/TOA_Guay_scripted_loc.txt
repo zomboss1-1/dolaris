@@ -1,0 +1,6 @@
+defined_text = {
+	name = GUAY_rekindle_old_gripes_desc
+}
+defined_text = {
+	name = GUAY_mythologize_the_father_of_the_nation_desc
+}

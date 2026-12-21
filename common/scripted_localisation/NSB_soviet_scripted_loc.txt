@@ -1,0 +1,1173 @@
+defined_text = {
+	name = GetPropagandaCampaignEffects_Left
+	text = {
+		trigger = {
+			check_variable = {
+				SOV_poster_left_icon_frame = 1
+			}
+		}
+		localization_key = SOV_propaganda_campaign_locked_slot_tt
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				SOV_poster_left_icon_frame = 2
+			}
+		}
+		localization_key = SOV_propaganda_campaign_empty_slot_tt
+	}
+}
+defined_text = {
+	name = GetPropagandaCampaignEffects_Center
+	text = {
+		trigger = {
+			check_variable = {
+				SOV_poster_center_icon_frame = 1
+			}
+		}
+		localization_key = SOV_propaganda_campaign_locked_slot_tt
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				SOV_poster_center_icon_frame = 2
+			}
+		}
+		localization_key = SOV_propaganda_campaign_empty_slot_tt
+	}
+}
+defined_text = {
+	name = GetPropagandaCampaignEffects_Right
+	text = {
+		trigger = {
+			check_variable = {
+				SOV_poster_right_icon_frame = 1
+			}
+		}
+		localization_key = SOV_propaganda_campaign_locked_slot_tt
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				SOV_poster_right_icon_frame = 2
+			}
+		}
+		localization_key = SOV_propaganda_campaign_empty_slot_tt
+	}
+}
+defined_text = {
+	name = GetDaysRemainingLeft
+	text = {
+		trigger = {
+			OR = {
+				check_variable = {
+					SOV_poster_left_icon_frame = 1
+				}
+				check_variable = {
+					SOV_poster_left_icon_frame = 2
+				}
+			}
+		}
+		localization_key = SOV_poster_no_text
+	}
+	text = {
+		localization_key = SOV_poster_left_days_remaining_text
+	}
+}
+defined_text = {
+	name = GetDaysRemainingCenter
+	text = {
+		trigger = {
+			OR = {
+				check_variable = {
+					SOV_poster_center_icon_frame = 1
+				}
+				check_variable = {
+					SOV_poster_center_icon_frame = 2
+				}
+			}
+		}
+		localization_key = SOV_poster_no_text
+	}
+	text = {
+		localization_key = SOV_poster_center_days_remaining_text
+	}
+}
+defined_text = {
+	name = GetDaysRemainingRight
+	text = {
+		trigger = {
+			OR = {
+				check_variable = {
+					SOV_poster_right_icon_frame = 1
+				}
+				check_variable = {
+					SOV_poster_right_icon_frame = 2
+				}
+			}
+		}
+		localization_key = SOV_poster_no_text
+	}
+	text = {
+		localization_key = SOV_poster_right_days_remaining_text
+	}
+}
+defined_text = {
+	name = GetPropagandaLeftSlotAge
+	text = {
+		trigger = {
+			has_country_flag = SOV_propaganda_left_slot_is_old_flag
+		}
+		localization_key = GFX_SOV_propaganda_strip_aged_1
+	}
+	text = {
+		localization_key = GFX_SOV_propaganda_strip
+	}
+}
+defined_text = {
+	name = GetPropagandaCenterSlotAge
+	text = {
+		trigger = {
+			has_country_flag = SOV_propaganda_center_slot_is_old_flag
+		}
+		localization_key = GFX_SOV_propaganda_strip_aged_2
+	}
+	text = {
+		localization_key = GFX_SOV_propaganda_strip
+	}
+}
+defined_text = {
+	name = GetPropagandaRightSlotAge
+	text = {
+		trigger = {
+			has_country_flag = SOV_propaganda_right_slot_is_old_flag
+		}
+		localization_key = GFX_SOV_propaganda_strip_aged_3
+	}
+	text = {
+		localization_key = GFX_SOV_propaganda_strip
+	}
+}
+defined_text = {
+	name = GetCollectivistAndPossitiveFocuses
+	text = {
+		localization_key = SOV_propaganda_campaign_locked_slot_focus_collectivist_possitive
+	}
+}
+defined_text = {
+	name = GetKomsomolFocus
+	text = {
+		localization_key = SOV_propaganda_campaign_locked_slot_focus_komsomol
+	}
+}
+defined_text = {
+	name = GetParanoiaValueColor
+	text = {
+		trigger = {
+			check_variable = {
+				SOV_paranoia = 70
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = SOV_color_red
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				SOV_paranoia = 30
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = SOV_color_yellow
+	}
+	text = {
+		localization_key = SOV_color_green
+	}
+}
+defined_text = {
+	name = GetParanoiaModifierValueColor
+	text = {
+		trigger = {
+			check_variable = {
+				SOV_paranoia_weekly_modifier_ui = 0
+				compare = greater_than
+			}
+		}
+		localization_key = SOV_color_red
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				SOV_paranoia_weekly_modifier_ui = 0
+				compare = less_than
+			}
+		}
+		localization_key = SOV_color_green
+	}
+	text = {
+		localization_key = SOV_color_yellow
+	}
+}
+defined_text = {
+	name = GetLeaderTrait
+	text = {
+		trigger = {
+			has_country_leader_with_trait = stalin_political_paranoia
+		}
+		localization_key = SOV_paranoia_tooltip_stalin_default
+	}
+	text = {
+		trigger = {
+			has_country_leader_with_trait = stalin_political_paranoia_advanced
+		}
+		localization_key = SOV_paranoia_tooltip_stalin_advanced
+	}
+	text = {
+		trigger = {
+			has_country_leader_with_trait = stalin_authority_undermined
+		}
+		localization_key = SOV_paranoia_tooltip_stalin_undermined
+	}
+	text = {
+		localization_key = SOV_paranoia_tooltip_null
+	}
+}
+defined_text = {
+	name = GetNKVDTrait
+	text = {
+		trigger = {
+			has_idea = SOV_lavrenty_beriya
+			SOV_lavrenty_beriya = {
+				has_trait = head_of_the_nkvd_beriya
+			}
+		}
+		localization_key = SOV_paranoia_tooltip_nkvd_beriya
+	}
+	text = {
+		localization_key = SOV_paranoia_tooltip_null
+	}
+}
+defined_text = {
+	name = GetAppropriateLastPurgeFocusName
+	text = {
+		localization_key = SOV_last_purge_focus_name
+	}
+}
+defined_text = {
+	name = GetMoscowTrialIndex
+	text = {
+		trigger = {
+			check_variable = {
+				SOV_moscow_trial_index = 3
+				compare = equals
+			}
+		}
+		localization_key = SOV_moscow_trial_index_3
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				SOV_moscow_trial_index = 2
+				compare = equals
+			}
+		}
+		localization_key = SOV_moscow_trial_index_2
+	}
+	text = {
+		localization_key = SOV_moscow_trial_index_1
+	}
+}
+defined_text = {
+	name = GetMoscowTrialPurgeName
+	text = {
+		trigger = {
+			has_country_flag = SOV_purge_event_unavoidable_flag
+		}
+		localization_key = SOV_moscow_trial_real_name
+	}
+	text = {
+		localization_key = SOV_moscow_trial_generic_name
+	}
+}
+defined_text = {
+	name = GetParanoiaWeeklyModifier
+	text = {
+		trigger = {
+			check_variable = {
+				SOV_paranoia_modifier_increase = 0
+				compare = equals
+			}
+		}
+		localization_key = SOV_paranoia_tooltip_null
+	}
+	text = {
+		localization_key = SOV_paranoia_weekly_modifier_tt
+	}
+}
+defined_text = {
+	name = GetAppropriateParanoiaTooltip
+	text = {
+		trigger = {
+			has_country_flag = SOV_paranoia_system_active_flag
+		}
+		localization_key = SOV_paranoia_text_tooltip_default
+	}
+	text = {
+		localization_key = SOV_paranoia_text_tooltip_not_active
+	}
+}
+defined_text = {
+	name = GetPropagandaCampaignsRequirementTooltip
+	text = {
+		trigger = {
+			always = yes
+		}
+		localization_key = propaganda_campaign_requirement_not_met_tt
+	}
+}
+defined_text = {
+	name = GetAgencyRequirement
+	text = {
+		trigger = {
+			has_intelligence_agency = yes
+		}
+		localization_key = SOV_behead_the_snake_lar_has_agency
+	}
+	text = {
+		localization_key = SOV_behead_the_snake_lar_no_agency
+	}
+}
+defined_text = {
+	name = GetAtomicProgramName
+	text = {
+		localization_key = SOV_atomic_program_others
+	}
+}
+defined_text = {
+	name = GetAtomicProgramNameCaps
+	text = {
+		localization_key = SOV_atomic_program_others_caps
+	}
+}
+defined_text = {
+	name = GetCollectiveSecurityTarget
+	text = {
+		localization_key = SOV_seek_a_defense_pact_with_the_allies_target_fallback
+	}
+}
+defined_text = {
+	name = GetCollectiveSecurityTargetCaps
+	text = {
+		localization_key = SOV_seek_a_defense_pact_with_the_allies_target_fallback_caps
+	}
+}
+defined_text = {
+	name = GetOngoingOffensiveMainObjective
+	text = {
+		trigger = {
+			check_variable = {
+				SOV_military_offensive_states^0 = 0
+				compare = equals
+			}
+		}
+		localization_key = SOV_military_offensive_generic_name
+	}
+	text = {
+		localization_key = SOV_military_offensive_specific_name
+	}
+}
+defined_text = {
+	name = GetOffensiveMissionTriggerText
+	text = {
+		trigger = {
+			check_variable = {
+				SOV_military_offensive_states^0 = 0
+				compare = equals
+			}
+		}
+		localization_key = SOV_military_offensive_ongoing_trigger_completed
+	}
+	text = {
+		localization_key = SOV_military_offensive_ongoing_trigger_default
+	}
+}
+defined_text = {
+	name = GetMilitaryOffensiveName
+	text = {
+		trigger = {
+			FROM = {
+				state = 10
+			}
+		}
+		localization_key = SOV_military_offensive_name_warsaw
+	}
+	text = {
+		trigger = {
+			FROM = {
+				state = 9
+			}
+		}
+		localization_key = SOV_military_offensive_name_prague
+	}
+	text = {
+		trigger = {
+			FROM = {
+				state = 2
+			}
+		}
+		localization_key = SOV_military_offensive_name_rome
+	}
+	text = {
+		trigger = {
+			FROM = {
+				state = 3
+			}
+		}
+		localization_key = SOV_military_offensive_name_berne
+	}
+	text = {
+		trigger = {
+			FROM = {
+				state = 7
+			}
+		}
+		localization_key = SOV_military_offensive_name_amsterdam
+	}
+	text = {
+		trigger = {
+			FROM = {
+				state = 16
+			}
+		}
+		localization_key = SOV_military_offensive_name_paris
+	}
+	text = {
+		localization_key = SOV_military_offensive_name_generic
+	}
+}
+defined_text = {
+	name = GetTradeAgreementBlockadeWarPeace
+	text = {
+		trigger = {
+			any_enemy_country = {
+				capital_scope = {
+					is_on_continent = europe
+				}
+			}
+		}
+		localization_key = NSB_soviet_soviet_german_trade_agreement.1.desc_war
+	}
+	text = {
+		localization_key = NSB_soviet_soviet_german_trade_agreement.1.desc_peace
+	}
+}
+defined_text = {
+	name = GetOperationCountenanceTooltip
+	text = {
+		trigger = {
+			has_global_flag = SOV_agreed_anglo_soviet_invasion_of_iran_flag
+		}
+		localization_key = SOV_operation_countenance_tt_anglo_soviet
+	}
+	text = {
+		localization_key = SOV_operation_countenance_tt_alone
+	}
+}
+defined_text = {
+	name = GetAppropriateSupportedSpanishFaction
+	text = {
+		localization_key = SOV_spanish_supported_faction_default
+	}
+}
+defined_text = {
+	name = GetAppropriateSpanishExiledGeneral
+	text = {
+		localization_key = SOV_spanish_general_default
+	}
+}
+defined_text = {
+	name = GetInfantryEquipmentGFX
+	text = {
+		trigger = {
+			tag = SPC
+		}
+		localization_key = GFX_report_event_spr_anarchists2
+	}
+	text = {
+		localization_key = GFX_report_event_stalin_propaganda
+	}
+}
+defined_text = {
+	name = GetAppropriateSupportedChineseFaction
+	text = {
+		localization_key = SOV_intervention_in_china_default
+	}
+}
+defined_text = {
+	name = GetAppropriateSovietProgressInJapan
+	text = {
+		localization_key = NSB_soviet_foreign_politics_events.264.desc_default
+	}
+}
+defined_text = {
+	name = GetPolandIncludedOrNot
+	text = {
+		trigger = {
+			has_global_flag = SOV_collective_security_pact_poland_inlcuded_flag
+		}
+		localization_key = SOV_collective_security_news_poland_included
+	}
+	text = {
+		localization_key = SOV_collective_security_news_poland_no
+	}
+}
+defined_text = {
+	name = GetAppropriatePermanentRevolutionDecCatDesc
+	text = {
+		localization_key = SOV_permanent_revolution_dec_cat_desc_targets
+	}
+}
+defined_text = {
+	name = GetColorControlledFactoriesTier1
+	text = {
+		trigger = {
+			NOT = {
+				num_of_controlled_factories < SOV_fyp_factory_requirement_tier_1
+			}
+		}
+		localization_key = SOV_propaganda_campaigns_taken_requirement_color_green
+	}
+	text = {
+		localization_key = SOV_propaganda_campaigns_taken_requirement_color_red
+	}
+}
+defined_text = {
+	name = GetColorControlledFactoriesTier2
+	text = {
+		trigger = {
+			NOT = {
+				num_of_controlled_factories < SOV_fyp_factory_requirement_tier_2
+			}
+		}
+		localization_key = SOV_propaganda_campaigns_taken_requirement_color_green
+	}
+	text = {
+		localization_key = SOV_propaganda_campaigns_taken_requirement_color_red
+	}
+}
+defined_text = {
+	name = GetColorControlledFactoriesTier3
+	text = {
+		trigger = {
+			NOT = {
+				num_of_controlled_factories < SOV_fyp_factory_requirement_tier_3
+			}
+		}
+		localization_key = SOV_propaganda_campaigns_taken_requirement_color_green
+	}
+	text = {
+		localization_key = SOV_propaganda_campaigns_taken_requirement_color_red
+	}
+}
+defined_text = {
+	name = GetColorControlledFactoriesTier4
+	text = {
+		trigger = {
+			NOT = {
+				num_of_controlled_factories < SOV_fyp_factory_requirement_tier_4
+			}
+		}
+		localization_key = SOV_propaganda_campaigns_taken_requirement_color_green
+	}
+	text = {
+		localization_key = SOV_propaganda_campaigns_taken_requirement_color_red
+	}
+}
+defined_text = {
+	name = GetColorControlledFactoriesTier5
+	text = {
+		trigger = {
+			NOT = {
+				num_of_controlled_factories < SOV_fyp_factory_requirement_tier_5
+			}
+		}
+		localization_key = SOV_propaganda_campaigns_taken_requirement_color_green
+	}
+	text = {
+		localization_key = SOV_propaganda_campaigns_taken_requirement_color_red
+	}
+}
+defined_text = {
+	name = GetPropagandaCampaignRequirementColor_5
+	text = {
+		trigger = {
+			check_variable = {
+				SOV_propaganda_campaigns_taken = 5
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = SOV_propaganda_campaigns_taken_requirement_color_green
+	}
+	text = {
+		localization_key = SOV_propaganda_campaigns_taken_requirement_color_red
+	}
+}
+defined_text = {
+	name = GetPropagandaCampaignRequirementColor_10
+	text = {
+		trigger = {
+			check_variable = {
+				SOV_propaganda_campaigns_taken = 10
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = SOV_propaganda_campaigns_taken_requirement_color_green
+	}
+	text = {
+		localization_key = SOV_propaganda_campaigns_taken_requirement_color_red
+	}
+}
+defined_text = {
+	name = GetPropagandaCampaignRequirementColor_15
+	text = {
+		trigger = {
+			check_variable = {
+				SOV_propaganda_campaigns_taken = 15
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = SOV_propaganda_campaigns_taken_requirement_color_green
+	}
+	text = {
+		localization_key = SOV_propaganda_campaigns_taken_requirement_color_red
+	}
+}
+defined_text = {
+	name = GetPropagandaCampaignRequirementColor_20
+	text = {
+		trigger = {
+			check_variable = {
+				SOV_propaganda_campaigns_taken = 20
+				compare = greater_than_or_equals
+			}
+		}
+		localization_key = SOV_propaganda_campaigns_taken_requirement_color_green
+	}
+	text = {
+		localization_key = SOV_propaganda_campaigns_taken_requirement_color_red
+	}
+}
+defined_text = {
+	name = GetJapaneseNegotiationsPicture
+	text = {
+		localization_key = GFX_report_event_SOV_negotiations_japan_rodzaevsky
+	}
+}
+defined_text = {
+	name = GetSovietPactImage
+	text = {
+		localization_key = GFX_news_event_SOV_supreme_soviet
+	}
+}
+defined_text = {
+	name = GetArmedForcesText
+}
+defined_text = {
+	name = GetArmedForcesData
+}
+defined_text = {
+	name = GetSovietArmySupportForOpposition
+	text = {
+		localization_key = SOV_opposition_army_support_non_existant
+	}
+}
+defined_text = {
+	name = GetSovietNavySupportForOpposition
+	text = {
+		localization_key = SOV_opposition_army_support_non_existant
+	}
+}
+defined_text = {
+	name = GetSovietairSupportForOpposition
+	text = {
+		localization_key = SOV_opposition_army_support_non_existant
+	}
+}
+defined_text = {
+	name = GetCategoryStateText
+	text = {
+		trigger = {
+			NOT = {
+				has_variable = SOV_civil_war_start_state
+			}
+		}
+		localization_key = SOV_select_headquarters_text
+	}
+	text = {
+		trigger = {
+			has_variable = SOV_civil_war_start_state
+		}
+		localization_key = SOV_select_state_text
+	}
+}
+defined_text = {
+	name = GetSovietCivilWarName
+	text = {
+		localization_key = SOV_soviet_civil_war_name
+	}
+}
+defined_text = {
+	name = GetSovietOppositionName
+	text = {
+		localization_key = SOV_soviet_civil_war_name
+	}
+}
+defined_text = {
+	name = GetComeconName
+	text = {
+		trigger = {
+			has_government = communism
+		}
+		localization_key = SOV_comecon_communist_name
+	}
+	text = {
+		localization_key = SOV_comecon_alt_name
+	}
+}
+defined_text = {
+	name = GetSovietThreatName
+	text = {
+		localization_key = SOV_country_threat
+	}
+}
+defined_text = {
+	name = GetSovietThreatNameAlt
+	text = {
+		localization_key = SOV_country_threat
+	}
+}
+defined_text = {
+	name = GetIdeologyNameWithCaps
+	text = {
+		trigger = {
+			has_government = communism
+		}
+		localization_key = communism_noun
+	}
+	text = {
+		trigger = {
+			has_government = democratic
+		}
+		localization_key = democratic_noun
+	}
+	text = {
+		trigger = {
+			has_government = fascism
+		}
+		localization_key = fascism_noun
+	}
+	text = {
+		localization_key = neutrality_noun
+	}
+}
+defined_text = {
+	name = GetSovietArmyAdjectiveBasedOnIdeology
+	text = {
+		trigger = {
+			has_government = democratic
+		}
+		localization_key = SOV_the_glory_of_the_red_army_name_democratic
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_government = fascism
+				has_government = neutrality
+			}
+		}
+		localization_key = SOV_the_glory_of_the_red_army_name_exiles
+	}
+	text = {
+		localization_key = SOV_the_glory_of_the_red_army_name_communism
+	}
+}
+defined_text = {
+	name = GetFinishTheFiveYearPlanName
+	text = {
+		trigger = {
+			NOT = {
+				has_government = communism
+			}
+		}
+		localization_key = SOV_finish_the_five_year_plan_alt
+	}
+	text = {
+		localization_key = SOV_finish_the_five_year_plan_default
+	}
+}
+defined_text = {
+	name = GetFinishTheFiveYearPlanDesc
+	text = {
+		trigger = {
+			NOT = {
+				has_government = communism
+			}
+		}
+		localization_key = SOV_finish_the_five_year_plan_desc_alt
+	}
+	text = {
+		localization_key = SOV_finish_the_five_year_plan_desc_default
+	}
+}
+defined_text = {
+	name = GetThirdFiveYearPlanName
+	text = {
+		trigger = {
+			NOT = {
+				has_government = communism
+			}
+		}
+		localization_key = SOV_third_five_year_plan_alt
+	}
+	text = {
+		localization_key = SOV_third_five_year_plan_default
+	}
+}
+defined_text = {
+	name = GetFourthFiveYearPlanName
+	text = {
+		trigger = {
+			NOT = {
+				has_government = communism
+			}
+		}
+		localization_key = SOV_fourth_five_year_plan_alt
+	}
+	text = {
+		localization_key = SOV_fourth_five_year_plan_default
+	}
+}
+defined_text = {
+	name = GetTheUssrAcademyOfSciencesName
+	text = {
+		trigger = {
+			NOT = {
+				has_government = communism
+			}
+		}
+		localization_key = SOV_the_ussr_academy_of_sciences_alt
+	}
+	text = {
+		localization_key = SOV_the_ussr_academy_of_sciences_default
+	}
+}
+defined_text = {
+	name = GetRaskovasAviationGroupName
+	text = {
+		trigger = {
+			NOT = {
+				has_government = communism
+			}
+		}
+		localization_key = SOV_raskovas_aviation_group_alt
+	}
+	text = {
+		localization_key = SOV_raskovas_aviation_group_default
+	}
+}
+defined_text = {
+	name = GetRaskovasAviationGroupDesc
+	text = {
+		trigger = {
+			NOT = {
+				has_government = communism
+			}
+		}
+		localization_key = SOV_raskovas_aviation_group_desc_alt
+	}
+	text = {
+		localization_key = SOV_raskovas_aviation_group_desc_default
+	}
+}
+defined_text = {
+	name = GetComeconName
+	text = {
+		trigger = {
+			NOT = {
+				has_government = communism
+			}
+		}
+		localization_key = SOV_comecon_dec_cat_name_alt
+	}
+	text = {
+		localization_key = SOV_comecon_dec_cat_name_default
+	}
+}
+defined_text = {
+	name = GetComeconDesc
+	text = {
+		trigger = {
+			NOT = {
+				has_government = communism
+			}
+		}
+		localization_key = SOV_comecon_dec_cat_desc_alt
+	}
+	text = {
+		localization_key = SOV_comecon_dec_cat_desc_default
+	}
+}
+defined_text = {
+	name = GetAppropriateFYPName
+	text = {
+		trigger = {
+			NOT = {
+				has_government = communism
+			}
+		}
+		localization_key = SOV_modify_fyp_ns_intro_alt_ns_name
+	}
+	text = {
+		localization_key = SOV_modify_fyp_ns_intro_default_ns_name
+	}
+}
+defined_text = {
+	name = GetReorganizeThePcOfHeavyIndustryName
+	text = {
+		trigger = {
+			NOT = {
+				has_government = communism
+			}
+		}
+		localization_key = SOV_reorganize_the_pc_of_heavy_industry_name_alt
+	}
+	text = {
+		localization_key = SOV_reorganize_the_pc_of_heavy_industry_name_default
+	}
+}
+defined_text = {
+	name = GetSovietAirforceNsName
+	text = {
+		trigger = {
+			NOT = {
+				has_government = communism
+			}
+		}
+		localization_key = SOV_modify_airforce_ns_intro_name_alt
+	}
+	text = {
+		localization_key = SOV_modify_airforce_ns_intro_name_default
+	}
+}
+defined_text = {
+	name = GetExpandTheRedFleetDesc
+	text = {
+		trigger = {
+			NOT = {
+				has_government = communism
+			}
+		}
+		localization_key = SOV_expand_the_red_fleet_desc_alt
+	}
+	text = {
+		localization_key = SOV_expand_the_red_fleet_desc_default
+	}
+}
+defined_text = {
+	name = GetNavalInfantryDesc
+	text = {
+		trigger = {
+			NOT = {
+				has_government = communism
+			}
+		}
+		localization_key = SOV_naval_infantry_desc_alt
+	}
+	text = {
+		localization_key = SOV_naval_infantry_desc_default
+	}
+}
+defined_text = {
+	name = GetPcOfTheUssrNavyName
+	text = {
+		trigger = {
+			NOT = {
+				has_government = communism
+			}
+		}
+		localization_key = SOV_pc_of_the_ussr_navy_alt
+	}
+	text = {
+		localization_key = SOV_pc_of_the_ussr_navy_default
+	}
+}
+defined_text = {
+	name = GetAppropriateRedFleetNsName
+	text = {
+		trigger = {
+			NOT = {
+				has_government = communism
+			}
+		}
+		localization_key = SOV_pc_of_the_ussr_navy_ns_name_alt
+	}
+	text = {
+		localization_key = SOV_pc_of_the_ussr_navy_ns_name_default
+	}
+}
+defined_text = {
+	name = GetFoundThePcdiName
+	text = {
+		trigger = {
+			NOT = {
+				has_government = communism
+			}
+		}
+		localization_key = SOV_found_the_pcdi_name_alt
+	}
+	text = {
+		localization_key = SOV_found_the_pcdi_name_default
+	}
+}
+defined_text = {
+	name = GetFoundThePcdiDesc
+	text = {
+		trigger = {
+			NOT = {
+				has_government = communism
+			}
+		}
+		localization_key = SOV_found_the_pcdi_desc_alt
+	}
+	text = {
+		localization_key = SOV_found_the_pcdi_desc_default
+	}
+}
+defined_text = {
+	name = GetPcOfMechanicalEngineeringName
+	text = {
+		trigger = {
+			NOT = {
+				has_government = communism
+			}
+		}
+		localization_key = SOV_pc_of_mechanical_engineering_name_alt
+	}
+	text = {
+		localization_key = SOV_pc_of_mechanical_engineering_name_default
+	}
+}
+defined_text = {
+	name = GetPcOfMortarArmamentName
+	text = {
+		trigger = {
+			NOT = {
+				has_government = communism
+			}
+		}
+		localization_key = SOV_pc_of_mortar_armament_name_alt
+	}
+	text = {
+		localization_key = SOV_pc_of_mortar_armament_name_default
+	}
+}
+defined_text = {
+	name = GetAppropriateRedArmyNsName
+	text = {
+		trigger = {
+			NOT = {
+				has_government = communism
+			}
+		}
+		localization_key = SOV_modify_the_red_army_ns_name_alt
+	}
+	text = {
+		localization_key = SOV_modify_the_red_army_ns_name_default
+	}
+}
+defined_text = {
+	name = GetThirdFiveYearPlanDesc
+	text = {
+		trigger = {
+			NOT = {
+				has_government = communism
+			}
+		}
+		localization_key = SOV_third_five_year_plan_desc_alt
+	}
+	text = {
+		localization_key = SOV_third_five_year_plan_desc_default
+	}
+}
+defined_text = {
+	name = GetImproveTheStalinLineName
+	text = {
+		trigger = {
+			NOT = {
+				has_government = communism
+			}
+		}
+		localization_key = SOV_improve_the_stalin_line_name_alt
+	}
+	text = {
+		localization_key = SOV_improve_the_stalin_line_name_default
+	}
+}
+defined_text = {
+	name = GetTheMolotovLineName
+	text = {
+		trigger = {
+			NOT = {
+				has_government = communism
+			}
+		}
+		localization_key = SOV_the_molotov_line_name_exiles
+	}
+	text = {
+		localization_key = SOV_the_molotov_line_name_default
+	}
+}
+defined_text = {
+	name = GetRehabilitatedMilitaryName
+	text = {
+		trigger = {
+			NOT = {
+				has_government = communism
+			}
+		}
+		localization_key = SOV_rehabilitated_military_desc_alt
+	}
+	text = {
+		localization_key = SOV_rehabilitated_military_desc_default
+	}
+}
+defined_text = {
+	name = GetBraceAgainstTheRedMenaceName
+	text = {
+		localization_key = TUR_brace_against_the_red_menace_generic
+	}
+}
+defined_text = {
+	name = GetBraceAgainstTheRedMenaceDesc
+	text = {
+		localization_key = TUR_brace_against_the_red_menace_generic_desc
+	}
+}
+defined_text = {
+	name = GetVictoryOrDeathAgainstCommunismName
+	text = {
+		localization_key = TUR_victory_or_death_against_communism_generic
+	}
+}
+defined_text = {
+	name = GetVictoryOrDeathAgainstCommunismDesc
+	text = {
+		localization_key = TUR_victory_or_death_against_communism_generic_desc
+	}
+}
+defined_text = {
+	name = SOV_kolomna_locomotive_plant_name_dynamic
+	text = {
+		localization_key = SOV_kolomna_locomotive_plant_default
+	}
+}

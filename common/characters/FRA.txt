@@ -1,0 +1,126 @@
+characters = {
+	FRA_edouard_daladier = {
+		name = FRA_edouard_daladier
+		portraits = {
+			civilian = {
+				large = GFX_portrait_FRA_edouard_daladier
+			}
+		}
+		country_leader = {
+			ideology = socialism
+			traits = { stout_defender }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	FRA_alphonse_juin = {
+		name = FRA_alphonse_juin
+		portraits = {
+			army = {
+				large = GFX_portrait_FRA_alphonse_juin
+				small = GFX_portrait_FRA_alphonse_juin_small
+			}
+		}
+		corps_commander = {
+			traits = { career_officer trait_cautious armor_officer }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 4
+			legacy_id = 0
+		}
+	}
+	FRA_alphonse_georges = {
+		name = FRA_alphonse_georges
+		portraits = {
+			army = {
+				small = "GFX_idea_alphonse_georges"
+			}
+			army = {
+				large = GFX_portrait_FRA_alphonse_georges
+			}
+		}
+		field_marshal = {
+			traits = { old_guard trait_cautious defensive_doctrine }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 2
+			legacy_id = 0
+			visible = {
+				NOT = {
+					has_country_flag = vichy_france
+				}
+			}
+		}
+	}
+	FRA_henri_giraud = {
+		name = FRA_henri_giraud
+		portraits = {
+			army = {
+				small = "GFX_idea_henri_giraud"
+			}
+			army = {
+				large = GFX_portrait_FRA_henri_giraud
+			}
+		}
+		corps_commander = {
+			traits = { career_officer trait_cautious infantry_officer trickster }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 2
+			legacy_id = 0
+		}
+	}
+	FRA_henry_freydenberg = {
+		name = FRA_henry_freydenberg
+		portraits = {
+			army = {
+				large = GFX_portrait_FRA_henry_freydenberg
+				small = GFX_portrait_FRA_henry_freydenberg_small
+			}
+		}
+		corps_commander = {
+			traits = { old_guard infantry_officer }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = 0
+			visible = {
+				NOT = {
+					has_country_flag = vichy_france
+				}
+			}
+		}
+	}
+	FRA_henri_marie_auguste_bineau = {
+		name = FRA_henri_marie_auguste_bineau
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_europe_3"
+			}
+		}
+	}
+	FRA_emile_muselier = {
+		name = FRA_emile_muselier
+		portraits = {
+			army = {
+				small = "GFX_idea_emile_muselier"
+			}
+		}
+	}
+	FRA_alfred_heurtaux = {
+		name = FRA_alfred_heurtaux
+		portraits = {
+			army = {
+				small = "GFX_idea_alfred_heurtaux"
+			}
+		}
+	}
+}

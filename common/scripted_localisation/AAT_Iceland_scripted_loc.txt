@@ -1,0 +1,6 @@
+defined_text = {
+	name = GetAmericanProtectionText
+	text = {
+		localization_key = ICE_american_protection_desc_standard
+	}
+}

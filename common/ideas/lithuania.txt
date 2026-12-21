@@ -1,0 +1,97 @@
+ideas = {
+	country = {
+		LIT_iron_wolf_idea_bad_1 = {
+			picture = LIT_iron_wolf_bad_1
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = no
+			}
+			removal_cost = -1
+			modifier = {
+				fascism_drift = 0.05
+				command_power_gain = -0.05
+				conscription_factor = -0.15
+				mobilization_laws_cost_factor = 0.1
+			}
+		}
+		LIT_iron_wolf_idea_bad_2 = {
+			picture = LIT_iron_wolf_bad_2
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = no
+			}
+			removal_cost = -1
+			modifier = {
+				fascism_drift = 0.1
+				command_power_gain = -0.1
+				conscription_factor = -0.25
+				mobilization_laws_cost_factor = 0.25
+			}
+		}
+		LIT_iron_wolf_idea_bad_3 = {
+			picture = LIT_iron_wolf_bad_3
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = no
+			}
+			removal_cost = -1
+			modifier = {
+				fascism_drift = 0.2
+				command_power_gain = -0.15
+				conscription_factor = -0.5
+				mobilization_laws_cost_factor = 0.5
+			}
+		}
+		LIT_iron_wolf_idea_bad_4 = {
+			picture = LIT_iron_wolf_bad_4
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = no
+			}
+			removal_cost = -1
+			modifier = {
+				fascism_drift = 0.35
+				command_power_gain = -0.3
+				conscription_factor = -0.75
+				mobilization_laws_cost_factor = 0.75
+			}
+		}
+		LIT_iron_wolf_idea_good_1 = {
+			picture = LIT_iron_wolf_bad_1
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				fascism_drift = 0.05
+				conscription_factor = 0.05
+			}
+		}
+		LIT_iron_wolf_idea_good_2 = {
+			picture = LIT_iron_wolf_bad_1
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.1
+				mobilization_laws_cost_factor = -0.2
+				command_power_gain = 0.15
+			}
+		}
+	}
+}

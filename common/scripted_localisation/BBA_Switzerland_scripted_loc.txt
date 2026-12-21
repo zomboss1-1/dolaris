@@ -1,0 +1,159 @@
+defined_text = {
+	name = SWI_GetCouncilor1name
+	text = {
+		localization_key = SWI_no_councilor
+	}
+}
+defined_text = {
+	name = SWI_GetCouncilor2name
+	text = {
+		localization_key = SWI_no_councilor
+	}
+}
+defined_text = {
+	name = SWI_GetCouncilor3name
+	text = {
+		localization_key = SWI_no_councilor
+	}
+}
+defined_text = {
+	name = SWI_GetPresidentName
+	text = {
+		localization_key = SWI_no_president
+	}
+}
+defined_text = {
+	name = SWI_get_country_angry_mission_title
+	text = {
+		localization_key = SWI_country_angry_mission_default
+	}
+}
+defined_text = {
+	name = SWI_get_fascist_neighbor
+	text = {
+		localization_key = SWI_generic_fascist_neighbor
+	}
+}
+defined_text = {
+	name = SWI_get_fascist_neighbor_cap
+	text = {
+		localization_key = SWI_generic_fascist_neighbor_cap
+	}
+}
+defined_text = {
+	name = SWI_get_fascist_neighbor_adjective
+}
+defined_text = {
+	name = SWI_Get_ousted_councilor_text_1
+	text = {
+		trigger = {
+			has_variable = SWI_councilor_1
+		}
+		localization_key = SWI_decision_remove_councilor_1_text
+	}
+	text = {
+		localization_key = SWI_councilor_ousted_alt_text
+	}
+}
+defined_text = {
+	name = SWI_Get_ousted_councilor_text_2
+	text = {
+		trigger = {
+			has_variable = SWI_councilor_2
+		}
+		localization_key = SWI_decision_remove_councilor_2_text
+	}
+	text = {
+		localization_key = SWI_councilor_ousted_alt_text
+	}
+}
+defined_text = {
+	name = SWI_Get_ousted_councilor_text_3
+	text = {
+		trigger = {
+			has_variable = SWI_councilor_3
+		}
+		localization_key = SWI_decision_remove_councilor_3_text
+	}
+	text = {
+		localization_key = SWI_councilor_ousted_alt_text
+	}
+}
+defined_text = {
+	name = SWI_influenced_state
+	text = {
+		localization_key = SWI_expansion_no_state
+	}
+}
+defined_text = {
+	name = SWI_pressed_state
+	text = {
+		localization_key = SWI_claiming_no_state_loc
+	}
+}
+defined_text = {
+	name = SWI_purchase_democratic_planes_title
+	text = {
+		localization_key = SWI_purchase_american_planes_other
+	}
+}
+defined_text = {
+	name = SWI_purchase_american_planes_second_paragraph
+	text = {
+		localization_key = SWI_american_planes_desc_other
+	}
+}
+defined_text = {
+	name = SWI_purchase_fascist_planes_name
+	text = {
+		localization_key = SWI_purchase_german_planes_alt
+	}
+}
+defined_text = {
+	name = SWI_FROM_or_fake_country_word
+	text = {
+		trigger = {
+			always = yes
+		}
+		localization_key = SWI_fake_country_word
+	}
+	text = {
+		localization_key = "[FROM.GetName]"
+	}
+}
+defined_text = {
+	name = SWI_renounce_guiding_princpiples_desc_loc
+	text = {
+		localization_key = SWI_renounce_guiding_principles_desc_council
+	}
+}
+defined_text = {
+	name = SWI_get_buy_ships_from_country_title
+	text = {
+		localization_key = SWI_buy_ships_from_country_generic
+	}
+}
+defined_text = {
+	name = GetDemandingAlpsParagraph
+}
+defined_text = {
+	name = SWI_only_independence_response
+	text = {
+		localization_key = SWI_no_alps_independence
+	}
+}
+defined_text = {
+	name = SWI_get_extra_election_paragraph
+}
+defined_text = {
+	name = SWI_get_temp_explanation_of_council_system
+}
+defined_text = {
+	name = SWI_country_to_appease_status_2
+}
+defined_text = {
+	name = SWI_get_correct_council_category_description
+	text = {
+		localization_key = SWI_federal_council_decisions_category_desc_dem
+	}
+}

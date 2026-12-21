@@ -1,0 +1,328 @@
+characters = {
+	CHL_arturo_alessandri = {
+		instance = {
+			allowed = {
+				has_dlc = "Trial of Allegiance"
+			}
+			name = CHL_arturo_alessandri
+			portraits = {
+				civilian = {
+					large = "GFX_Portrait_chile_arturo_alessandri"
+				}
+			}
+			country_leader = {
+				ideology = liberalism
+				traits = { JUNO_the_lion_of_tarapaca }
+				expire = "1965.1.1.1"
+				id = -1
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Trial of Allegiance"
+				}
+			}
+			name = CHL_arturo_alessandri
+			portraits = {
+				civilian = {
+					large = "GFX_Portrait_chile_arturo_alessandri"
+				}
+			}
+			country_leader = {
+				ideology = liberalism
+				expire = "1965.1.1.1"
+				id = -1
+			}
+		}
+	}
+	CHL_pedro_aguirre_cerda = {
+		instance = {
+			allowed = {
+				has_dlc = "Trial of Allegiance"
+			}
+			name = CHL_pedro_aguirre_cerda
+			portraits = {
+				civilian = {
+					large = GFX_portrait_CHL_pedro_aguirre_cerda
+					small = GFX_portrait_CHL_pedro_aguirre_cerda_small
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Trial of Allegiance"
+				}
+			}
+			name = CHL_pedro_aguirre_cerda
+			portraits = {
+				civilian = {
+					large = GFX_portrait_Pedro_Aguirre_Cerda
+				}
+			}
+			country_leader = {
+				ideology = socialism
+				expire = "1965.1.1.1"
+				id = -1
+			}
+		}
+	}
+	CHL_escudero_oscar_otárola = {
+		instance = {
+			allowed = {
+				has_dlc = "Trial of Allegiance"
+			}
+			name = CHL_escudero_oscar_otarola
+			portraits = {
+				army = {
+					large = GFX_portrait_CHL_escudero_oscar_otarola
+					small = GFX_portrait_CHL_escudero_oscar_otarola_small
+				}
+			}
+			corps_commander = {
+				traits = { trait_mountaineer inflexible_strategist }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 2
+				planning_skill = 2
+				logistics_skill = 1
+				legacy_id = -1
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Trial of Allegiance"
+				}
+			}
+			name = CHL_escudero_oscar_otarola
+			portraits = {
+				army = {
+					large = GFX_portrait_Escudero_Oscar_Otarola
+					small = GFX_portrait_Escudero_Oscar_Otarola_small
+				}
+			}
+			corps_commander = {
+				traits = { trait_mountaineer }
+				skill = 4
+				attack_skill = 4
+				defense_skill = 2
+				planning_skill = 4
+				logistics_skill = 3
+				legacy_id = -1
+			}
+		}
+	}
+	CHL_e_novoa_fuentes = {
+		instance = {
+			allowed = {
+				has_dlc = "Trial of Allegiance"
+			}
+			field_marshal = {
+				traits = { skilled_staffer organizer expert_delegator }
+				skill = 3
+				attack_skill = 2
+				defense_skill = 3
+				planning_skill = 2
+				logistics_skill = 3
+				legacy_id = -1
+				visible = {
+					always = yes
+				}
+			}
+			name = CHL_e_novoa_fuentes
+			portraits = {
+				army = {
+					large = GFX_portrait_CHL_e_novoa_fuentes
+					small = GFX_portrait_CHL_e_novoa_fuentes_small
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Trial of Allegiance"
+				}
+			}
+			name = CHL_e_novoa_fuentes
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_army_south_america_2"
+				}
+			}
+		}
+	}
+	CHL_arturo_espinoza_mujica = {
+		instance = {
+			allowed = {
+				has_dlc = "Trial of Allegiance"
+			}
+			corps_commander = {
+				traits = { infantry_leader }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 1
+				planning_skill = 1
+				logistics_skill = 1
+				legacy_id = -1
+				visible = {
+					NOT = {
+						OR = {
+							has_government = communism
+						}
+					}
+				}
+			}
+			name = CHL_arturo_espinoza_mujica
+			portraits = {
+				army = {
+					large = GFX_portrait_CHL_arturo_espinoza_mujica
+					small = GFX_portrait_CHL_arturo_espinoza_mujica_small
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Trial of Allegiance"
+				}
+			}
+			name = CHL_arturo_espinoza_mujica
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_army_south_america_4"
+				}
+			}
+		}
+	}
+	CHL_ernesto_m_orlando = {
+		name = CHL_ernesto_m_orlando
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_south_america_2"
+			}
+		}
+	}
+	CHL_ariosto_herrera = {
+		instance = {
+			allowed = {
+				has_dlc = "Trial of Allegiance"
+			}
+			corps_commander = {
+				traits = { media_personality infantry_leader }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 1
+				planning_skill = 1
+				logistics_skill = 1
+				legacy_id = -1
+				visible = {
+					NOT = {
+						OR = {
+							has_government = communism
+						}
+					}
+					OR = {
+						has_government = neutrality
+						has_government = democratic
+					}
+				}
+			}
+			name = CHL_ariosto_herrera
+			portraits = {
+				army = {
+					large = GFX_portrait_CHL_ariosto_herrera
+					small = GFX_portrait_CHL_ariosto_herrera_small
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Trial of Allegiance"
+				}
+			}
+			name = CHL_ariosto_herrera
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_air_south_america_1"
+				}
+			}
+		}
+	}
+	CHL_gustavo_ross_santa_maria = {
+		instance = {
+			allowed = {
+				has_dlc = "Trial of Allegiance"
+			}
+			name = CHL_gustavo_ross_santa_maria
+			portraits = {
+				civilian = {
+					large = GFX_portrait_CHL_gustavo_ross_santa_maria
+					small = GFX_portrait_CHL_gustavo_ross_santa_maria_small
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Trial of Allegiance"
+				}
+			}
+			name = CHL_gustavo_ross_santa_maria
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_political_advisor_south_america_1"
+				}
+			}
+		}
+	}
+	CHL_elias_lafertte_gavino = {
+		country_leader = {
+			ideology = marxism
+			expire = "1965.1.1.1"
+			id = -1
+			traits = { JUNO_the_workers_president }
+		}
+		name = CHL_elias_lafertte_gavino
+		portraits = {
+			civilian = {
+				large = GFX_portrait_CHL_elias_lafertte_gavino
+				small = GFX_portrait_CHL_elias_lafertte_gavino_small
+			}
+		}
+	}
+	CHL_carlos_ibanez = {
+		country_leader = {
+			ideology = centrism
+			expire = "1965.1.1.1"
+			id = -1
+			traits = { JUNO_the_general_president }
+		}
+		corps_commander = {
+			traits = { infantry_leader trait_mountaineer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+			legacy_id = -1
+			visible = {
+				NOT = {
+					has_government = communism
+				}
+			}
+		}
+		name = CHL_carlos_ibanez
+		portraits = {
+			civilian = {
+				large = GFX_portrait_CHL_carlos_ibanez
+				small = GFX_portrait_CHL_carlos_ibanez_small
+			}
+			army = {
+				large = GFX_portrait_CHL_carlos_ibanez_army
+			}
+		}
+	}
+}

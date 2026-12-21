@@ -1,0 +1,42 @@
+characters = {
+	HON_oswaldo_lopez_arellano = {
+		name = "Oswaldo López Arellano"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_navy_south_america_3"
+			}
+		}
+	}
+	HON_enrique_doll_rojas = {
+		name = "Enrique Doll Rojas"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_south_america_3"
+			}
+		}
+	}
+	HON_orlando_rodriguez_jimino = {
+		name = "Orlando Rodriguez Jimino"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_political_advisor_south_america_3"
+			}
+		}
+	}
+	HON_abraham_williams_calderon = {
+		name = "Abraham Williams Calderon"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_political_advisor_south_america_1"
+			}
+		}
+	}
+	HON_hernan_fernandez_silva = {
+		name = "Hernan Fernandez Silva"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_political_advisor_south_america_2"
+			}
+		}
+	}
+}

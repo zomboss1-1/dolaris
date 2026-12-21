@@ -1,0 +1,134 @@
+characters = {
+	EST_artur_sirk = {
+		name = EST_artur_sirk
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_EST_artur_sirk"
+			}
+			army = {
+				small = "GFX_idea_EST_artur_sirk"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = { HUN_popular_among_paramilitaries }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	EST_andres_larka = {
+		name = EST_andres_larka
+		portraits = {
+			army = {
+				large = "GFX_portrait_EST_andres_larka"
+				small = "GFX_idea_EST_andres_larka"
+			}
+			civilian = {
+				large = "GFX_portrait_EST_andres_larka"
+			}
+		}
+		field_marshal = {
+			traits = { old_guard }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 3
+			legacy_id = -1
+			visible = {
+				has_dlc = "No Step Back"
+			}
+		}
+	}
+	EST_otto_heinze = {
+		name = EST_otto_heinze
+		portraits = {
+			army = {
+				large = "GFX_portrait_EST_otto_heinze"
+				small = "GFX_idea_EST_otto_heinze"
+			}
+		}
+		corps_commander = {
+			traits = { BALTIC_anti_bolshevik }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = -1
+			visible = {
+				has_dlc = "No Step Back"
+			}
+		}
+	}
+	EST_aleksander_jaakson = {
+		name = EST_alexander_jaakson
+		portraits = {
+			army = {
+				large = "GFX_portrait_EST_aleksander_jaakson"
+				small = "GFX_idea_EST_aleksander_jaakson"
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer BALTIC_anti_bolshevik }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+			legacy_id = -1
+			visible = {
+				has_dlc = "No Step Back"
+			}
+		}
+	}
+	EST_alex_nirk = {
+		name = EST_alex_nirk
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_navy_europe_2"
+			}
+		}
+	}
+	EST_alfons_rebane = {
+		name = "Alfons Rebane"
+		portraits = {
+			army = {
+				large = "GFX_portrait_EST_alfons_rebane"
+				small = "GFX_idea_EST_alfons_rebane"
+			}
+		}
+	}
+	EST_oskar_eiriksson = {
+		name = EST_oskar_eiriksson
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_navy_europe_2"
+			}
+		}
+	}
+	EST_alfred_vendt = {
+		name = EST_alfred_vendt
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_navy_europe_3"
+			}
+		}
+	}
+	EST_august_rei = {
+		name = EST_august_rei
+		portraits = {
+			army = {
+				small = "GFX_idea_EST_august_rei"
+			}
+		}
+	}
+	EST_august_jakobson = {
+		name = EST_august_jakobson
+		portraits = {
+			army = {
+				small = "GFX_idea_EST_august_jakobson"
+			}
+		}
+	}
+}

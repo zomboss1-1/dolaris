@@ -17,10 +17,10 @@ set_technology = {
 recruit_character = PFZ_ariadna_janda
 
 set_popularities = {
-  monarchism = 5
+  fascism = 5
   democratic = 5
   neutrality = 85
-  anarchism = 5
+  communism = 5
 }
 
 set_politics = {

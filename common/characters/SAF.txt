@@ -1,0 +1,26 @@
+characters = {
+	SAF_adolf_malan = {
+		name = SAF_adolf_malan
+		portraits = {
+			army = {
+				small = "GFX_idea_SAF_adolf_malan"
+			}
+		}
+	}
+	SAF_abram_fischer = {
+		name = SAF_abram_fischer
+		portraits = {
+			army = {
+				small = "GFX_idea_SAF_abram_fischer"
+			}
+		}
+	}
+	SAF_e_g_jansen = {
+		name = SAF_e_g_jansen
+		portraits = {
+			army = {
+				small = "GFX_idea_SAF_e_g_jansen"
+			}
+		}
+	}
+}

@@ -1,0 +1,105 @@
+add_namespace = GOE_generic_events
+country_event = {
+	id = GOE_generic_events.2
+	title = GOE_generic_events.2.t
+	desc = GOE_generic_events.2.desc
+	picture = GFX_report_event_generic_sign_treaty2
+	is_triggered_only = yes
+	option = {
+		name = GOE_generic_events.2.a
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+country_event = {
+	id = GOE_generic_events.3
+	title = GOE_generic_events.3.t
+	desc = GOE_generic_events.3.desc
+	picture = GFX_report_event_generic_sign_treaty2
+	is_triggered_only = yes
+	option = {
+		name = GOE_generic_events.3.a
+		ai_chance = {
+			base = 1
+			modifier = {
+				factor = 20
+				is_historical_focus_on = yes
+			}
+		}
+		add_ai_strategy = {
+			type = conquer
+			id = FROM
+			value = 100
+		}
+		create_wargoal = {
+			target = FROM
+			type = puppet_wargoal_focus
+		}
+		FROM = {
+			country_event = {
+				id = GOE_generic_events.5
+				hours = 1
+			}
+		}
+	}
+	option = {
+		name = GOE_generic_events.3.b
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+country_event = {
+	id = GOE_generic_events.4
+	title = GOE_generic_events.4.t
+	desc = GOE_generic_events.4.desc
+	picture = GFX_report_event_generic_sign_treaty2
+	is_triggered_only = yes
+	option = {
+		name = GOE_generic_events.4.a
+		ai_chance = {
+			base = 1
+			modifier = {
+				factor = 20
+				is_historical_focus_on = no
+			}
+		}
+		add_ai_strategy = {
+			type = conquer
+			id = FROM
+			value = 100
+		}
+		create_wargoal = {
+			target = FROM
+			type = puppet_wargoal_focus
+		}
+		FROM = {
+			country_event = {
+				id = GOE_generic_events.5
+				hours = 1
+			}
+		}
+	}
+	option = {
+		name = GOE_generic_events.4.b
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+country_event = {
+	id = GOE_generic_events.5
+	title = GOE_generic_events.5.t
+	desc = GOE_generic_events.5.desc
+	picture = GFX_report_event_generic_sign_treaty2
+	is_triggered_only = yes
+	option = {
+		name = GOE_generic_events.5.a
+		ai_chance = {
+			base = 10
+		}
+		add_war_support = 0.1
+		add_political_power = 50
+	}
+}

@@ -1,0 +1,32 @@
+characters = {
+	SAU_abdulaziz_ibn_saud = {
+		name = SAU_abdulaziz_ibn_saud
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Abdulaziz_Ibn_Saud
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1.1"
+			traits = { SAU_unifier_of_central_arabia }
+			id = -1
+		}
+	}
+	SAU_ismail_ali_al_salhi = {
+		name = "Ismail Ali al-Salhi"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_europe_3"
+			}
+		}
+	}
+	SAU_ali_muhammed_khan = {
+		name = "Ali Muhammed Khan"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_arab_2"
+			}
+		}
+	}
+}

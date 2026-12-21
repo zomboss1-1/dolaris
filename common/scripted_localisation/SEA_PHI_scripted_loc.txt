@@ -1,0 +1,97 @@
+defined_text = {
+	name = GetAsianTradePartnersSiam
+	text = {
+		localization_key = generic_null
+	}
+}
+defined_text = {
+	name = GetAsianTradePartnersMalaya
+	text = {
+		localization_key = generic_null
+	}
+}
+defined_text = {
+	name = GetAsianTradePartnersDutchEastIndia
+	text = {
+		localization_key = generic_null
+	}
+}
+defined_text = {
+	name = MessageToMac
+}
+defined_text = {
+	name = MacOrGarrison
+	text = {
+		localization_key = PHI_american_garrison
+	}
+}
+defined_text = {
+	name = MacOrEisenhower
+	text = {
+		localization_key = PHI_eisenhower
+	}
+}
+defined_text = {
+	name = TreatyOfManilaToBeSigned
+}
+defined_text = {
+	name = ReconciliationWithSpain
+	text = {
+		trigger = {
+			has_country_flag = PHI_support_scw_faction_won
+		}
+		localization_key = PHI_reconciliation_with_spain_winner
+	}
+	text = {
+		trigger = {
+			has_country_flag = PHI_support_scw_faction_lost
+		}
+		localization_key = PHI_reconciliation_with_spain_loser
+	}
+	text = {
+		localization_key = PHI_reconciliation_with_spain_neutral
+	}
+}
+defined_text = {
+	name = PHI_GetTradedEquipment
+	text = {
+		trigger = {
+			check_variable = {
+				PHI.PHI_convoy_vars_equipment_type = 0
+			}
+		}
+		localization_key = infantry_equipment
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				PHI.PHI_convoy_vars_equipment_type = 1
+			}
+		}
+		localization_key = PHI_trucks
+	}
+	text = {
+		localization_key = artillery
+	}
+}
+defined_text = {
+	name = GetPHIEconomicModifier
+	text = {
+		localization_key = PHI_modify_the_great_depression_dynamic_modifier_tt
+	}
+}
+defined_text = {
+	name = IndependentOrNot
+	text = {
+		trigger = {
+			is_subject = yes
+		}
+		localization_key = PHI_treaty_of_manila_subject_desc
+	}
+	text = {
+		trigger = {
+			is_subject = no
+		}
+		localization_key = PHI_treaty_of_manila_independent_desc
+	}
+}

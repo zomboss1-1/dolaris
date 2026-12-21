@@ -1,0 +1,259 @@
+characters = {
+	ARG_agustin_pedro_justo = {
+		instance = {
+			allowed = {
+				has_dlc = "Trial of Allegiance"
+			}
+			name = ARG_agustin_pedro_justo
+			portraits = {
+				civilian = {
+					large = GFX_portrait_ARG_augustin_pedro_justo
+				}
+				army = {
+					small = "GFX_portrait_ARG_augustin_pedro_justo_military_small"
+				}
+			}
+			country_leader = {
+				ideology = moderatism
+				expire = "1965.1.1.1"
+				id = -1
+				traits = { ARG_fraudulent_industrialist }
+			}
+			corps_commander = {
+				traits = { politically_connected harsh_leader }
+				skill = 2
+				attack_skill = 1
+				defense_skill = 2
+				planning_skill = 2
+				logistics_skill = 1
+				legacy_id = -1
+				visible = {
+					NOT = {
+						has_government = communism
+					}
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Trial of Allegiance"
+				}
+			}
+			name = ARG_agustin_pedro_justo
+			portraits = {
+				civilian = {
+					large = GFX_portrait_Agustin_Pedro_Justo
+				}
+				army = {
+					small = "GFX_idea_generic_army_south_america_5"
+				}
+			}
+			country_leader = {
+				ideology = despotism
+				expire = "1965.1.1.1"
+				id = -1
+			}
+		}
+	}
+	ARG_fanny_edelman = {
+		instance = {
+			allowed = {
+				has_dlc = "Trial of Allegiance"
+			}
+			portraits = {
+				civilian = {
+					large = GFX_portrait_ARG_fanny_edelman_02
+				}
+				army = {
+					small = "GFX_portrait_ARG_fanny_edelman_02_military_small"
+				}
+			}
+			country_leader = {
+				ideology = marxism
+				expire = "1965.1.1.1"
+				id = -1
+				traits = { ARG_feminist_revolutionary }
+			}
+			corps_commander = {
+				traits = { war_hero }
+				skill = 3
+				attack_skill = 3
+				defense_skill = 2
+				planning_skill = 2
+				logistics_skill = 3
+				legacy_id = -1
+				visible = {
+					NOT = {
+						has_government = democratic
+						has_government = fascism
+						has_government = neutrality
+					}
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Trial of Allegiance"
+				}
+			}
+			portraits = {
+				civilian = {
+					large = GFX_portrait_Fanny_Edelman
+				}
+			}
+			country_leader = {
+				ideology = marxism
+				expire = "1965.1.1.1"
+				id = -1
+				traits = { ARG_feminist_revolutionary }
+			}
+		}
+	}
+	ARG_senor_hitler = {
+		name = ARG_senor_hitler
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_south_america_generic_leader_1"
+			}
+		}
+	}
+	ARG_arturo_rawson = {
+		instance = {
+			allowed = {
+				has_dlc = "Trial of Allegiance"
+			}
+			portraits = {
+				army = {
+					large = GFX_portrait_ARG_arturo_rawson
+					small = GFX_portrait_ARG_arturo_rawson_small
+				}
+			}
+			field_marshal = {
+				traits = { defensive_doctrine }
+				skill = 3
+				attack_skill = 4
+				defense_skill = 3
+				planning_skill = 1
+				logistics_skill = 2
+				legacy_id = -1
+				visible = {
+					NOT = {
+						has_government = communism
+					}
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Trial of Allegiance"
+				}
+			}
+			portraits = {
+				army = {
+					large = GFX_Portrait_South_America_Generic_land_4
+					small = GFX_portrait_ARG_arturo_rawson_small
+				}
+			}
+			field_marshal = {
+				traits = { defensive_doctrine }
+				skill = 3
+				attack_skill = 4
+				defense_skill = 3
+				planning_skill = 1
+				logistics_skill = 2
+				legacy_id = -1
+				visible = {
+					NOT = {
+						has_government = communism
+					}
+				}
+			}
+		}
+	}
+	ARG_alberto_teisaire = {
+		portraits = {
+			army = {
+				large = GFX_portrait_ARG_alberto_teisaire
+				small = GFX_portrait_ARG_alberto_teisaire_small
+			}
+		}
+		navy_leader = {
+			traits = { chief_engineer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 3
+			legacy_id = -1
+		}
+	}
+	ARG_eleazar_videla = {
+		instance = {
+			allowed = {
+				has_dlc = "Trial of Allegiance"
+			}
+			portraits = {
+				army = {
+					large = GFX_portrait_ARG_eleazar_videla
+					small = GFX_portrait_ARG_eleazar_videla_small
+				}
+			}
+			navy_leader = {
+				traits = { cuts_corners }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 2
+				maneuvering_skill = 2
+				coordination_skill = 1
+				legacy_id = -1
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Trial of Allegiance"
+				}
+			}
+			portraits = {
+				army = {
+					large = GFX_portrait_ARG_eduardo_avalos
+					small = GFX_portrait_ARG_eduardo_avalos_small
+				}
+			}
+		}
+	}
+	ARG_uribaldi_diaz_brittenberg = {
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_south_america_1"
+			}
+		}
+	}
+	ARG_hortensio_quijano = {
+		name = "Hortensio Quijano"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_south_america_1"
+			}
+		}
+	}
+	ARG_antonio_parodi = {
+		name = "Antonio Parodi"
+		portraits = {
+			army = {
+				small = "GFX_portrait_ARG_antonio_parodi_small"
+			}
+		}
+	}
+	ARG_heriberto_la_galine = {
+		name = "Heriberto La Galíne"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_navy_south_america_1"
+			}
+		}
+	}
+}

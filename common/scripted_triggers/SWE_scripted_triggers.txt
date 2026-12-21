@@ -1,0 +1,8 @@
+SWE_rapid_mob_manpower_law_trigger = {
+	hidden_trigger = {
+		always = no
+	}
+}
+SWE_refuge_for_revolutionaries_trigger = {
+	hidden_trigger = { }
+}

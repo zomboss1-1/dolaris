@@ -1,0 +1,19 @@
+ideas = {
+	country = {
+		SAF_king_edward = {
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				has_government = fascism
+			}
+			removal_cost = -1
+			picture = king_edward
+			modifier = {
+				stability_factor = 0.05
+				army_morale_factor = 0.02
+				army_org_factor = 0.02
+			}
+		}
+	}
+}

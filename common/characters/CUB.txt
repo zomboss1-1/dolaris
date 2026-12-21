@@ -1,0 +1,42 @@
+characters = {
+	CUB_enrique_c_rolas = {
+		name = "Enrique C. Rolas"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_south_america_1"
+			}
+		}
+	}
+	CUB_palaez_menendez = {
+		name = "Palaez Menendez"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_south_america_3"
+			}
+		}
+	}
+	CUB_eduardo_chibas = {
+		name = "Eduardo Chibas"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_south_america_3"
+			}
+		}
+	}
+	CUB_angel_gonzalez = {
+		name = "Angel Gonzalez"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_navy_south_america_2"
+			}
+		}
+	}
+	CUB_eugenio_molinet_castro = {
+		name = "Eugenio Molinet Castro"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_political_advisor_south_america_2"
+			}
+		}
+	}
+}

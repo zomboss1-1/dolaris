@@ -1,0 +1,655 @@
+characters = {
+	SOV_iosif_stalin = {
+		name = SOV_iosif_stalin
+		portraits = {
+			civilian = {
+				large = GFX_portrait_SOV_iosif_stalin
+			}
+			army = {
+				large = GFX_portrait_SOV_iosif_stalin
+				small = GFX_portrait_SOV_iosif_stalin_small
+			}
+		}
+		country_leader = {
+			ideology = stalinism
+			traits = { stalin_heart_of_steel }
+			expire = "1953.3.1.1"
+			id = -1
+		}
+	}
+	SOV_tsar_iosif_stalin = {
+		name = "Tsar Joseph I"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_SOV_tsar_stalin"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1953.3.1.1"
+			id = -1
+		}
+	}
+	SOV_tsar_vladimir_kirillovich = {
+		name = SOV_tsar_vladimir_kirillovich
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_SOV_vladimir_kirillovich"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1953.3.1.1"
+			id = -1
+			traits = { emperor_and_autocrat_of_all_the_russias }
+		}
+	}
+	SOV_tsar_vsevolod_ivanovich = {
+		name = SOV_tsar_vsevolod_ivanovich
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_SOV_vsevolod_ivanovich"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1953.3.1.1"
+			id = -1
+		}
+	}
+	SOV_metropolitan_meletius = {
+		name = SOV_metropolitan_meletius
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_SOV_patriarch_meletius"
+			}
+			army = {
+				small = "GFX_idea_SOV_patriarch_meletius"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1953.3.1.1"
+			id = -1
+			traits = { defier_of_the_sun_god supreme_representative_of_god_on_earth }
+		}
+	}
+	SOV_supreme_soviet = {
+		name = SOV_supreme_soviet
+		portraits = {
+			civilian = {
+				large = GFX_portrait_SOV_supreme_soviet
+			}
+		}
+	}
+	SOV_provisional_government = {
+		name = SOV_provisional_government
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_SOV_white_transitionary_council"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1953.3.1.1"
+			id = -1
+			traits = { emigre_connections desperate_gambit dysfunctional_assembly }
+		}
+	}
+	SOV_aleksandr_vasilevsky = {
+		name = SOV_aleksandr_vasilevsky
+		portraits = {
+			army = {
+				small = "GFX_idea_SOV_aleksandr_vasilevsky"
+				large = "GFX_portrait_SOV_aleksandr_vasilevsky"
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer politically_connected }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = 407
+			visible = {
+				NOT = {
+					has_character_flag = SOV_exiled_flag
+				}
+			}
+		}
+	}
+	SOV_ivan_konev = {
+		name = SOV_ivan_konev
+		portraits = {
+			army = {
+				small = "GFX_idea_SOV_ivan_konev"
+				large = "GFX_portrait_SOV_ivan_konev"
+			}
+		}
+		corps_commander = {
+			traits = { harsh_leader armor_officer politically_connected }
+			skill = 5
+			attack_skill = 4
+			defense_skill = 5
+			planning_skill = 2
+			logistics_skill = 5
+			legacy_id = 408
+			visible = {
+				NOT = {
+					has_character_flag = SOV_exiled_flag
+				}
+			}
+		}
+	}
+	SOV_ivan_chernyakhovsky = {
+		name = SOV_ivan_chernyakhovsky
+		portraits = {
+			army = {
+				large = "GFX_portrait_SOV_ivan_chernyakhovsky"
+				small = "GFX_idea_SOV_ivan_chernyakhovsky"
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 413
+			visible = {
+				NOT = {
+					has_character_flag = SOV_exiled_flag
+				}
+			}
+		}
+	}
+	SOV_issa_pliyev = {
+		name = SOV_issa_pliyev
+		portraits = {
+			army = {
+				large = "GFX_portrait_SOV_issa_pliyev"
+				small = "GFX_idea_SOV_issa_pliyev"
+			}
+		}
+		corps_commander = {
+			traits = { cavalry_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 0
+			visible = {
+				NOT = {
+					has_character_flag = SOV_exiled_flag
+				}
+			}
+		}
+	}
+	SOV_andrey_yeryomenko = {
+		name = SOV_andrey_yeryomenko
+		portraits = {
+			army = {
+				large = "GFX_portrait_SOV_andrey_yeryomenko"
+				small = GFX_portrait_SOV_andrey_yeryomenko_small
+			}
+		}
+		corps_commander = {
+			traits = { trait_reckless cavalry_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 412
+			visible = {
+				NOT = {
+					has_character_flag = SOV_exiled_flag
+				}
+			}
+		}
+	}
+	SOV_yakov_cherevichenko = {
+		name = SOV_yakov_cherevichenko
+		portraits = {
+			army = {
+				large = "GFX_portrait_SOV_yakov_cherevichenko"
+				small = "GFX_idea_SOV_yakov_cherevichenko"
+			}
+		}
+		corps_commander = {
+			traits = { cavalry_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = 0
+			visible = {
+				NOT = {
+					has_character_flag = SOV_exiled_flag
+				}
+			}
+		}
+	}
+	SOV_andrey_vlasov = {
+		name = SOV_andrey_vlasov
+		portraits = {
+			army = {
+				large = GFX_portrait_SOV_andrey_vlasov
+				small = GFX_portrait_SOV_andrey_vlasov_small
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer winter_specialist }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 1
+			logistics_skill = 3
+			legacy_id = 0
+			visible = {
+				always = yes
+			}
+		}
+	}
+	SOV_ivan_fedyuninsky = {
+		name = SOV_ivan_fedyuninsky
+		portraits = {
+			army = {
+				large = GFX_portrait_SOV_ivan_fedyuninsky
+				small = GFX_portrait_SOV_ivan_fedyuninsky_small
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 0
+			visible = {
+				NOT = {
+					has_character_flag = SOV_exiled_flag
+				}
+			}
+		}
+	}
+	SOV_aleksandr_gorbatov = {
+		name = SOV_aleksandr_gorbatov
+		portraits = {
+			army = {
+				large = GFX_portrait_SOV_aleksandr_gorbatov
+				small = GFX_portrait_SOV_aleksandr_gorbatov_small
+			}
+		}
+		corps_commander = {
+			traits = { career_officer cavalry_officer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 3
+			legacy_id = 0
+			visible = {
+				NOT = {
+					has_character_flag = SOV_exiled_flag
+				}
+			}
+		}
+	}
+	SOV_andrey_grechko = {
+		name = SOV_andrey_grechko
+		portraits = {
+			army = {
+				large = "GFX_portrait_SOV_andrey_grechko"
+				small = "GFX_idea_SOV_andrey_grechko"
+			}
+		}
+		corps_commander = {
+			traits = { cavalry_officer }
+			skill = 3
+			attack_skill = 1
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = 0
+			visible = {
+				NOT = {
+					has_character_flag = SOV_exiled_flag
+				}
+			}
+		}
+	}
+	SOV_arseny_golovko = {
+		name = SOV_arseny_golovko
+		portraits = {
+			navy = {
+				small = "GFX_idea_arseniy_golovko"
+			}
+			army = {
+				large = GFX_portrait_SOV_arseny_golovko
+			}
+		}
+		navy_leader = {
+			traits = { spotter arctic_water_expert }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			maneuvering_skill = 3
+			coordination_skill = 3
+			legacy_id = 409
+			visible = {
+				NOT = {
+					has_character_flag = SOV_exiled_flag
+				}
+			}
+		}
+	}
+	SOV_ivan_yumashev = {
+		name = SOV_ivan_yumashev
+		portraits = {
+			army = {
+				small = "GFX_idea_ivan_yumashev"
+			}
+		}
+	}
+	SOV_yakov_smushkevich = {
+		name = SOV_yakov_smushkevich
+		portraits = {
+			army = {
+				small = "GFX_idea_yakov_smushkevich"
+			}
+		}
+	}
+	SOV_aleksandr_golovanov = {
+		name = SOV_aleksandr_golovanov
+		portraits = {
+			army = {
+				small = "GFX_idea_alexander_golovanov"
+			}
+		}
+	}
+	SOV_aleksandr_yegorov = {
+		name = SOV_aleksandr_yegorov
+		portraits = {
+			army = {
+				small = "GFX_idea_aleksandr_yegorov"
+				large = "GFX_portrait_SOV_aleksandr_yegorov"
+			}
+		}
+		field_marshal = {
+			traits = { career_officer inflexible_strategist trait_reckless }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 2
+			legacy_id = 0
+			visible = {
+				NOT = {
+					has_character_flag = SOV_exiled_flag
+				}
+			}
+		}
+	}
+	SOV_aleksandr_novikov = {
+		name = SOV_aleksandr_novikov
+		portraits = {
+			army = {
+				small = "GFX_idea_alexander_novikov"
+			}
+		}
+	}
+	SOV_anton_denikin = {
+		name = SOV_anton_denikin
+		portraits = {
+			army = {
+				large = "GFX_portrait_SOV_anton_denikin"
+				small = "GFX_idea_SOV_anton_denikin"
+			}
+		}
+	}
+	SOV_aleksandr_rodzyanko = {
+		name = SOV_aleksandr_rodzyanko
+		portraits = {
+			army = {
+				large = "GFX_portrait_SOV_aleksandr_rodzyanko"
+				small = "GFX_idea_SOV_aleksandr_rodzyanko"
+			}
+		}
+	}
+	SOV_andrey_shkuro = {
+		name = SOV_andrey_shkuro
+		portraits = {
+			army = {
+				large = "GFX_portrait_SOV_andrey_shkuro"
+				small = "GFX_idea_SOV_andrey_shkuro"
+			}
+		}
+	}
+	SOV_lavrenty_beriya = { }
+	SOV_lev_trotsky = {
+		name = SOV_lev_trotsky
+		portraits = {
+			civilian = {
+				large = GFX_portrait_SOV_lev_trotsky
+			}
+			army = {
+				small = "GFX_idea_SOV_lev_trotsky"
+			}
+		}
+		allowed_civil_war = {
+			OR = {
+				AND = {
+					SOV_is_exiles = yes
+					has_government = communism
+				}
+			}
+		}
+	}
+	SOV_ivan_smirnov = {
+		name = SOV_ivan_smirnov
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_SOV_ivan_smirnov"
+			}
+			army = {
+				small = "GFX_idea_SOV_ivan_smirnov_imprisoned"
+			}
+		}
+		allowed_civil_war = {
+			OR = {
+				AND = {
+					SOV_is_exiles = yes
+					has_government = communism
+				}
+			}
+		}
+	}
+	SOV_ivar_smilga = {
+		name = SOV_ivar_smilga
+		portraits = {
+			army = {
+				small = "GFX_idea_SOV_ivar_smilga_imprisoned"
+			}
+		}
+		allowed_civil_war = {
+			OR = {
+				AND = {
+					SOV_is_exiles = yes
+					has_government = communism
+				}
+			}
+		}
+	}
+	SOV_yevgeny_preobrazhensky = {
+		name = SOV_yevgeny_preobrazhensky
+		portraits = {
+			army = {
+				small = "GFX_idea_SOV_yevgeny_preobrazhensky"
+			}
+		}
+		allowed_civil_war = {
+			OR = {
+				AND = {
+					SOV_is_exiles = yes
+					has_government = communism
+				}
+			}
+		}
+	}
+	SOV_aleksandr_shlyapnikov = {
+		name = SOV_aleksandr_shlyapnikov
+		portraits = {
+			army = {
+				small = "GFX_idea_SOV_aleksandr_shlyapnikov_imprisoned"
+			}
+		}
+		allowed_civil_war = {
+			OR = {
+				AND = {
+					SOV_is_exiles = yes
+					has_government = communism
+				}
+			}
+		}
+	}
+	SOV_aleksey_rykov = {
+		name = SOV_aleksey_rykov
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_SOV_aleksey_rykov"
+			}
+			army = {
+				small = "GFX_idea_SOV_aleksey_rykov"
+			}
+		}
+		allowed_civil_war = {
+			OR = {
+				SOV_is_right_opposition = yes
+				AND = {
+					SOV_is_exiles = yes
+					has_government = communism
+				}
+			}
+		}
+	}
+	SOV_patriarch_sergy = {
+		name = SOV_patriarch_sergy
+		portraits = {
+			army = {
+				small = "GFX_idea_SOV_patriarch_sergy"
+			}
+		}
+		allowed_civil_war = {
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+		}
+	}
+	SOV_metropolitan_anastasy = {
+		name = SOV_metropolitan_anastasy
+		portraits = {
+			army = {
+				small = "GFX_idea_SOV_metropolitan_anastasy"
+			}
+		}
+		allowed_civil_war = {
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+		}
+	}
+	SOV_metropolitan_nikolay = {
+		name = SOV_metropolitan_nikolay
+		portraits = {
+			army = {
+				small = "GFX_idea_SOV_metropolitan_nikolay"
+			}
+		}
+		allowed_civil_war = {
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+		}
+	}
+	SOV_metropolitan_aleksy = {
+		name = SOV_metropolitan_aleksy
+		portraits = {
+			army = {
+				small = "GFX_idea_SOV_metropolitan_aleksy"
+			}
+		}
+		allowed_civil_war = {
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+		}
+	}
+	SOV_anastasy_vonsyatsky = {
+		name = SOV_anastasy_vonsyatsky
+		portraits = {
+			army = {
+				small = "GFX_idea_SOV_anastasy_vonsyatsky"
+			}
+		}
+		allowed_civil_war = {
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+		}
+	}
+	SOV_aleksandr_kazembek = {
+		name = SOV_aleksandr_kazembek
+		portraits = {
+			army = {
+				small = "GFX_idea_SOV_aleksandr_kazembek"
+			}
+		}
+		allowed_civil_war = {
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+		}
+	}
+	SOV_aleksandr_prokofyev_seversky = {
+		name = SOV_aleksandr_prokofyev_seversky
+		portraits = {
+			army = {
+				small = "GFX_idea_SOV_aleksandr_prokofyev_seversky"
+			}
+		}
+		allowed_civil_war = {
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+		}
+	}
+	SOV_igor_kurchatov = {
+		name = SOV_igor_kurchatov
+		portraits = {
+			army = {
+				large = GFX_portrait_SOV_igor_kurchatov
+				small = GFX_idea_igor_kurchatov
+			}
+		}
+		scientist = {
+			traits = { scientist_trait_nuclear_specialist scientist_trait_fast_learner }
+			skills = {
+				specialization_nuclear = 2
+				specialization_naval = 2
+			}
+		}
+	}
+}

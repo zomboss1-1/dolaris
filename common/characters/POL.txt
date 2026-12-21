@@ -1,0 +1,190 @@
+characters = {
+	POL_anna_andersson = {
+		name = "Anastasia Romanov"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_POL_anna_anderson"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { the_last_romanov_maybe }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	POL_karl_albrecht = {
+		name = POL_karl_albrecht
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_POL_karl_albrecht"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { patriot_king }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	POL_sejmik_regency = {
+		name = POL_sejmik_regency
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_POL_Sejmik_Regency"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	POL_ignacy_moscicki = {
+		name = POL_ignacy_moscicki
+		portraits = {
+			army = {
+				small = GFX_portrait_POL_ignacy_moscicki_small
+			}
+			civilian = {
+				large = "GFX_portrait_POL_ignacy_moscicki"
+			}
+		}
+		country_leader = {
+			ideology = oligarchism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	POL_walery_slawek = {
+		name = POL_walery_slawek
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_POL_walery_slawek"
+			}
+			army = {
+				small = "GFX_idea_POL_walery_slawek"
+			}
+		}
+	}
+	POL_maria_koszutska = {
+		name = POL_maria_koszutska
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_POL_maria_koszutska"
+			}
+		}
+		gender = female
+		country_leader = {
+			ideology = marxism
+			traits = { leftist_independent }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	POL_wladyslaw_raczkiewicz = {
+		name = POL_wladyslaw_raczkiewicz
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_POL_wladyslaw_raczkiewicz"
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = { democratic_restorationist }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	POL_pavel_bermondt_avalov = {
+		name = POL_pavel_bermondt_avalov
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_POL_pavel_bermondt_avlov"
+			}
+			army = {
+				large = "GFX_portrait_POL_pavel_bermondt_avlov"
+			}
+		}
+	}
+	POL_roman_dmowski = {
+		name = POL_roman_dmowski
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_POL_roman_dmowski"
+			}
+			army = {
+				small = GFX_portrait_POL_roman_dmowski_small
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			expire = "1965.1.1.1"
+			id = -1
+			traits = { father_of_polish_nationalism }
+		}
+	}
+	POL_edward_rydzsmigly = {
+		name = POL_edward_rydz_smigly
+		portraits = {
+			army = {
+				large = "GFX_portrait_POL_edward_rydz_smigly"
+				small = "GFX_idea_POL_edward_rydz_smigly"
+			}
+			civilian = {
+				large = "GFX_portrait_POL_edward_rydz_smigly"
+			}
+		}
+		field_marshal = {
+			traits = { old_guard POL_sanation_right_leader thorough_planner politically_connected }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+	POL_wanda_wasilewska = {
+		name = POL_wanda_wasilewska
+		portraits = {
+			army = {
+				small = "GFX_idea_POL_wanda_wasilewska"
+			}
+		}
+		gender = female
+	}
+	POL_irena_anders = {
+		name = POL_irena_anders
+		portraits = {
+			army = {
+				small = "GFX_idea_POL_irena_anders"
+			}
+		}
+		gender = female
+	}
+	POL_edward_osobka_morawski = {
+		name = POL_edward_osobka_morawski
+		portraits = {
+			army = {
+				small = "GFX_idea_POL_edward_osobka_morawski"
+			}
+		}
+	}
+	POL_aleksander_kakowski = {
+		name = POL_aleksander_kakowski
+		portraits = {
+			army = {
+				small = "GFX_idea_POL_aleksander_kakowski"
+			}
+		}
+	}
+	POL_eugeniusz_kwiatkowiski = {
+		name = POL_eugeniusz_kwiatkowiski
+		portraits = {
+			army = {
+				small = "GFX_idea_POL_eugeniusz_kwiatkowiski"
+			}
+		}
+	}
+}

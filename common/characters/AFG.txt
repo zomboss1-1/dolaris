@@ -1,0 +1,48 @@
+characters = {
+	AFG_akram_sattari = {
+		name = AFG_akram_sattari
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Akram_Sattari
+			}
+		}
+		country_leader = {
+			ideology = socialism
+			traits = { captain_of_industry dealbroker }
+			expire = "1955.1.1.12"
+			id = -1
+		}
+	}
+	AFG_asadullah_seraj_khan = {
+		name = AFG_asadullah_seraj_khan
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_arab_1"
+			}
+		}
+	}
+	AFG_azam_ataullah = {
+		name = AFG_azam_ataullah
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_arab_2"
+			}
+		}
+	}
+	AFG_ali_muhammed_khan = {
+		name = AFG_ali_muhammed_khan
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_arab_1"
+			}
+		}
+	}
+	AFG_aalem_daana = {
+		name = AFG_aalem_daana
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_navy_arab_3"
+			}
+		}
+	}
+}
