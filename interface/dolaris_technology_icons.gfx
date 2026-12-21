@@ -1,19 +1,86 @@
 spriteTypes = {
 	spriteType = {
         name = GFX_early_infantry_arms_medium
-        texturefile = gfx/technology/generic_rifle.png
+        texturefile = gfx/technology/infantry_1.png
 	}
 	spriteType = {
         name = GFX_basic_infantry_arms_medium
-        texturefile = gfx/technology/generic_rifle.png
+        texturefile = gfx/technology/infantry_2.png
 	}
 	spriteType = {
         name = GFX_infantry_arms_medium
-        texturefile = gfx/technology/generic_rifle.png
+        texturefile = gfx/technology/infantry_3.png
 	}
 	spriteType = {
 		name = GFX_improved_infantry_arms_I_medium
-		texturefile = gfx/technology/generic_rifle.png
-
+		texturefile = gfx/technology/infantry_4.png
+	}
+	spriteType = {
+		name = GFX_improved_infantry_arms_II_medium
+		texturefile = gfx/technology/infantry_5.png
+	}
+	spriteType = {
+		name = GFX_improved_infantry_arms_III_medium
+		texturefile = gfx/technology/infantry_6.png
+	}
+	spriteType = {
+		name = GFX_mobile_flamethrower
+		texturefile = gfx/technology/flamethrower.png
+	}
+	spriteType = {
+		name = GFX_improved_flamethrower
+		texturefile = gfx/technology/flamethrower2.png
+	}
+	spriteType = {
+		name = GFX_infantry_kit_I
+		texturefile = gfx/technology/infantry_kit.png
+	}
+	spriteType = {
+		name = GFX_infantry_kit_II
+		texturefile = gfx/technology/infantry_kit2.png
+	}
+	spriteType = {
+		name = GFX_infantry_kit_III
+		texturefile = gfx/technology/infantry_kit3.png
+	}
+	spriteType = {
+		name = GFX_infantry_kit_IV
+		texturefile = gfx/technology/infantry_kit4.png
+	}
+	spriteType = {
+		name = GFX_small_arms_improvement_I
+		texturefile = gfx/technology/infantry_weapons.png
+	}
+	spriteType = {
+		name = GFX_small_arms_improvement_II
+		texturefile = gfx/technology/infantry_weapons2.png
+	}
+	spriteType = {
+		name = GFX_small_arms_improvement_III
+		texturefile = gfx/technology/infantry_weapons3.png
+	}
+	spriteType = {
+		name = GFX_support_I
+		texturefile = gfx/technology/support_weapons.png
+	}
+	spriteType = {
+		name = GFX_support_II
+		texturefile = gfx/technology/support_weapons2.png
+	}
+	spriteType = {
+		name = GFX_support_III
+		texturefile = gfx/technology/support_weapons3.png
+	}
+	spriteType = {
+		name = GFX_support_IV
+		texturefile = gfx/technology/support_weapons4.png
+	}
+	spriteType = {
+		name = GFX_support_V
+		texturefile = gfx/technology/support_weapons5.png
+	}
+	spriteType = {
+		name = GFX_support_VI
+		texturefile = gfx/technology/support_weapons6.png
 	}
 }
