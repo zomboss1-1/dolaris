@@ -1,0 +1,12 @@
+defined_text = {
+	name = CHL_taking_back_patagonia_key
+}
+defined_text = {
+	name = CHL_taking_back_patagonia_desc_key
+}
+defined_text = {
+	name = CHL_devalue_the_peso_key
+}
+defined_text = {
+	name = CHL_devalue_the_peso_key_desc_key
+}

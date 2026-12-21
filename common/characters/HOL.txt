@@ -1,0 +1,88 @@
+characters = {
+	HOL_anton_mussert = {
+		name = HOL_anton_mussert
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_hol_anton_mussert"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = { leider }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	HOL_wilhelmina = {
+		name = HOL_wilhelmina
+		gender = female
+		country_leader = {
+			expire = "1965.1.1"
+			ideology = centrism
+			traits = { wilhelmina disdain_for_politicians_1 queen_of_the_people }
+		}
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_HOL_wilhelmina"
+			}
+		}
+	}
+	HOL_izaak_reijnders = {
+		name = HOL_izaak_reijnders
+		portraits = {
+			army = {
+				large = "GFX_portrait_hol_izaak_reijnders"
+				small = "GFX_idea_HOL_izaak_reijnders"
+			}
+		}
+		field_marshal = {
+			traits = { old_guard inflexible_strategist trait_reckless }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 3
+			legacy_id = 980
+		}
+	}
+	HOL_adrianus_rudolphus_van_den_bent = {
+		name = HOL_adrianus_rudolphus_van_den_bent
+		portraits = {
+			army = {
+				small = "GFX_idea_HOL_adrianus_rudolphus_van_den_bent"
+			}
+		}
+	}
+	HOL_antonie_pannekoek = {
+		name = HOL_antonie_pannekoek
+		portraits = {
+			army = {
+				small = "GFX_idea_HOL_antonie_pannekoek"
+			}
+		}
+	}
+	HOL_anton_de_kom = {
+		name = HOL_anton_de_kom
+		portraits = {
+			army = {
+				small = "GFX_idea_HOL_anton_de_kom"
+			}
+		}
+	}
+	HOL_adriaan_dijxhoorn = {
+		name = HOL_adriaan_dijxhoorn
+		portraits = {
+			army = {
+				small = "GFX_idea_HOL_adriaan_dijxhoorn"
+			}
+		}
+	}
+	HOL_prince_bernhard = {
+		name = HOL_prince_bernhard
+		portraits = {
+			army = {
+				small = "GFX_idea_HOL_prince_bernhard"
+			}
+		}
+	}
+}

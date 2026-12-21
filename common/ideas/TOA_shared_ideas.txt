@@ -1,0 +1,207 @@
+ideas = {
+	country = {
+		SMB_dreadnought_debt_fake_for_tooltip = {
+			allowed = {
+				always = yes
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = ger_mefo_bills_payment
+			modifier = {
+				consumer_goods_factor = 0.05
+			}
+		}
+		SMB_dreadnought_debt_usa = {
+			allowed = {
+				always = yes
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = ger_mefo_bills_payment
+			modifier = {
+				consumer_goods_factor = 0.05
+			}
+		}
+		SMB_dreadnought_debt_eng = {
+			allowed = {
+				always = yes
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = ger_mefo_bills_payment
+			modifier = {
+				consumer_goods_factor = 0.05
+			}
+		}
+		SMB_dreadnought_debt_fra = {
+			allowed = {
+				always = yes
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = ger_mefo_bills_payment
+			modifier = {
+				consumer_goods_factor = 0.05
+			}
+		}
+		SMB_dreadnought_debt_ger = {
+			allowed = {
+				always = yes
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = ger_mefo_bills_payment
+			modifier = {
+				consumer_goods_factor = 0.05
+			}
+		}
+		SMB_dreadnought_debt_ita = {
+			allowed = {
+				always = yes
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = ger_mefo_bills_payment
+			modifier = {
+				consumer_goods_factor = 0.05
+			}
+		}
+		SMB_dreadnought_debt_jap = {
+			allowed = {
+				always = yes
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = ger_mefo_bills_payment
+			modifier = {
+				consumer_goods_factor = 0.05
+			}
+		}
+		SMB_dreadnought_payments = {
+			allowed = {
+				always = yes
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = ger_mefo_bills_payment
+			modifier = {
+				consumer_goods_factor = -0.05
+			}
+		}
+		SMB_MTG_naval_arms_race_legacy = {
+			allowed = {
+				always = no
+			}
+			cancel = { }
+			allowed_civil_war = {
+				always = no
+			}
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				production_speed_dockyard_factor = -0.4
+				industrial_capacity_dockyard = -0.15
+				production_cost_max_ship_hull_cruiser = 5300
+				production_cost_max_ship_hull_heavy = 10000
+				production_cost_max_ship_hull_carrier = 9500
+			}
+		}
+		SMB_organization_of_american_states_member = {
+			allowed = {
+				always = yes
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = generic_flexible_foreign_policy
+			modifier = {
+				army_core_defence_factor = 0.05
+				army_core_attack_factor = 0.05
+			}
+		}
+		USA_monroe_doctrine_idea = {
+			picture = generic_usa_conflict
+			allowed = { }
+			allowed_civil_war = {
+				always = yes
+			}
+			on_add = {
+				hidden_effect = {
+					if = {
+						limit = {
+							is_subject = no
+						}
+						add_to_array = {
+							global.monroe_doctrine_countries_to_destabilize = ROOT
+						}
+						ROOT = {
+							capital_scope = {
+								add_to_array = {
+									global.monroe_doctrine_capitals_to_destabilize = THIS
+								}
+							}
+						}
+					}
+				}
+			}
+			on_remove = {
+				hidden_effect = {
+					if = {
+						limit = {
+							is_in_array = {
+								array = global.monroe_doctrine_countries_to_destabilize
+								value = ROOT
+							}
+						}
+						remove_from_array = {
+							global.monroe_doctrine_countries_to_destabilize = ROOT
+						}
+					}
+					if = {
+						limit = {
+							ROOT = {
+								capital_scope = {
+									is_in_array = {
+										array = global.monroe_doctrine_capitals_to_destabilize
+										value = THIS
+									}
+								}
+							}
+						}
+						ROOT = {
+							capital_scope = {
+								remove_from_array = {
+									global.monroe_doctrine_capitals_to_destabilize = THIS
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+		USA_monroe_doctrine_enforcer = {
+			picture = generic_usa_conflict
+			allowed = { }
+			allowed_civil_war = {
+				always = yes
+			}
+		}
+	}
+	hidden_ideas = { }
+}

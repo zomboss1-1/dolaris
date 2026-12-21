@@ -1,0 +1,862 @@
+JUNO_set_shared_military_branch_defaults = {
+	set_variable = {
+		ROOT.JUNO_army_modifier_experience_gain_army_factor = 0.0
+	}
+	set_variable = {
+		ROOT.JUNO_army_modifier_experience_loss_factor = 0.00
+	}
+	set_variable = {
+		ROOT.JUNO_army_modifier_experience_gain_army = 0.02
+	}
+	set_variable = {
+		ROOT.JUNO_army_production_speed_arms_factory_factor = 0.00
+	}
+	set_variable = {
+		ROOT.JUNO_army_modifier_army_org_factor = 0.00
+	}
+	set_variable = {
+		ROOT.JUNO_army_operative_slot = 0
+	}
+	set_variable = {
+		ROOT.JUNO_supply_combat_penalties_on_core_factor = 0.00
+	}
+	set_variable = {
+		ROOT.JUNO_modifier_production_speed_supply_node_factor = 0.00
+	}
+	set_variable = {
+		ROOT.JUNO_army_modifier_army_core_defence_factor = 0.00
+	}
+	set_variable = {
+		ROOT.JUNO_army_modifier_army_armor_defence_factor = 0.00
+	}
+	set_variable = {
+		ROOT.JUNO_army_modifier_army_armor_attack_factor = 0.00
+	}
+	set_variable = {
+		ROOT.JUNO_army_modifier_army_attack_speed_factor = 0.00
+	}
+	set_variable = {
+		ROOT.JUNO_army_modifier_army_artillery_attack_factor = 0.00
+	}
+	set_variable = {
+		ROOT.JUNO_army_modifier_army_artillery_defence_factor = 0.00
+	}
+	set_variable = {
+		ROOT.JUNO_army_modifier_production_speed_anti_air_building_factor = 0.00
+	}
+	set_variable = {
+		ROOT.JUNO_army_modifier_conscription = 0.00
+	}
+	set_variable = {
+		ROOT.JUNO_army_modifier_training_time_factor = 0.00
+	}
+	set_variable = {
+		ROOT.JUNO_army_modifier_conscription_factor = 0.00
+	}
+	set_variable = {
+		ROOT.JUNO_army_modifier_army_defence_factor = 0.00
+	}
+	set_variable = {
+		ROOT.JUNO_army_modifier_army_attack_factor = 0.00
+	}
+	set_variable = {
+		ROOT.JUNO_army_modifier_special_forces_cap = 0.00
+	}
+	set_variable = {
+		ROOT.JUNO_army_modifier_industrial_capacity_factory = 0.00
+	}
+	set_variable = {
+		ROOT.JUNO_army_modifier_special_forces_out_of_supply_factor = 0.00
+	}
+	set_variable = {
+		ROOT.JUNO_army_modifier_extra_marine_supply_grace = 0
+	}
+	set_variable = {
+		ROOT.JUNO_army_modifier_max_planning_factor = 0
+	}
+	set_variable = {
+		ROOT.JUNO_army_modifier_planning_speed_factor = 0
+	}
+	set_variable = {
+		ROOT.JUNO_army_modifier_max_command_power_mult = 0
+	}
+	set_variable = {
+		ROOT.JUNO_army_modifier_command_power_gain_mult = 0
+	}
+	set_variable = {
+		ROOT.JUNO_army_modifier_acclimatization_cold_climate_gain_factor = 0
+	}
+	set_variable = {
+		ROOT.JUNO_army_modifier_acclimatization_hot_climate_gain_factor = 0
+	}
+	set_variable = {
+		ROOT.JUNO_navy_experience_gain_navy_factor = 0.02
+	}
+	set_variable = {
+		ROOT.JUNO_navy_mines_planting_by_fleets_factor = 0.0
+	}
+	set_variable = {
+		ROOT.JUNO_navy_navy_anti_air_attack_factor = 0.0
+	}
+	set_variable = {
+		ROOT.JUNO_navy_navy_spirit_category_type_cost_factor = 0
+	}
+	set_variable = {
+		ROOT.JUNO_navy_convoy_retreat_speed = 0
+	}
+	set_variable = {
+		ROOT.JUNO_navy_refit_speed = 0
+	}
+	set_variable = {
+		ROOT.JUNO_navy_spotting_chance = 0
+	}
+	set_variable = {
+		ROOT.JUNO_navy_repair_speed_factor = 0
+	}
+	set_variable = {
+		ROOT.JUNO_navy_production_speed_dockyard_factor = 0
+	}
+	set_variable = {
+		ROOT.JUNO_navy_industrial_capacity_dockyard = 0
+	}
+	set_variable = {
+		ROOT.JUNO_navy_extra_marine_supply_grace = 0
+	}
+	set_variable = {
+		ROOT.JUNO_navy_naval_invasion_capacity = 0
+	}
+	set_variable = {
+		ROOT.JUNO_navy_naval_mines_effect_reduction = 0
+	}
+	set_variable = {
+		ROOT.JUNO_navy_experience_gain_navy_unit_factor = 0
+	}
+	set_variable = {
+		ROOT.JUNO_navy_naval_coordination = 0
+	}
+	set_variable = {
+		ROOT.JUNO_navy_naval_equipment_upgrade_xp_cost = 0
+	}
+	set_variable = {
+		ROOT.JUNO_naval_morale_factor = 0
+	}
+	set_variable = {
+		ROOT.JUNO_screening_efficiency = 0
+	}
+	set_variable = {
+		ROOT.JUNO_convoy_escort_efficiency = 0
+	}
+	set_variable = {
+		ROOT.JUNO_navy_capital_ship_defence_factor = 0
+	}
+	set_variable = {
+		ROOT.JUNO_naval_accidents_chance = 0
+	}
+	set_variable = {
+		ROOT.JUNO_navy_screen_defence_factor = 0
+	}
+	set_variable = {
+		ROOT.JUNO_modifier_production_speed_coastal_bunker_factor = 0
+	}
+	set_variable = {
+		ROOT.JUNO_airforce_modifier_air_doctrine_cost_factor = 0.0
+	}
+	set_variable = {
+		ROOT.JUNO_airforce_modifier_air_ace_generation_chance_factor = 0.0
+	}
+	set_variable = {
+		ROOT.JUNO_airforce_modifier_air_range_factor = 0.0
+	}
+	set_variable = {
+		ROOT.JUNO_airforce_modifier_air_superiority_efficiency = 0.0
+	}
+	set_variable = {
+		ROOT.JUNO_airforce_modifier_air_intercept_efficiency = 0.0
+	}
+	set_variable = {
+		ROOT.JUNO_airforce_modifier_air_mission_xp_gain_factor = 0.0
+	}
+	set_variable = {
+		ROOT.JUNO_airforce_modifier_air_agility_factor = 0.0
+	}
+	set_variable = {
+		ROOT.JUNO_airforce_modifier_ground_attack_factor = 0.0
+	}
+	set_variable = {
+		ROOT.JUNO_airforce_modifier_experience_gain_air = 0.02
+	}
+	set_variable = {
+		ROOT.JUNO_army_modifier_industrial_capacity_factory_airfoce = 0.00
+	}
+	set_variable = {
+		ROOT.JUNO_airforce_modifier_conscription_factor = 0.00
+	}
+	set_variable = {
+		ROOT.JUNO_airforce_modifier_air_strategic_bomber_bombing_factor = 0.00
+	}
+	set_variable = {
+		ROOT.JUNO_airforce_modifier_air_cas_present_factor = 0.00
+	}
+	set_variable = {
+		ROOT.JUNO_airforce_modifier_air_defence_factor = 0
+	}
+}
+JUNO_pick_navy_modifier_tt = {
+	custom_effect_tooltip = JUNO_modify_south_american_navy_ns_intro
+}
+SMB_get_dreadnoughts_from_country = { }
+SMB_purchase_dreadnoughts_tt_gen = {
+	custom_effect_tooltip = SMB_purchase_dreadnought_tt
+	custom_effect_tooltip = SMB_purchase_dreadnought_tt_2
+	effect_tooltip = {
+		add_timed_idea = {
+			idea = SMB_dreadnought_debt_fake_for_tooltip
+			days = 365
+		}
+	}
+}
+SMB_naval_jap_advisors_effect = {
+	add_to_variable = {
+		JUNO_navy_spotting_chance = 0.05
+		tooltip = spotting_chance_tt
+	}
+	add_to_variable = {
+		JUNO_naval_morale_factor = 0.05
+		tooltip = naval_morale_factor_tt
+	}
+}
+SMB_naval_usa_advisors_effect = {
+	add_to_variable = {
+		JUNO_navy_navy_anti_air_attack_factor = 0.05
+		tooltip = navy_anti_air_attack_factor_tt
+	}
+	add_to_variable = {
+		JUNO_convoy_escort_efficiency = 0.05
+		tooltip = convoy_escort_efficiency_tt
+	}
+}
+SMB_naval_eng_advisors_effect = {
+	add_to_variable = {
+		JUNO_navy_capital_ship_defence_factor = 0.05
+		tooltip = navy_capital_ship_defense_factor_tt
+	}
+	add_to_variable = {
+		JUNO_navy_industrial_capacity_dockyard = 0.05
+		tooltip = industrial_capacity_dockyard_tt
+	}
+}
+SMB_naval_fra_advisors_effect = {
+	add_to_variable = {
+		JUNO_navy_screen_defence_factor = 0.05
+		tooltip = navy_screen_defence_factor_tt
+	}
+}
+SMB_naval_ita_advisors_effect = {
+	add_to_variable = {
+		JUNO_navy_convoy_retreat_speed = 0.05
+		tooltip = convoy_retreat_speed_tt
+	}
+}
+SMB_naval_ger_advisors_effect = {
+	add_to_variable = {
+		JUNO_navy_naval_coordination = 0.05
+		tooltip = naval_coordination_tt
+	}
+}
+SMB_naval_sov_advisors_effect = {
+	add_to_variable = {
+		production_speed_dockyard_factor_tt = 0.05
+		tooltip = spotting_chance_tt
+	}
+}
+CHL_mapuche_conflict_level_up = {
+	custom_effect_tooltip = CHL_mapuche_conflict_up_tt
+	if = {
+		limit = {
+			has_idea = CHL_the_mapuche_conflict_much_worse
+			NOT = {
+				has_country_flag = CHL_no_more_mapuche_conflict
+			}
+		}
+		swap_ideas = {
+			remove_idea = CHL_the_mapuche_conflict_much_worse
+			add_idea = CHL_the_mapuche_conflict_rebellion
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = CHL_the_mapuche_conflict_worse
+			NOT = {
+				has_country_flag = CHL_no_more_mapuche_conflict
+			}
+		}
+		swap_ideas = {
+			remove_idea = CHL_the_mapuche_conflict_worse
+			add_idea = CHL_the_mapuche_conflict_much_worse
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = CHL_the_mapuche_conflict
+			NOT = {
+				has_country_flag = CHL_no_more_mapuche_conflict
+			}
+		}
+		swap_ideas = {
+			remove_idea = CHL_the_mapuche_conflict
+			add_idea = CHL_the_mapuche_conflict_worse
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = CHL_the_mapuche_conflict_calmed
+			NOT = {
+				has_country_flag = CHL_no_more_mapuche_conflict
+			}
+		}
+		swap_ideas = {
+			remove_idea = CHL_the_mapuche_conflict_calmed
+			add_idea = CHL_the_mapuche_conflict
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = CHL_the_mapuche_conflict_near_gone
+			NOT = {
+				has_country_flag = CHL_no_more_mapuche_conflict
+			}
+		}
+		swap_ideas = {
+			remove_idea = CHL_the_mapuche_conflict_near_gone
+			add_idea = CHL_the_mapuche_conflict_calmed
+		}
+	}
+	else_if = {
+		limit = {
+			NOT = {
+				has_idea = CHL_the_mapuche_conflict_near_gone
+				has_idea = CHL_the_mapuche_conflict_rebellion
+			}
+			NOT = {
+				has_country_flag = CHL_no_more_mapuche_conflict
+			}
+		}
+		add_ideas = CHL_the_mapuche_conflict_near_gone
+	}
+}
+CHL_mapuche_conflict_level_down = {
+	custom_effect_tooltip = CHL_mapuche_conflict_down_tt
+	if = {
+		limit = {
+			has_idea = CHL_the_mapuche_conflict_near_gone
+		}
+		effect_tooltip = {
+			swap_ideas = {
+				remove_idea = CHL_the_mapuche_conflict_near_gone
+				add_idea = CHL_mapuche_conflict_done
+			}
+		}
+		hidden_effect = {
+			remove_ideas = CHL_the_mapuche_conflict_near_gone
+		}
+	}
+	if = {
+		limit = {
+			has_idea = CHL_the_mapuche_conflict_calmed
+		}
+		swap_ideas = {
+			remove_idea = CHL_the_mapuche_conflict_calmed
+			add_idea = CHL_the_mapuche_conflict_near_gone
+		}
+	}
+	if = {
+		limit = {
+			has_idea = CHL_the_mapuche_conflict
+		}
+		swap_ideas = {
+			remove_idea = CHL_the_mapuche_conflict
+			add_idea = CHL_the_mapuche_conflict_calmed
+		}
+	}
+	if = {
+		limit = {
+			has_idea = CHL_the_mapuche_conflict_worse
+		}
+		swap_ideas = {
+			remove_idea = CHL_the_mapuche_conflict_worse
+			add_idea = CHL_the_mapuche_conflict
+		}
+	}
+	if = {
+		limit = {
+			has_idea = CHL_the_mapuche_conflict_much_worse
+		}
+		swap_ideas = {
+			remove_idea = CHL_the_mapuche_conflict_much_worse
+			add_idea = CHL_the_mapuche_conflict_worse
+		}
+	}
+	if = {
+		limit = {
+			has_idea = CHL_the_mapuche_conflict_rebellion
+		}
+		swap_ideas = {
+			remove_idea = CHL_the_mapuche_conflict_rebellion
+			add_idea = CHL_the_mapuche_conflict_much_worse
+		}
+	}
+}
+CHL_anarchic_society_level_down = {
+	if = {
+		limit = {
+			OR = {
+				has_idea = idea_CHL_near_anarchic_society
+				has_idea = idea_CHL_near_anarchic_society_2
+				has_idea = idea_CHL_near_anarchic_society_3
+				has_idea = idea_CHL_near_anarchic_society_4
+			}
+		}
+		custom_effect_tooltip = CHL_anarchic_society_level_down_tt
+	}
+	if = {
+		limit = {
+			has_idea = idea_CHL_near_anarchic_society
+			NOT = {
+				has_country_flag = CHL_no_more_anarchy_flag
+			}
+		}
+		swap_ideas = {
+			remove_idea = idea_CHL_near_anarchic_society
+			add_idea = idea_CHL_near_anarchic_society_2
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = idea_CHL_near_anarchic_society_2
+			NOT = {
+				has_country_flag = CHL_no_more_anarchy_flag
+			}
+		}
+		swap_ideas = {
+			remove_idea = idea_CHL_near_anarchic_society_2
+			add_idea = idea_CHL_near_anarchic_society_3
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = idea_CHL_near_anarchic_society_3
+			NOT = {
+				has_country_flag = CHL_no_more_anarchy_flag
+			}
+		}
+		swap_ideas = {
+			remove_idea = idea_CHL_near_anarchic_society_3
+			add_idea = idea_CHL_near_anarchic_society_4
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = idea_CHL_near_anarchic_society_4
+			NOT = {
+				has_country_flag = CHL_no_more_anarchy_flag
+			}
+		}
+		remove_ideas = idea_CHL_near_anarchic_society_4
+	}
+}
+CHL_anarchic_society_level_up = {
+	if = {
+		limit = {
+			NOT = {
+				has_country_flag = CHL_no_more_anarchy_flag
+			}
+		}
+		custom_effect_tooltip = CHL_anarchic_society_up_tt
+	}
+	if = {
+		limit = {
+			has_idea = idea_CHL_near_anarchic_society
+			NOT = {
+				has_country_flag = CHL_no_more_anarchy_flag
+			}
+		}
+		add_war_support = -0.05
+		add_stability = -0.05
+		add_political_power = -50
+	}
+	else_if = {
+		limit = {
+			has_idea = idea_CHL_near_anarchic_society_2
+			NOT = {
+				has_country_flag = CHL_no_more_anarchy_flag
+			}
+		}
+		swap_ideas = {
+			remove_idea = idea_CHL_near_anarchic_society_2
+			add_idea = idea_CHL_near_anarchic_society
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = idea_CHL_near_anarchic_society_3
+			NOT = {
+				has_country_flag = CHL_no_more_anarchy_flag
+			}
+		}
+		swap_ideas = {
+			remove_idea = idea_CHL_near_anarchic_society_3
+			add_idea = idea_CHL_near_anarchic_society_2
+		}
+	}
+	else_if = {
+		limit = {
+			has_idea = idea_CHL_near_anarchic_society_4
+			NOT = {
+				has_country_flag = CHL_no_more_anarchy_flag
+			}
+		}
+		swap_ideas = {
+			remove_idea = idea_CHL_near_anarchic_society_4
+			add_idea = idea_CHL_near_anarchic_society_3
+		}
+	}
+	else_if = {
+		limit = {
+			NOT = {
+				OR = {
+					has_idea = idea_CHL_near_anarchic_society_4
+					has_idea = idea_CHL_near_anarchic_society
+				}
+			}
+			NOT = {
+				has_country_flag = CHL_no_more_anarchy_flag
+			}
+		}
+		add_ideas = idea_CHL_near_anarchic_society_4
+	}
+}
+CHL_one_more_fascist_focus_done = {
+	custom_effect_tooltip = CHL_one_more_fascist_focus_done_tt
+	if = {
+		limit = {
+			has_country_flag = CHL_no_fascist_focuses_done
+		}
+		clr_country_flag = CHL_no_fascist_focuses_done
+		set_country_flag = CHL_1_fascist_focus_done
+	}
+	else_if = {
+		limit = {
+			has_country_flag = CHL_1_fascist_focus_done
+		}
+		clr_country_flag = CHL_1_fascist_focus_done
+		set_country_flag = CHL_2_fascist_focus_done
+	}
+	else_if = {
+		limit = {
+			has_country_flag = CHL_2_fascist_focus_done
+		}
+		clr_country_flag = CHL_2_fascist_focus_done
+		set_country_flag = CHL_3_fascist_focus_done
+	}
+	else_if = {
+		limit = {
+			has_country_flag = CHL_3_fascist_focus_done
+		}
+		clr_country_flag = CHL_3_fascist_focus_done
+		set_country_flag = CHL_4_fascist_focus_done
+	}
+	else_if = {
+		limit = {
+			has_country_flag = CHL_4_fascist_focus_done
+		}
+		clr_country_flag = CHL_4_fascist_focus_done
+		set_country_flag = CHL_5_fascist_focus_done
+	}
+	else_if = {
+		limit = {
+			has_country_flag = CHL_5_fascist_focus_done
+		}
+		clr_country_flag = CHL_5_fascist_focus_done
+		set_country_flag = CHL_6_fascist_focus_done
+	}
+	else_if = {
+		limit = {
+			has_country_flag = CHL_6_fascist_focus_done
+		}
+		clr_country_flag = CHL_6_fascist_focus_done
+		set_country_flag = CHL_7_fascist_focus_done
+	}
+	else_if = {
+		limit = {
+			has_country_flag = CHL_7_fascist_focus_done
+		}
+		clr_country_flag = CHL_7_fascist_focus_done
+		set_country_flag = CHL_8_fascist_focus_done
+	}
+}
+CHL_set_up_american_resistance_states = {
+	for_each_scope_loop = {
+		array = global.countries
+		if = {
+			limit = {
+				exists = no
+				any_core_state = {
+					OR = {
+						is_on_continent = south_america
+						is_on_continent = north_america
+					}
+					OWNER = {
+						NOT = {
+							is_in_faction_with = ROOT
+						}
+						NOT = {
+							tag = ROOT
+						}
+					}
+				}
+			}
+			every_core_state = {
+				limit = {
+					OR = {
+						is_on_continent = south_america
+						is_on_continent = north_america
+					}
+					has_resistance = yes
+				}
+			}
+		}
+	}
+}
+JUNO_create_rosita_serrano_operative = { }
+JUNO_create_osmar_hellmuth_operative = { }
+BRA_remove_economy_modifier = {
+	effect_tooltip = { }
+}
+BRA_setup_colonized_countries_to_liberate_array = {
+	hidden_effect = {
+		for_each_scope_loop = {
+			array = global.countries
+			if = {
+				limit = {
+					exists = no
+					any_state = {
+						is_core_of = PREV
+						is_on_continent = south_america
+						OWNER = {
+							NOT = {
+								is_in_faction_with = ROOT
+							}
+							NOT = {
+								tag = ROOT
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}
+BRA_communist_cw_transfer_chars = { }
+BRA_mio_military_factory = {
+	random_core_state = {
+		limit = {
+			free_building_slots = {
+				building = arms_factory
+				size > 0
+				include_locked = yes
+			}
+			is_owned_and_controlled_by = ROOT
+			NOT = {
+				has_dynamic_modifier = {
+					modifier = BRA_neglected_state_dynamic_modifier
+				}
+			}
+		}
+		add_extra_state_shared_building_slots = 1
+		add_building_construction = {
+			type = arms_factory
+			level = 1
+			instant_build = yes
+		}
+	}
+}
+USA_add_monroe_doctrine_to_target = { }
+VEN_blockade_countries = {
+	if = {
+		limit = {
+			event_target:blockade_target = {
+				NOT = {
+					original_tag = ROOT
+				}
+				NOT = {
+					has_government = ROOT
+				}
+				NOT = {
+					has_non_aggression_pact_with = ROOT
+				}
+				NOT = {
+					has_guaranteed = ROOT
+				}
+				ROOT = {
+					NOT = {
+						has_guaranteed = PREV
+					}
+				}
+			}
+		}
+		event_target:blockade_target = {
+			news_event = {
+				id = TOA_ven_blockade.2
+				hours = 1
+			}
+			ROOT = {
+				add_to_array = {
+					array = ven_countries_that_are_under_embargo
+					value = PREV
+				}
+			}
+		}
+		hidden_effect = {
+			if = {
+				limit = {
+					event_target:blockade_target = {
+						is_in_faction = yes
+					}
+				}
+				every_country = {
+					limit = {
+						event_target:blockade_target = {
+							OR = {
+								PREV = {
+									is_in_faction_with = PREV
+								}
+								PREV = {
+									is_subject_of = PREV
+								}
+							}
+						}
+					}
+					ROOT = {
+						add_to_array = {
+							array = ven_countries_that_are_under_embargo
+							value = PREV
+						}
+					}
+					news_event = {
+						id = TOA_ven_blockade.2
+						hours = 1
+					}
+				}
+			}
+		}
+	}
+}
+BRA_select_leader_flag = {
+	if = {
+		limit = {
+			has_country_leader = {
+				ruling_only = yes
+				character = BRA_armando_de_sales_oliveira
+			}
+		}
+		set_country_flag = BRA_adso_president_flag
+	}
+	else_if = {
+		if = {
+			limit = {
+				has_country_leader = {
+					ruling_only = yes
+					character = BRA_anisio_teixeira
+				}
+			}
+			set_country_flag = BRA_ansio_president_flag
+		}
+	}
+	else_if = {
+		if = {
+			limit = {
+				has_country_leader = {
+					ruling_only = yes
+					character = BRA_minervino_de_oliveira
+				}
+			}
+			set_country_flag = BRA_mdo_president_flag
+		}
+	}
+	else_if = {
+		if = {
+			limit = {
+				has_country_leader = {
+					ruling_only = yes
+					character = BRA_lindolfo_collor
+				}
+			}
+			set_country_flag = BRA_collor_president_flag
+		}
+	}
+	else_if = {
+		if = {
+			limit = {
+				has_country_leader = {
+					ruling_only = yes
+					character = BRA_eurico_gaspar_dutra
+				}
+			}
+			set_country_flag = BRA_dutra_president_flag
+		}
+	}
+}
+BRA_clear_leader_flags = {
+	clr_country_flag = BRA_adso_president_flag
+	clr_country_flag = BRA_ansio_president_flag
+	clr_country_flag = BRA_mdo_president_flag
+	clr_country_flag = BRA_collor_president_flag
+	clr_country_flag = BRA_dutra_president_flag
+}
+BRA_clr_country_leader_role = {
+	if = {
+		limit = {
+			has_country_flag = BRA_adso_president_flag
+		}
+		remove_country_leader_role = {
+			character = BRA_armando_de_sales_oliveira
+			ideology = liberalism
+		}
+	}
+	else_if = {
+		limit = {
+			has_country_flag = BRA_ansio_president_flag
+		}
+		remove_country_leader_role = {
+			character = BRA_anisio_teixeira
+			ideology = liberalism
+		}
+	}
+	else_if = {
+		limit = {
+			has_country_flag = BRA_mdo_president_flag
+		}
+		remove_country_leader_role = {
+			character = BRA_minervino_de_oliveira
+			ideology = liberalism
+		}
+	}
+	else_if = {
+		limit = {
+			has_country_flag = BRA_collor_president_flag
+		}
+		remove_country_leader_role = {
+			character = BRA_lindolfo_collor
+			ideology = liberalism
+		}
+	}
+	else_if = {
+		limit = {
+			has_country_flag = BRA_dutra_president_flag
+		}
+		remove_country_leader_role = {
+			character = BRA_eurico_gaspar_dutra
+			ideology = conservatism
+		}
+	}
+}

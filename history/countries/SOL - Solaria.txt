@@ -15,10 +15,10 @@ set_technology = {
 }
 
 set_popularities = {
-  monarchism = 30
+  fascism = 30
   democratic = 40
   neutrality = 20
-  anarchism = 10
+  communism = 10
 }
 
 set_politics = {

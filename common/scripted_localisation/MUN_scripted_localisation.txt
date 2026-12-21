@@ -1,0 +1,169 @@
+defined_text = {
+	name = CZE_revive_the_czechoslovak_legion
+	text = {
+		trigger = {
+			has_government = communism
+		}
+		localization_key = CZE_revive_the_czechoslovak_legion_communist
+	}
+	text = {
+		localization_key = CZE_revive_the_czechoslovak_legion_default
+	}
+}
+defined_text = {
+	name = CZE_continue_with_snejdareks_plan
+	text = {
+		localization_key = CZE_continue_with_snejdareks_plan_default
+	}
+}
+defined_text = {
+	name = CZE_go_with_vojcechovskys_plan
+	text = {
+		localization_key = CZE_go_with_vojcechovskys_plan_default
+	}
+}
+defined_text = {
+	name = GetAntiSovietFocusName
+	text = {
+		localization_key = CZE_strike_at_the_heart_of_bolshevism_2
+	}
+}
+defined_text = {
+	name = CZE_skoda_fast_optimization_tt_dynamic_local
+	text = {
+		trigger = {
+			has_country_flag = CZE_skoda_optimization_raise_fast
+		}
+		localization_key = CZE_skoda_fast_optimization_tt_on_dynamic
+	}
+	text = {
+		localization_key = CZE_skoda_fast_optimization_tt_off_dynamic
+	}
+}
+defined_text = {
+	name = CZE_current_skoda_priority_dynamic_local
+	text = {
+		trigger = {
+			NOT = {
+				any_core_state = {
+					is_controlled_by = ROOT
+				}
+			}
+		}
+		localization_key = CZE_current_skoda_priority_dynamic_local_no_core
+	}
+}
+defined_text = {
+	name = SkodaGetIndustryFocusIdeaEffects
+}
+defined_text = {
+	name = SkodaGetInfantryFocusIdeaEffects
+}
+defined_text = {
+	name = SkodaGetTankFocusIdeaEffects
+}
+defined_text = {
+	name = SkodaGetPlaneFocusIdeaEffects
+}
+defined_text = {
+	name = SkodaGetNavalFocusIdeaEffects
+}
+defined_text = {
+	name = CZE_divide_nation_image_dynamic
+	text = {
+		trigger = {
+			has_country_flag = CZE_a_divided_nation_sudentenland_germans_dynamic_local_set
+		}
+		localization_key = GFX_report_event_bul_making_bricks_for_school
+	}
+	text = {
+		trigger = {
+			has_country_flag = CZE_a_divided_nation_sudentenland_germans_cooperate_dynamic_local_set
+		}
+		localization_key = GFX_report_event_gre_megali_conference_signing
+	}
+	text = {
+		trigger = {
+			has_country_flag = CZE_a_divided_nation_czech_states_dynamic_local_set
+		}
+		localization_key = GFX_report_event_france_tank_production
+	}
+	text = {
+		trigger = {
+			has_country_flag = CZE_a_divided_nation_tesinko_poles_dynamic_local_set
+		}
+		localization_key = GFX_report_event_generic_rally_3
+	}
+	text = {
+		trigger = {
+			has_country_flag = CZE_a_divided_nation_slovakia_states_dynamic_local_set
+		}
+		localization_key = GFX_report_event_generic_peaceful_annexation
+	}
+	text = {
+		trigger = {
+			has_country_flag = CZE_a_divided_nation_hungarian_states_dynamic_local_set
+		}
+		localization_key = GFX_report_event_generic_rally
+	}
+	text = {
+		trigger = {
+			has_country_flag = CZE_a_divided_nation_ukrainian_states_dynamic_local_set
+		}
+		localization_key = GFX_report_event_generic_rally2
+	}
+	text = {
+		localization_key = GFX_report_event_generic_strike
+	}
+}
+defined_text = {
+	name = CZE_divide_nation_title_dynamic
+	text = {
+		trigger = {
+			OR = {
+				has_country_flag = CZE_a_divided_nation_sudentenland_germans_dynamic_local_set
+				has_country_flag = CZE_a_divided_nation_sudentenland_germans_cooperate_dynamic_local_set
+			}
+		}
+		localization_key = CZE_divide_nation_title_dynamic_sudentenland
+	}
+	text = {
+		trigger = {
+			has_country_flag = CZE_a_divided_nation_czech_states_dynamic_local_set
+		}
+		localization_key = CZE_divide_nation_title_dynamic_czech_states
+	}
+	text = {
+		trigger = {
+			has_country_flag = CZE_a_divided_nation_tesinko_poles_dynamic_local_set
+		}
+		localization_key = CZE_divide_nation_title_dynamic_tesinko_poles
+	}
+	text = {
+		trigger = {
+			has_country_flag = CZE_a_divided_nation_slovakia_states_dynamic_local_set
+		}
+		localization_key = CZE_divide_nation_title_dynamic_slovakia_states
+	}
+	text = {
+		trigger = {
+			has_country_flag = CZE_a_divided_nation_hungarian_states_dynamic_local_set
+		}
+		localization_key = CZE_divide_nation_title_dynamic_hungarian_states
+	}
+	text = {
+		trigger = {
+			has_country_flag = CZE_a_divided_nation_ukrainian_states_dynamic_local_set
+		}
+		localization_key = CZE_divide_nation_title_dynamic_ukrainian_states
+	}
+	text = {
+		localization_key = MUN_czech.1032.t
+	}
+}
+defined_text = {
+	name = CZE_get_fascist_threats_desc
+	text = {
+		localization_key = CZE_destroy_the_fascist_threats_desc_backup
+	}
+}

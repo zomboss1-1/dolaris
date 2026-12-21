@@ -1,6 +1,6 @@
-ai_monarchism = {
+ai_fascism = {
 	enable = {
-		has_government = monarchism
+		has_government = fascism
 	}
 	annex_randomness = 0
 	liberate_randomness = 0

@@ -45,7 +45,7 @@ focus_tree = {
 			base = 1
 			modifier = {
 				factor = 98
-				has_government = monarchism
+				has_government = fascism
 			}
 		}
 
@@ -68,7 +68,7 @@ focus_tree = {
 		completion_reward = {
 			add_political_power = 50
 			add_popularity = {
-				ideology = monarchism
+				ideology = fascism
 				popularity = 0.10
 			}
 			add_popularity = {
@@ -89,7 +89,7 @@ focus_tree = {
 
 		available = {
 			NOT = {
-				has_government = monarchism
+				has_government = fascism
 			}
 		}
 
@@ -98,8 +98,8 @@ focus_tree = {
 		completion_reward = {
 			start_civil_war = {
 				ideology = ROOT
-				ruling_party = monarchism
-				size = party_popularity@monarchism
+				ruling_party = fascism
+				size = party_popularity@fascism
 			}
 		}
 	}
@@ -115,7 +115,7 @@ focus_tree = {
 
 		available = {
 			NOT = {
-				has_government = monarchism
+				has_government = fascism
 			}
 		}
 		
@@ -142,12 +142,12 @@ focus_tree = {
 		mutually_exclusive = { focus = gen_light_the_match focus = gen_by_legal_means_only }
 
 		available = {
-			has_government = monarchism
+			has_government = fascism
 		}
 		
 		completion_reward = {
 			add_popularity = {
-				ideology = monarchism
+				ideology = fascism
 				popularity = 0.15
 
 			}
@@ -357,7 +357,7 @@ focus_tree = {
 				add_building_construction = {
 					type = bunker
 					level = 3
-					insant_build = yes
+					instant_build = yes
 					province = {
 						all_provinces = yes
 						limit_to_border = yes
@@ -476,7 +476,7 @@ focus_tree = {
 				popularity = -0.10
 			}
 			add_popularity = {
-				ideology = monarchism
+				ideology = fascism
 				popularity = -0.10
 			}
 		}
@@ -751,7 +751,7 @@ focus_tree = {
 				popularity = 10
 			}
 			add_popularity = {
-				ideology = monarchism
+				ideology = fascism
 				popularity = -10
 			}
 		}
@@ -1419,7 +1419,7 @@ focus_tree = {
 		cost = 5
 
 		completion_reward = {
-			add_idea = gen_controlled_operations
+			add_ideas = gen_controlled_operations
 		}
 	}
 
@@ -1482,8 +1482,8 @@ focus_tree = {
 				}
 			}
 			else = {
-				add_idea = gen_controlled_operations4
-				remove_idea = gen_controlled_operations2
+				add_ideas = gen_controlled_operations4
+				remove_ideas = gen_controlled_operations2
 			}
 		}
 	}
@@ -1647,7 +1647,7 @@ focus_tree = {
 			add_tech_bonus = {
 				bonus = 0.5
 				uses = 2
-				tech = submarine_tech
+				category = submarine_tech
 			}
 		}
 	}

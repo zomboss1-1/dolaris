@@ -1,0 +1,744 @@
+defined_text = {
+	name = GetPoliticalStruggleDesc
+	text = {
+		trigger = {
+			has_country_flag = wtt_political_struggle
+		}
+		localization_key = CHI_political_power_struggle_desc_active
+	}
+	text = {
+		localization_key = "CHI_political_power_struggle_desc_not_active"
+	}
+}
+defined_text = {
+	name = GetHowToUnlockStruggle
+	text = {
+		localization_key = "WTT_unlock_struggle_leader"
+	}
+}
+defined_text = {
+	name = GetIsNationalLeadershipTakeOverInProgress
+	text = {
+		trigger = {
+			has_global_flag = wtt_national_leadership_takeover_in_progress
+		}
+		localization_key = WTT_taking_over_national_leadership_by
+	}
+	text = {
+		localization_key = "WTT_power_struggle_ongoing"
+	}
+}
+defined_text = {
+	name = GetPoliticalSupport_CHI
+	text = {
+		trigger = {
+			has_event_target = scope_CHI
+		}
+		localization_key = CHI_political_support
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetPoliticalSupport_PRC
+	text = {
+		trigger = {
+			has_event_target = scope_PRC
+		}
+		localization_key = PRC_political_support
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetPoliticalSupport_GXC
+	text = {
+		trigger = {
+			has_event_target = scope_GXC
+		}
+		localization_key = GXC_political_support
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetPoliticalSupport_YUN
+	text = {
+		trigger = {
+			has_event_target = scope_YUN
+		}
+		localization_key = YUN_political_support
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetPoliticalSupport_SHX
+	text = {
+		trigger = {
+			has_event_target = scope_SHX
+		}
+		localization_key = SHX_political_support
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetPoliticalSupport_XSM
+	text = {
+		trigger = {
+			has_event_target = scope_XSM
+		}
+		localization_key = XSM_political_support
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetPoliticalSupport_SIK
+	text = {
+		trigger = {
+			has_event_target = scope_SIK
+		}
+		localization_key = SIK_political_support
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetFullPoliticalSupport_CHI
+	text = {
+		trigger = {
+			has_event_target = scope_CHI
+		}
+		localization_key = CHI_full_political_support
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetFullPoliticalSupport_PRC
+	text = {
+		trigger = {
+			has_event_target = scope_PRC
+		}
+		localization_key = PRC_full_political_support
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetFullPoliticalSupport_GXC
+	text = {
+		trigger = {
+			has_event_target = scope_GXC
+		}
+		localization_key = GXC_full_political_support
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetFullPoliticalSupport_YUN
+	text = {
+		trigger = {
+			has_event_target = scope_YUN
+		}
+		localization_key = YUN_full_political_support
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetFullPoliticalSupport_SHX
+	text = {
+		trigger = {
+			has_event_target = scope_SHX
+		}
+		localization_key = SHX_full_political_support
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetFullPoliticalSupport_XSM
+	text = {
+		trigger = {
+			has_event_target = scope_XSM
+		}
+		localization_key = XSM_full_political_support
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetFullPoliticalSupport_SIK
+	text = {
+		trigger = {
+			has_event_target = scope_SIK
+		}
+		localization_key = SIK_full_political_support
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetStateSupport
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetWarlordRulingPartyChance
+	text = {
+		trigger = {
+			has_variable = chance_ruling_party
+		}
+		localization_key = WTT_warlord_chance_ruling_party
+	}
+}
+defined_text = {
+	name = GetWarlordOpinionSupportChance
+	text = {
+		trigger = {
+			has_variable = chance_opinion_of_us
+		}
+		localization_key = WTT_warlord_chance_opinion
+	}
+}
+defined_text = {
+	name = GetWarlordSupport
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetWarlordSupportFromGXC
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetWarlordSupportFromYUN
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetWarlordSupportFromSHX
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetWarlordSupportFromXSM
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetWarlordSupportFromSIK
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetOtherSupport
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetFujian
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetFujianPoints
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetZhejiang
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetZhejiangPoints
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetShandong
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetShandongPoints
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetJiangsu
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetJiangsuPoints
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetJiangxi
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetJiangxiPoints
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetXikang
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetXikangPoints
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetHunan
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetHunanPoints
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetGuizhou
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetGuizhouPoints
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetSichuan
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetSichuanPoints
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetAnhui
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetAnhuiPoints
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetHenan
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetHenanPoints
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetBeijing
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetBeijingPoints
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetShanghai
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetShanghaiPoints
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetHebei
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetHebeiPoints
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetHubei
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetHubeiPoints
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetShanxi
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetShanxiPoints
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetSuiyuan
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetSuiyuanPoints
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetShaanxi
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetShaanxiPoints
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetGansu
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetGansuPoints
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetQinghai
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetQinghaiPoints
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetNingxia
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetNingxiaPoints
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetTaklamakan
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetTaklamakanPoints
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetUrumqi
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetUrumqiPoints
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetDzungaria
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetDzungariaPoints
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetYarkand
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetYarkandPoints
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetYunnan
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetYunnanPoints
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetHainan
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetHainanPoints
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetGuangzhou
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetGuangzhouPoints
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetGuangdong
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetGuangdongPoints
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetNanning
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetNanningPoints
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetGuangxi
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetGuangxiPoints
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetStateMajorityCountryName
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetLocalStateSupport_CHI
+	text = {
+		trigger = {
+			has_event_target = scope_CHI
+		}
+		localization_key = CHI_local_state_support
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetLocalStateSupport_PRC
+	text = {
+		trigger = {
+			has_event_target = scope_PRC
+		}
+		localization_key = PRC_local_state_support
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetLocalStateSupport_GXC
+	text = {
+		trigger = {
+			has_event_target = scope_GXC
+		}
+		localization_key = GXC_local_state_support
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetLocalStateSupport_YUN
+	text = {
+		trigger = {
+			has_event_target = scope_YUN
+		}
+		localization_key = YUN_local_state_support
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetLocalStateSupport_SHX
+	text = {
+		trigger = {
+			has_event_target = scope_SHX
+		}
+		localization_key = SHX_local_state_support
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetLocalStateSupport_XSM
+	text = {
+		trigger = {
+			has_event_target = scope_XSM
+		}
+		localization_key = XSM_local_state_support
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetLocalStateSupport_SIK
+	text = {
+		trigger = {
+			has_event_target = scope_SIK
+		}
+		localization_key = SIK_local_state_support
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = GetBackRoomBackstabberLoc
+	text = {
+		localization_key = backroom_backstabber
+	}
+}
+defined_text = {
+	name = GetPrinceOfTerrorLoc
+	text = {
+		localization_key = prince_of_terror
+	}
+}
+defined_text = {
+	name = GetLiberationRule
+	text = {
+		localization_key = liberating_states_will_gain_you_state_majority
+	}
+}

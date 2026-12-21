@@ -1,0 +1,604 @@
+characters = {
+	ITA_grand_council = {
+		name = ITA_grand_council
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ITA_grand_council
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = { the_grand_council }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	ITA_comitato_di_liberazione_nazionale = {
+		name = ITA_comitato_di_liberazione_nazionale
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ITA_cln
+			}
+		}
+	}
+	ITA_antonio_gramsci = {
+		name = ITA_antonio_gramsci
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ITA_antonio_gramsci
+			}
+		}
+	}
+	ITA_vittorio_emanuele_iii = {
+		name = ITA_vittorio_emanuele_iii
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ITA_vittorio_emanuele_III
+				small = GFX_portrait_ITA_vittorio_emanuele_III_small
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { the_soldier_king }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	ITA_emilio_de_bono = {
+		name = ITA_emilio_de_bono
+		portraits = {
+			army = {
+				small = GFX_idea_emilio_de_bono
+				large = GFX_portrait_ITA_emilio_de_bono
+			}
+		}
+		field_marshal = {
+			traits = { old_guard trait_cautious politically_connected defensive_doctrine }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 0
+		}
+	}
+	ITA_italo_balbo = {
+		name = ITA_italo_balbo
+		portraits = {
+			army = {
+				small = GFX_portrait_ITA_italo_balbo_small
+				large = GFX_portrait_ITA_italo_balbo
+			}
+			civilian = {
+				large = GFX_portrait_ITA_italo_balbo_civilian
+			}
+		}
+	}
+	ITA_ugo_cavallero = {
+		name = ITA_ugo_cavallero
+		portraits = {
+			army = {
+				small = GFX_idea_ugo_cavallero
+				large = GFX_portrait_ITA_ugo_cavallero
+			}
+		}
+		corps_commander = {
+			traits = { old_guard career_officer trait_cautious organisational_leader }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 3
+			legacy_id = 0
+		}
+	}
+	ITA_ubaldo_soddu = {
+		name = ITA_ubaldo_soddu
+		portraits = {
+			army = {
+				large = GFX_portrait_ITA_ubaldo_soddu
+				small = GFX_portrait_ITA_ubaldo_soddu_small
+			}
+		}
+		corps_commander = {
+			traits = { career_officer trait_cautious }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 0
+			visible = {
+				has_government = fascism
+			}
+		}
+	}
+	ITA_ettore_bastico = {
+		name = ITA_ettore_bastico
+		portraits = {
+			army = {
+				small = GFX_portrait_ITA_ettore_bastico_small
+				large = GFX_portrait_ITA_ettore_bastico
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer career_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 0
+			visible = {
+				has_government = fascism
+			}
+		}
+	}
+	ITA_italo_gariboldi = {
+		name = ITA_italo_gariboldi
+		portraits = {
+			army = {
+				small = GFX_portrait_ITA_italo_gariboldi_small
+				large = GFX_portrait_ITA_italo_gariboldi
+			}
+		}
+		corps_commander = {
+			traits = { old_guard career_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 0
+		}
+	}
+	ITA_alfredo_guzzoni = {
+		name = ITA_alfredo_guzzoni
+		portraits = {
+			army = {
+				small = GFX_portrait_ITA_alfredo_guzzoni_small
+				large = GFX_portrait_ITA_alfredo_guzzoni
+			}
+		}
+		corps_commander = {
+			traits = { old_guard }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 0
+			visible = {
+				has_government = fascism
+			}
+		}
+	}
+	ITA_ezio_rosi = {
+		name = ITA_ezio_rosi
+		portraits = {
+			army = {
+				small = GFX_portrait_ITA_ezio_rosi_small
+				large = GFX_portrait_ITA_ezio_rosi
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer organizer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 0
+		}
+	}
+	ITA_prince_adalberto = {
+		name = ITA_prince_adalberto
+		portraits = {
+			army = {
+				small = GFX_portrait_ITA_prince_adalberto_small
+				large = GFX_portrait_ITA_prince_adalberto
+			}
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 0
+		}
+	}
+	ITA_prince_umberto = {
+		name = ITA_prince_umberto
+		portraits = {
+			army = {
+				small = GFX_portrait_ITA_prince_umberto_small
+				large = GFX_portrait_ITA_prince_umberto
+			}
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 0
+		}
+	}
+	ITA_alessandro_pirzio_biroli = {
+		name = ITA_alessandro_pirzio_biroli
+		portraits = {
+			army = {
+				small = GFX_portrait_ITA_alessandro_pirzio_biroli_small
+				large = GFX_portrait_ITA_alessandro_pirzio_biroli
+			}
+		}
+		corps_commander = {
+			traits = { harsh_leader }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = 0
+			visible = {
+				has_government = fascism
+			}
+		}
+	}
+	ITA_ettore_baldassarre = {
+		name = ITA_ettore_baldassarre
+		portraits = {
+			army = {
+				small = GFX_portrait_ITA_ettore_baldasarre_small
+				large = GFX_portrait_ITA_ettore_baldasarre
+			}
+		}
+		corps_commander = {
+			traits = { old_guard trait_engineer fortress_buster trait_reckless }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = 0
+			visible = {
+				has_government = fascism
+			}
+		}
+	}
+	ITA_amedeo_guillet = {
+		name = ITA_amedeo_guillet
+		portraits = {
+			army = {
+				small = GFX_portrait_ITA_amedeo_guillet_small
+				large = GFX_portrait_ITA_amedeo_guillet
+			}
+		}
+	}
+	ITA_annibale_bergonzoli = {
+		name = ITA_annibale_bergonzoli
+		portraits = {
+			army = {
+				small = GFX_portrait_ITA_annibale_bergonzoli_small
+				large = GFX_portrait_ITA_annibale_bergonzoli
+			}
+		}
+	}
+	ITA_ibrahim_farag_mohammed = {
+		name = ITA_ibrahim_farag_mohammed
+		portraits = {
+			army = {
+				small = GFX_portrait_ITA_ibrahim_farag_mohammed_small
+				large = GFX_portrait_ITA_ibrahim_farag_mohammed
+			}
+		}
+	}
+	ITA_inigo_campioni = {
+		name = ITA_inigo_campioni
+		portraits = {
+			navy = {
+				small = GFX_idea_inigo_campioni
+				large = GFX_portrait_ITA_inigo_campioni
+			}
+		}
+		navy_leader = {
+			traits = { battleship_adherent superior_tactician spotter }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 3
+			legacy_id = 0
+		}
+	}
+	ITA_alberto_da_zara = {
+		name = ITA_alberto_da_zara
+		portraits = {
+			navy = {
+				small = GFX_idea_alberto_da_zara
+				large = GFX_portrait_ITA_alberto_da_zara
+			}
+		}
+		navy_leader = {
+			traits = { gentlemanly superior_tactician }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 2
+			legacy_id = 0
+		}
+	}
+	ITA_prince_aimone = {
+		name = ITA_prince_aimone
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ITA_prince_aimone
+			}
+			navy = {
+				small = GFX_idea_prince_aimone
+				large = GFX_portrait_ITA_prince_aimone
+			}
+		}
+		navy_leader = {
+			traits = { gentlemanly inshore_fighter }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 2
+			legacy_id = 0
+		}
+	}
+	ITA_angelo_iachino = {
+		name = ITA_angelo_iachino
+		portraits = {
+			navy = {
+				small = GFX_idea_angelo_iachino
+				large = GFX_portrait_ITA_angelo_iachino
+			}
+		}
+		navy_leader = {
+			traits = { bold navy_career_officer superior_tactician spotter }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			maneuvering_skill = 3
+			coordination_skill = 1
+			legacy_id = 0
+			visible = {
+				has_government = fascism
+			}
+		}
+	}
+	ITA_amedeo_mecozzi = {
+		name = ITA_amedeo_mecozzi
+		portraits = {
+			army = {
+				small = GFX_idea_amedeo_mecozzi
+			}
+		}
+	}
+	ITA_alberto_pariani = {
+		name = ITA_alberto_pariani
+		portraits = {
+			army = {
+				small = GFX_portrait_ITA_alberto_pariani_small
+			}
+		}
+	}
+	ITA_arturo_riccardi = {
+		name = ITA_arturo_riccardi
+		portraits = {
+			army = {
+				small = GFX_idea_arturo_riccardi
+			}
+		}
+	}
+	ITA_aldo_pellegrini = {
+		name = ITA_aldo_pellegrini
+		portraits = {
+			army = {
+				small = GFX_portrait_ITA_aldo_pellegrini_small
+			}
+		}
+	}
+	ITA_ettore_muti = {
+		name = ITA_ettore_muti
+		portraits = {
+			army = {
+				small = GFX_idea_ettore_muti
+			}
+		}
+	}
+	ITA_achille_starace = {
+		name = ITA_achille_starace
+		portraits = {
+			army = {
+				small = GFX_portrait_ITA_achille_starace_small
+			}
+		}
+	}
+	ITA_alberto_beneduce = {
+		name = ITA_alberto_beneduce
+		portraits = {
+			army = {
+				small = GFX_portrait_ITA_alberto_beneduce_small
+			}
+		}
+	}
+	ITA_adelchi_serena = {
+		name = ITA_adelchi_serena
+		portraits = {
+			army = {
+				small = GFX_portrait_ITA_adelchi_serena_small
+			}
+		}
+	}
+	ITA_ugo_luca = {
+		name = ITA_ugo_luca
+		portraits = {
+			army = {
+				small = GFX_portrait_ITA_ugo_luca_small
+				large = GFX_portrait_ITA_ugo_luca
+			}
+		}
+	}
+	ITA_alberto_de_stefani = {
+		name = ITA_alberto_de_stefani
+		portraits = {
+			army = {
+				small = GFX_portrait_ITA_alberto_de_stefani_small
+			}
+		}
+	}
+	ITA_ivanoe_bonomi = {
+		name = ITA_ivanoe_bonomi
+		portraits = {
+			army = {
+				small = GFX_idea_ivanoe_bonomi
+				large = GFX_portrait_ITA_ivanoe_bonomi
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = { moderate_reformist }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	ITA_alcide_de_gasperi = {
+		name = ITA_alcide_de_gasperi
+		portraits = {
+			civilian = {
+				small = GFX_portrait_ITA_alcide_de_gasperi_small
+				large = GFX_portrait_ITA_alcide_de_gasperi
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { master_of_politics }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	ITA_alberto_tarchiani = {
+		name = ITA_alberto_tarchiani
+		portraits = {
+			army = {
+				small = GFX_portrait_ITA_alberto_tarchiani_small
+			}
+		}
+	}
+	ITA_norma_barbolini = {
+		name = ITA_norma_barbolini
+		portraits = {
+			army = {
+				small = GFX_portrait_ITA_norma_barbolini_small
+				large = GFX_portrait_ITA_norma_barbolini
+			}
+		}
+	}
+	ITA_ada_gobetti = {
+		name = ITA_ada_gobetti
+		portraits = {
+			army = {
+				small = GFX_portrait_ITA_ada_gobetti_small
+				large = GFX_portrait_ITA_ada_gobetti
+			}
+		}
+	}
+	ITA_amadeo_bordiga = {
+		name = ITA_amadeo_bordiga
+		portraits = {
+			army = {
+				small = GFX_idea_amadeo_bordiga
+			}
+		}
+	}
+	ITA_antonio_pesenti = {
+		name = ITA_antonio_pesenti
+		portraits = {
+			army = {
+				small = GFX_portrait_ITA_antonio_pesenti_small
+			}
+		}
+	}
+	ITA_ignazio_silone = {
+		name = ITA_ignazio_silone
+		portraits = {
+			army = {
+				small = GFX_portrait_ITA_ignazio_silone_small
+			}
+		}
+	}
+	ITA_haile_selassie_gugsa_doppleganger = {
+		name = ETH_haile_selassie_gugsa
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ETH_haile_selassie_gugsa
+			}
+		}
+		corps_commander = {
+			traits = { }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			visible = {
+				always = no
+			}
+		}
+	}
+	ITA_abba_jofir_doppleganger = {
+		name = ETH_abba_jofir
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ETH_abba_jofir
+			}
+		}
+		corps_commander = {
+			traits = { desert_fox }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+			visible = {
+				always = no
+			}
+		}
+	}
+	ITA_hailu_tekle_haymanot_doppleganger = {
+		name = ETH_hailu_tekle_haymanot
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ETH_hailu_tekle_haymanot
+			}
+		}
+		corps_commander = {
+			traits = { hill_fighter }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			visible = {
+				always = no
+			}
+		}
+	}
+	ITA_enrico_fermi = {
+		name = ITA_enrico_fermi
+		portraits = {
+			army = {
+				large = GFX_portrait_ITA_enrico_fermi
+				small = GFX_portrait_ITA_enrico_fermi_small
+			}
+		}
+	}
+}

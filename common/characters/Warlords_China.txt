@@ -1,0 +1,435 @@
+characters = {
+	SIK_sheng_shicai = {
+		name = SIK_sheng_shicai
+		portraits = {
+			civilian = {
+				large = GFX_portrait_SIK_sheng_shicai
+			}
+			army = {
+				large = "GFX_portrait_sheng_shicai"
+				small = GFX_portrait_SIK_sheng_shicai_small
+			}
+		}
+		country_leader = {
+			ideology = stalinism
+			expire = "1965.1.1.1"
+			traits = { SIK_communist_in_name_only SIK_duban }
+			id = -1
+		}
+	}
+	SIK_isa_yusuf_alptekin = {
+		name = SIK_isa_yusuf_alptekin
+		portraits = {
+			civilian = {
+				small = "GFX_idea_generic_political_advisor_asia_2"
+			}
+		}
+	}
+	YUN_long_yun = {
+		name = YUN_long_yun
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_yun_long_yun"
+			}
+			army = {
+				small = GFX_portrait_YUN_long_yun_small
+				large = "GFX_portrait_yun_long_yun"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { YUN_king_of_yunnan }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	XSM_ma_bufang = {
+		name = XSM_ma_bufang
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_xsm_ma_bufang"
+			}
+			army = {
+				large = "GFX_portrait_xsm_ma_bufang"
+				small = "GFX_idea_XSM_ma_bufang"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			skill = 3
+			traits = { cavalry_leader }
+			legacy_id = -1
+		}
+	}
+	XSM_ma_hongkui = {
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "No Compromise, No Surrender"
+				}
+			}
+			name = XSM_ma_hongkui
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_air_asia_2"
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				has_dlc = "No Compromise, No Surrender"
+			}
+			name = XSM_ma_hongkui
+			portraits = {
+				army = {
+					large = GFX_portrait_NXM_ma_hongkui
+					small = GFX_portrait_NXM_ma_hongkui_small
+				}
+			}
+			country_leader = {
+				ideology = despotism
+				traits = { NXM_king_of_ningxia }
+				expire = "1965.1.1.1"
+				id = -1
+			}
+			field_marshal = {
+				skill = 3
+				attack_skill = 2
+				defense_skill = 3
+				planning_skill = 3
+				logistics_skill = 2
+				legacy_id = -1
+			}
+		}
+	}
+	XSM_ma_buqing = {
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "No Compromise, No Surrender"
+				}
+			}
+			name = XSM_ma_buqing
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_army_asia_3"
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				has_dlc = "No Compromise, No Surrender"
+			}
+			name = XSM_ma_buqing
+			portraits = {
+				army = {
+					large = GFX_portrait_GSM_ma_buqing
+					small = GFX_portrait_GSM_ma_buqing_small
+				}
+			}
+			field_marshal = {
+				skill = 3
+				attack_skill = 2
+				defense_skill = 3
+				planning_skill = 3
+				logistics_skill = 2
+				legacy_id = -1
+			}
+			country_leader = {
+				ideology = despotism
+				traits = { GSM_staunch_anti_communist }
+				expire = "1965.1.1.1"
+				id = -1
+			}
+		}
+	}
+	XSM_au_yongrui = {
+		name = XSM_au_yongrui
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_asia_2"
+			}
+		}
+	}
+	QHM_ma_lin = {
+		name = QHM_ma_lin
+		portraits = {
+			army = {
+				large = GFX_portrait_QHM_ma_lin
+				small = GFX_portrait_QHM_ma_lin_small
+			}
+		}
+		field_marshal = {
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { XSM_devout_leader }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	SHX_yan_xishan = {
+		name = SHX_yan_xishan
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_yan_xishan"
+			}
+			army = {
+				small = GFX_portrait_SHX_yan_xishan_small
+				large = "GFX_portrait_yan_xishan"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { SHX_model_governor }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	GXC_li_zongren = {
+		name = GXC_li_zongren
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GXC_li_zongren
+			}
+			army = {
+				small = GFX_portrait_GXC_li_zongren_small
+				large = GFX_portrait_GXC_li_zongren
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1.1"
+			traits = { GXC_fierce_leader }
+			id = -1
+		}
+		field_marshal = {
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+			traits = { inflexible_strategist }
+			visible = { }
+		}
+	}
+	GXC_chen_jitang = {
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "No Compromise, No Surrender"
+				}
+			}
+			name = GXC_chen_jitang
+			portraits = {
+				army = {
+					large = GFX_portrait_GXC_chen_jitang
+					small = GFX_portrait_GXC_chen_jitang_small
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				has_dlc = "No Compromise, No Surrender"
+			}
+			name = GXC_chen_jitang
+			portraits = {
+				army = {
+					large = GFX_portrait_GDC_chen_jitang
+					small = GFX_portrait_GDC_chen_jitang_small
+				}
+			}
+			field_marshal = {
+				skill = 3
+				attack_skill = 2
+				defense_skill = 3
+				planning_skill = 3
+				logistics_skill = 2
+				legacy_id = -1
+				visible = { }
+			}
+			country_leader = {
+				ideology = despotism
+				traits = { GDC_king_of_the_southern_skies }
+				expire = "1965.1.1.1"
+				id = -1
+			}
+		}
+	}
+	CHI_song_zheyuan = {
+		name = CHI_song_zheyuan
+		portraits = {
+			army = {
+				small = GFX_portrait_CHI_song_zheyuan_small
+				large = GFX_portrait_CHI_song_zheyuan
+			}
+		}
+		corps_commander = {
+			traits = { infantry_leader war_hero }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1.1"
+			id = -1
+			traits = { CHI_the_northern_bastion_trait }
+		}
+	}
+	SIC_liu_xiang = {
+		name = SIC_liu_xiang
+		portraits = {
+			army = {
+				large = GFX_portrait_SIC_liu_xiang
+				small = GFX_portrait_SIC_liu_xiang_small
+			}
+		}
+		field_marshal = {
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { SIC_reckless_commander }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	SIC_yang_sen = {
+		name = SIC_yang_sen
+		portraits = {
+			army = {
+				large = GFX_portrait_SIC_yang_sen
+				small = GFX_portrait_SIC_yang_sen_military_small
+			}
+			civilian = {
+				small = GFX_portrait_SIC_yang_sen_civilian_small
+			}
+		}
+		corps_commander = {
+			traits = { organizer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 2
+			legacy_id = -1
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { CHI_taoist_devotee_trait }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	SND_han_fuju = {
+		name = SND_han_fuju
+		portraits = {
+			army = {
+				large = GFX_portrait_SND_han_fuju
+				small = GFX_portrait_SND_han_fuju_small
+			}
+		}
+		field_marshal = {
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { SND_unreliable_opportunist }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	KHM_ma_hushan = {
+		name = KHM_ma_hushan
+		portraits = {
+			army = {
+				large = GFX_portrait_KHM_ma_hushan
+				small = GFX_portrait_KHM_ma_hushan_small
+			}
+		}
+		field_marshal = {
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { KHM_padishah }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	KHM_mahmut_muhiti = {
+		name = KHM_mahmut_muhiti
+		portraits = {
+			army = {
+				large = GFX_portrait_KHM_mahmut_muhiti
+				small = GFX_portrait_KHM_mahmut_muhiti_small
+			}
+		}
+		corps_commander = {
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 1
+			legacy_id = -1
+		}
+	}
+	KUM_yulbars_khan = {
+		name = KUM_yulbars_khan
+		portraits = {
+			army = {
+				large = GFX_portrait_KUM_yulbars_khan
+				small = GFX_portrait_KUM_yulbars_khan_small
+			}
+		}
+		corps_commander = {
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+			traits = { cavalry_leader }
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1.1"
+			id = -1
+			traits = { KUM_wild_horse }
+		}
+	}
+}

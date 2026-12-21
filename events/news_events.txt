@@ -14,7 +14,7 @@ news_event = {
   option = {
     name = news.1.a
     trigger = {
-      has_government = monarchism
+      has_government = fascism
     }
   }
 
@@ -32,7 +32,7 @@ news_event = {
     trigger = {
       NOT = {
         has_government = democratic
-        has_government = monarchism
+        has_government = fascism
       }
     }
   }

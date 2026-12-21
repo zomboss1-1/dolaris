@@ -1,0 +1,356 @@
+defined_text = {
+	name = GET_WAR_ESCALATION_LEVEL_1_COLOR
+	text = {
+		localization_key = "GFX_war_escalation_level_white"
+	}
+}
+defined_text = {
+	name = GET_WAR_ESCALATION_LEVEL_2_COLOR
+	text = {
+		localization_key = "GFX_war_escalation_level_white"
+	}
+}
+defined_text = {
+	name = GET_WAR_ESCALATION_LEVEL_3_COLOR
+	text = {
+		localization_key = "GFX_war_escalation_level_white"
+	}
+}
+defined_text = {
+	name = GET_WAR_ESCALATION_LEVEL_4_COLOR
+	text = {
+		localization_key = "GFX_war_escalation_level_white"
+	}
+}
+defined_text = {
+	name = GET_WAR_ESCALATION_LEVEL_5_COLOR
+	text = {
+		localization_key = "GFX_war_escalation_level_white"
+	}
+}
+defined_text = {
+	name = GET_WAR_ESCALATION_LEVEL_6_COLOR
+	text = {
+		localization_key = "GFX_war_escalation_level_white"
+	}
+}
+defined_text = {
+	name = GET_WAR_ESCALATION_LEVEL_7_COLOR
+	text = {
+		localization_key = "GFX_war_escalation_level_white"
+	}
+}
+defined_text = {
+	name = GET_WAR_ESCALATION_LEVEL_8_COLOR
+	text = {
+		localization_key = "GFX_war_escalation_level_white"
+	}
+}
+defined_text = {
+	name = GET_WAR_ESCALATION_LEVEL_9_COLOR
+	text = {
+		localization_key = "GFX_war_escalation_level_white"
+	}
+}
+defined_text = {
+	name = GET_WAR_ESCALATION_LEVEL_10_COLOR
+	text = {
+		localization_key = "GFX_war_escalation_level_white"
+	}
+}
+defined_text = {
+	name = GetEthiopianMilitaryAcademyName
+	text = {
+		localization_key = holeta_military_academy
+	}
+}
+defined_text = {
+	name = GetEthiopianArmySpiritName
+	text = {
+		localization_key = ETH_army_1_dynamic_modifier
+	}
+}
+defined_text = {
+	name = GetEthiopianNavySpiritName
+	text = {
+		localization_key = ETH_navy_1_dynamic_modifier
+	}
+}
+defined_text = {
+	name = GetEthiopianAirforceSpiritName
+	text = {
+		localization_key = ETH_airforce_1_dynamic_modifier
+	}
+}
+defined_text = {
+	name = Get2ndItaloEthiopianWarDesc
+	text = {
+		localization_key = somethingsnotworkinghere
+	}
+}
+defined_text = {
+	name = GetItalianRenewedOffensiveText
+	text = {
+		localization_key = ETH_trigger_not_fulfilled
+	}
+}
+defined_text = {
+	name = GetItalian20DivisionsText
+	text = {
+		localization_key = somethingsnotworkinghere
+	}
+}
+defined_text = {
+	name = GetItalianAircraftsText
+	text = {
+		localization_key = somethingsnotworkinghere
+	}
+}
+defined_text = {
+	name = GetDefendTheNorthMissionText
+}
+defined_text = {
+	name = GetDefendTheSouthMissionText
+}
+defined_text = {
+	name = GetDefendTheCapitalMissionText
+}
+defined_text = {
+	name = GetDefendHararMissionText
+}
+defined_text = {
+	name = GetSuezBlockText
+	text = {
+		trigger = {
+			has_country_flag = SUEZ_SANCTIONS_FLAG
+		}
+		localization_key = blocked_as_part_of_sanctions_tt
+	}
+	text = {
+		localization_key = disable_canal_tt
+	}
+}
+defined_text = {
+	name = GetPlaceholderBopText
+	text = {
+		localization_key = somethings_broken_i_guess
+	}
+}
+defined_text = {
+	name = GetEthiopianRailwayName
+	text = {
+		localization_key = ETH_cie_imperial
+	}
+}
+defined_text = {
+	name = GetEthiopianHostName
+	text = {
+		localization_key = ETH_host_nation_fallback_name
+	}
+}
+defined_text = {
+	name = GetEthiopianDecentralizationInfluenceName
+	text = {
+		trigger = {
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+		}
+		localization_key = ETH_mesafint_influence_range
+	}
+	text = {
+		localization_key = ETH_mesafint_influence_range_fallback
+	}
+}
+defined_text = {
+	name = Get_ETH_assertiveness_name
+	text = {
+		localization_key = ETH_assertiveness_ethiopia
+	}
+}
+defined_text = {
+	name = Get_ETH_replace_the_abuna_name
+	text = {
+		localization_key = ETH_replace_the_abuna_original
+	}
+}
+defined_text = {
+	name = Get_ETH_replace_the_abuna_desc
+	text = {
+		localization_key = ETH_replace_the_abuna_desc_ethiopia
+	}
+}
+defined_text = {
+	name = Get_ETH_cooperation_name
+	text = {
+		localization_key = ETH_cooperation_gugsa
+	}
+}
+defined_text = {
+	name = Get_ETH_reinforce_dynamic_identity_name
+	text = {
+		localization_key = ETH_reinforce_ethiopian_identity
+	}
+}
+defined_text = {
+	name = Get_ETH_the_liberator_of_country_short_name
+	text = {
+		localization_key = ETH_the_liberator_of_ethiopia
+	}
+}
+defined_text = {
+	name = GetGermanCountryLeaderTitle
+	text = {
+		localization_key = GER_chancellor_title
+	}
+}
+defined_text = {
+	name = GetChitetName
+	text = {
+		trigger = {
+			has_government = communism
+		}
+		localization_key = ETH_chitet_name_communist
+	}
+	text = {
+		trigger = {
+			has_government = democratic
+		}
+		localization_key = ETH_chitet_name_democratic
+	}
+	text = {
+		localization_key = ETH_chitet_name
+	}
+}
+defined_text = {
+	name = GetEthiopianCollaboratorName
+	text = {
+		localization_key = ETH_haile_selassie_gugsa
+	}
+}
+defined_text = {
+	name = GetNavalCollegeName
+	text = {
+		trigger = {
+			always = yes
+		}
+		localization_key = ETH_naval_college_name_fallback
+	}
+}
+defined_text = {
+	name = ETHGetAirBaseName
+	text = {
+		trigger = {
+			always = yes
+		}
+		localization_key = ETH_airbase_name_fallback
+	}
+}
+defined_text = {
+	name = ETH_GetInvestorName
+	text = {
+		trigger = {
+			NOT = {
+				has_government = communism
+			}
+		}
+		localization_key = ETH_investors
+	}
+	text = {
+		trigger = {
+			has_government = communism
+		}
+		localization_key = ETH_experts
+	}
+}
+defined_text = {
+	name = ETH_GetTaxExemptionDesc
+	text = {
+		trigger = {
+			has_government = communism
+		}
+		localization_key = ETH_communist_tax_exemption_desc
+	}
+	text = {
+		localization_key = ETH_tax_exemption_default_desc
+	}
+}
+defined_text = {
+	name = ETH_GetTaxNobilityDesc
+	text = {
+		trigger = {
+			has_government = communism
+		}
+		localization_key = ETH_communist_seize_assets_desc
+	}
+	text = {
+		localization_key = ETH_seize_assets_default_desc
+	}
+}
+defined_text = {
+	name = ETH_GetTaxExemptionTitle
+	text = {
+		trigger = {
+			has_government = communism
+		}
+		localization_key = ETH_communist_tax_exemption_title
+	}
+	text = {
+		localization_key = ETH_tax_exemption_default_title
+	}
+}
+defined_text = {
+	name = ETH_GetSeizeAssetsTitle
+	text = {
+		trigger = {
+			has_government = communism
+		}
+		localization_key = ETH_communist_seize_assets_title
+	}
+	text = {
+		localization_key = ETH_seize_assets_default_title
+	}
+}
+defined_text = {
+	name = ETH_GetCentralBankName
+	text = {
+		localization_key = ETH_central_bank
+	}
+}
+defined_text = {
+	name = ETH_GetGuardsName
+	text = {
+		trigger = {
+			has_government = communism
+		}
+		localization_key = ETH_GuardsNameCommunist
+	}
+	text = {
+		trigger = {
+			has_government = democratic
+		}
+		localization_key = ETH_GuardsNameDemocratic
+	}
+	text = {
+		localization_key = ETH_GuardsNameDefault
+	}
+}
+defined_text = {
+	name = ETH_GetSefariName
+	text = {
+		trigger = {
+			has_government = communism
+		}
+		localization_key = ETH_SefariNameCommunist
+	}
+	text = {
+		trigger = {
+			has_government = democratic
+		}
+		localization_key = ETH_SefariNameDemocratic
+	}
+	text = {
+		localization_key = ETH_SefariNameDefault
+	}
+}

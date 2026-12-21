@@ -1,0 +1,3071 @@
+frloc_ruler_with_title_cons = {
+	OR = {
+		has_country_leader = {
+			character = ALB_king_zog
+		}
+		has_country_leader = {
+			character = ARG_senor_hitler
+		}
+		has_country_leader = {
+			name = "Prince Pedro Henrique"
+		}
+		has_country_leader = {
+			character = BRA_prince_pedro_henrique
+		}
+		has_country_leader = {
+			character = BUL_regency_council
+		}
+		has_country_leader = {
+			name = "Fallen Government"
+		}
+		has_country_leader = {
+			character = ENG_fallen_government
+		}
+		has_country_leader = {
+			character = ETH_prov_mil_admin
+		}
+		has_country_leader = {
+			character = HOL_prince_bernhard
+		}
+		has_country_leader = {
+			character = ITA_grand_council
+		}
+		has_country_leader = {
+			character = ITA_comitato_di_liberazione_nazionale
+		}
+		has_country_leader = {
+			name = "Padre Ildefonso"
+		}
+		has_country_leader = {
+			character = JAP_kanin_kotohito
+		}
+		has_country_leader = {
+			character = JAP_fushimi_hiroyasu
+		}
+		has_country_leader = {
+			character = KAL_nikolai_tundutov
+		}
+		has_country_leader = {
+			character = MEN_prince_demchugdongrub
+		}
+		has_country_leader = {
+			name = "Prince Henry"
+		}
+		has_country_leader = {
+			character = PAL_prince_henry
+		}
+		has_country_leader = {
+			character = RAJ_mahatma_mohandas_gandhi
+		}
+		has_country_leader = {
+			character = SOV_tsar_iosif_stalin
+		}
+		has_country_leader = {
+			character = SOV_tsar_vsevolod_ivanovich
+		}
+		has_country_leader = {
+			character = SOV_metropolitan_meletius
+		}
+		has_country_leader = {
+			character = SOV_patriarch_meletius
+		}
+		has_country_leader = {
+			character = SOV_patriarch_sergy
+		}
+		has_country_leader = {
+			character = SOV_metropolitan_anastasy
+		}
+		has_country_leader = {
+			character = SOV_metropolitan_nikolay
+		}
+		has_country_leader = {
+			character = SOV_metropolitan_aleksy
+		}
+		has_country_leader = {
+			character = SOV_supreme_soviet
+		}
+		has_country_leader = {
+			character = SOV_provisional_government
+		}
+		has_country_leader = {
+			character = SPR_council_of_theorists
+		}
+		has_country_leader = {
+			character = SPR_defensive_military_council
+		}
+		has_country_leader = {
+			character = SPR_offensive_military_council
+		}
+		has_country_leader = {
+			character = SPR_organizational_military_council
+		}
+		has_country_leader = {
+			character = SPR_air_safety_aviation_council
+		}
+		has_country_leader = {
+			character = SPR_all_weather_aviation_council
+		}
+		has_country_leader = {
+			character = SPR_commerce_raiding_naval_council
+		}
+		has_country_leader = {
+			character = SPR_reform_naval_council
+		}
+		has_country_leader = {
+			character = SPR_infantry_military_council
+		}
+		has_country_leader = {
+			character = SPR_army_regrouping_military_council
+		}
+		has_country_leader = {
+			character = SPR_concealment_military_council
+		}
+		has_country_leader = {
+			character = SPR_naval_strike_aviation_council
+		}
+		has_country_leader = {
+			character = SPR_close_air_support_aviation_council
+		}
+		has_country_leader = {
+			character = SPR_logistics_naval_council
+		}
+		has_country_leader = {
+			character = SPR_anti_submarine_naval_council
+		}
+		has_country_leader = {
+			character = SWI_federal_council
+		}
+		has_country_leader = {
+			character = TUR_abdulmejid_ii
+		}
+		has_country_leader = {
+			character = YUG_prince_paul
+		}
+	}
+}
+frloc_ruler_with_title_vow = {
+	OR = {
+		has_country_leader = {
+			character = ETH_abuna_qerellos_iv
+		}
+		has_country_leader = {
+			character = ETH_abuna_abraham
+		}
+		has_country_leader = {
+			character = RAJ_agha_khan_iii
+		}
+		has_country_leader = {
+			character = YEM_imam_yahya
+		}
+	}
+}
+frloc_ruler_name_female_cons = {
+	OR = {
+		has_country_leader = {
+			character = ARG_fanny_edelman
+		}
+		has_country_leader = {
+			character = BUL_dimitrana_ivanova
+		}
+		has_country_leader = {
+			character = CHI_soong_mei_ling
+		}
+		has_country_leader = {
+			character = ENG_mary_sophia_allen
+		}
+		has_country_leader = {
+			character = ENG_sylvia_pankhurst
+		}
+		has_country_leader = {
+			character = ENG_corgis_3
+		}
+		has_country_leader = {
+			character = ENG_corgis_3
+		}
+		has_country_leader = {
+			name = "Nancy Wake"
+		}
+		has_country_leader = {
+			name = "Diana Rowden"
+		}
+		has_country_leader = {
+			character = ETH_senedu_gebru
+		}
+		has_country_leader = {
+			character = ETH_random_leader_3
+		}
+		has_country_leader = {
+			character = ETH_random_leader_5
+		}
+		has_country_leader = {
+			character = ETH_random_leader_6
+		}
+		has_country_leader = {
+			character = ETH_random_general_2
+		}
+		has_country_leader = {
+			character = ETH_random_general_4
+		}
+		has_country_leader = {
+			character = ETH_random_general_6
+		}
+		has_country_leader = {
+			name = "Jeannie Rousseau"
+		}
+		has_country_leader = {
+			name = "Joséphine Baker"
+		}
+		has_country_leader = {
+			character = GER_victoria
+		}
+		has_country_leader = {
+			character = HOL_wilhelmina
+		}
+		has_country_leader = {
+			character = ITA_norma_barbolini
+		}
+		has_country_leader = {
+			name = "Rosa Dainelli"
+		}
+		has_country_leader = {
+			name = "Laura Garroni"
+		}
+		has_country_leader = {
+			name = "Stefanina Moro"
+		}
+		has_country_leader = {
+			name = "Yoshiko Kawashima"
+		}
+		has_country_leader = {
+			character = MAN_yoshiko_kawashima
+		}
+		has_country_leader = {
+			character = PAN_margarita_belloso_jimenez
+		}
+		has_country_leader = {
+			character = POL_maria_koszutska
+		}
+		has_country_leader = {
+			character = POL_wanda_wasilewska
+		}
+		has_country_leader = {
+			character = POR_maria_lamas
+		}
+		has_country_leader = {
+			character = RAJ_lakshmi_sahgal
+		}
+		has_country_leader = {
+			name = "Noor Inayat Khan"
+		}
+		has_country_leader = {
+			character = SPR_dolores_ibarruri
+		}
+		has_country_leader = {
+			character = SPR_federica_montseny
+		}
+		has_country_leader = {
+			name = "Lina Ódena"
+		}
+		has_country_leader = {
+			character = SPR_lina_odena
+		}
+		has_country_leader = {
+			character = SWI_clara_thalmann
+		}
+		has_country_leader = {
+			name = "Clara Thalmann"
+		}
+		has_country_leader = {
+			name = "Teri'i-nui-o-Tahiti a Pomare"
+		}
+		has_country_leader = {
+			character = TAH_terii_nui_o_tahiti_a_pomare
+		}
+		has_country_leader = {
+			character = TUR_durrushehvar_i
+		}
+		has_country_leader = {
+			character = TUR_halide_edib_adivar
+		}
+		has_country_leader = {
+			name = "Wallis I"
+		}
+		has_country_leader = {
+			name = "Wallis Ière"
+		}
+		has_country_leader = {
+			name = "Virginia Hall"
+		}
+	}
+}
+frloc_ruler_name_female_vow = {
+	OR = {
+		has_country_leader = {
+			name = "Elizabeth II"
+		}
+		has_country_leader = {
+			name = "Élisabeth II"
+		}
+		has_country_leader = {
+			character = IA_emma_goldman
+		}
+		has_country_leader = {
+			character = ETH_menen_asfaw
+		}
+		has_country_leader = {
+			name = "Odette Sansom"
+		}
+		has_country_leader = {
+			name = "Andrea Hund"
+		}
+		has_country_leader = {
+			character = ITA_ada_gobetti
+		}
+		has_country_leader = {
+			character = LAT_emilija_veinberga
+		}
+		has_country_leader = {
+			character = NZL_elsie_farrelly
+		}
+		has_country_leader = {
+			character = POL_anna_andersson
+		}
+		has_country_leader = {
+			character = POL_irena_anders
+		}
+		has_country_leader = {
+			name = "Ursula Kuczynski"
+		}
+		has_country_leader = {
+			character = SPR_antonia_adroher_i_pascual
+		}
+	}
+}
+frloc_ruler_female_with_title_cons = {
+	OR = {
+		has_country_leader = {
+			character = POL_sejmik_regency
+		}
+		has_country_leader = {
+			name = "Military Junta"
+		}
+		has_country_leader = {
+			character = SPR_military_junta
+		}
+		has_country_leader = {
+			name = "Anarchist Commune"
+		}
+		has_country_leader = {
+			character = SPR_anarchist_commune
+		}
+	}
+}
+frloc_ruler_female_with_title_vow = {
+	OR = {
+		has_country_leader = {
+			character = ETH_anarchist_council
+		}
+		has_country_leader = {
+			character = SWI_federal_assembly
+		}
+	}
+}
+frloc_ruler_name_male_vow = {
+	OR = {
+		has_country_leader = {
+			character = AFG_akram_sattari
+		}
+		has_country_leader = {
+			character = AFG_asadullah_seraj_khan
+		}
+		has_country_leader = {
+			character = AFG_azam_ataullah
+		}
+		has_country_leader = {
+			character = AFG_ali_muhammed_khan
+		}
+		has_country_leader = {
+			character = AFG_aalem_daana
+		}
+		has_country_leader = {
+			character = ALB_enver_hoxha
+		}
+		has_country_leader = {
+			character = ALB_eqrem_belishi
+		}
+		has_country_leader = {
+			character = ALB_ismael_ghaxa
+		}
+		has_country_leader = {
+			character = ALB_alexander_mori
+		}
+		has_country_leader = {
+			character = ALB_aziz_sulejmani
+		}
+		has_country_leader = {
+			character = ALB_eqrem_libohova
+		}
+		has_country_leader = {
+			name = "Ahmed Ben Bella"
+		}
+		has_country_leader = {
+			character = ALG_ahmed_ben_bella
+		}
+		has_country_leader = {
+			character = AOI_prince_amedeo
+		}
+		has_country_leader = {
+			character = AOI_enrico_cerulli
+		}
+		has_country_leader = {
+			character = ARG_agustín_pedro_justo
+		}
+		has_country_leader = {
+			character = ARG_agustin_pedro_justo
+		}
+		has_country_leader = {
+			character = ARG_arturo_rawson
+		}
+		has_country_leader = {
+			character = ARG_alberto_teisaire
+		}
+		has_country_leader = {
+			character = ARG_uribaldi_diaz_brittenberg
+		}
+		has_country_leader = {
+			character = ARG_edelmiro_farrell
+		}
+		has_country_leader = {
+			character = ARG_hortensio_quijano
+		}
+		has_country_leader = {
+			character = ARG_antonio_parodi
+		}
+		has_country_leader = {
+			character = ARG_heriberto_la_galine
+		}
+		has_country_leader = {
+			character = ARG_eleazar_videla
+		}
+		has_country_leader = {
+			character = AST_eric_campbell
+		}
+		has_country_leader = {
+			character = AST_earle_page
+		}
+		has_country_leader = {
+			character = AST_alan_vasey
+		}
+		has_country_leader = {
+			character = AST_iven_mackay
+		}
+		has_country_leader = {
+			character = AST_arthur_allen
+		}
+		has_country_leader = {
+			character = AST_edmund_herring
+		}
+		has_country_leader = {
+			character = AST_arthur_drakeford
+		}
+		has_country_leader = {
+			character = AST_alexander_hore_ruthven
+		}
+		has_country_leader = {
+			character = AST_arthur_calwell
+		}
+		has_country_leader = {
+			character = AUS_arthur_seyss-inquart
+		}
+		has_country_leader = {
+			character = AUS_alfred_klahr
+		}
+		has_country_leader = {
+			character = AUS_odilo_globocnik
+		}
+		has_country_leader = {
+			character = AUS_alexander_lohr
+		}
+		has_country_leader = {
+			character = AUS_otto_meixner_von_zweienstamm
+		}
+		has_country_leader = {
+			character = AUS_otto_schobel
+		}
+		has_country_leader = {
+			character = AUS_ernst_kaltenbrunner
+		}
+		has_country_leader = {
+			character = AUS_eduard_freiherr
+		}
+		has_country_leader = {
+			character = AUS_eugen_beyer
+		}
+		has_country_leader = {
+			character = BEL_hubert_pierlot
+		}
+		has_country_leader = {
+			character = BEL_oscar_michiels
+		}
+		has_country_leader = {
+			character = BEL_yvan_gerard
+		}
+		has_country_leader = {
+			character = BHU_andruk_tashi
+		}
+		has_country_leader = {
+			character = BHU_ugyen_tenzin
+		}
+		has_country_leader = {
+			name = "Adam Stankievic"
+		}
+		has_country_leader = {
+			character = BLR_adam_stankievic
+		}
+		has_country_leader = {
+			character = BOL_oscar_unzaga_de_la_vega
+		}
+		has_country_leader = {
+			character = BOL_eusebio_ayala
+		}
+		has_country_leader = {
+			character = BOL_enrique_baldivieso_aparicio
+		}
+		has_country_leader = {
+			character = BOL_hector_bilbao_roja
+		}
+		has_country_leader = {
+			character = BOL_alberto_ostria_gutierrez
+		}
+		has_country_leader = {
+			character = BOL_enrique_finot
+		}
+		has_country_leader = {
+			character = BRA_arlindo_veiga_dos_santos
+		}
+		has_country_leader = {
+			character = BRA_armando_sales
+		}
+		has_country_leader = {
+			character = BRA_eurico_gaspar_dutra
+		}
+		has_country_leader = {
+			character = BRA_augusto_rademaker
+		}
+		has_country_leader = {
+			character = BRA_eduardo_gomes
+		}
+		has_country_leader = {
+			character = BRA_nero_fiuza_de_castro
+		}
+		has_country_leader = {
+			character = BRA_aristides_guilhem
+		}
+		has_country_leader = {
+			character = BRA_ismael_motta_paes
+		}
+		has_country_leader = {
+			character = BRA_epaminondas_dos_santos
+		}
+		has_country_leader = {
+			character = BRA_agliberto_vieira
+		}
+		has_country_leader = {
+			character = BRA_artur_da_costa_e_silva
+		}
+		has_country_leader = {
+			character = BRA_osvaldo_aranha
+		}
+		has_country_leader = {
+			character = BRA_afranio_de_mello_franco
+		}
+		has_country_leader = {
+			name = "Olier Mordrel"
+		}
+		has_country_leader = {
+			character = BRI_olier_mordrel
+		}
+		has_country_leader = {
+			character = BUL_atanas_shalapatov
+		}
+		has_country_leader = {
+			character = BUL_ivan_markov
+		}
+		has_country_leader = {
+			character = BUL_asen_nikolov
+		}
+		has_country_leader = {
+			character = BUL_angel_dotsev
+		}
+		has_country_leader = {
+			character = BUL_atanas_zhilkov
+		}
+		has_country_leader = {
+			character = BUL_ivan_gaidimitriv
+		}
+		has_country_leader = {
+			character = BUL_ivan_sapundzhiev
+		}
+		has_country_leader = {
+			character = BUL_ivan_variklechkov
+		}
+		has_country_leader = {
+			character = BUL_asen_toshev
+		}
+		has_country_leader = {
+			character = BUL_aleksandar_tsankov
+		}
+		has_country_leader = {
+			character = BUL_ivan_dochev
+		}
+		has_country_leader = {
+			character = CAN_adrien_arcand
+		}
+		has_country_leader = {
+			character = CAN_andrew_mcnaughton
+		}
+		has_country_leader = {
+			character = CAN_alasdair_murray
+		}
+		has_country_leader = {
+			character = CAN_ian_a_mackenzie
+		}
+		has_country_leader = {
+			name = "Andreu Nin i Pérez"
+		}
+		has_country_leader = {
+			character = CAT_andreu_nin_i_perez
+		}
+		has_country_leader = {
+			character = CHI_alexander_von_falkenhausen
+		}
+		has_country_leader = {
+			character = CHL_arturo_alessandri
+		}
+		has_country_leader = {
+			character = CHL_escudero_oscar_otárola
+		}
+		has_country_leader = {
+			character = CHL_e_novoa_fuentes
+		}
+		has_country_leader = {
+			character = CHL_arturo_espinoza_mujica
+		}
+		has_country_leader = {
+			character = CHL_ernesto_m_orlando
+		}
+		has_country_leader = {
+			character = CHL_ariosto_herrera
+		}
+		has_country_leader = {
+			character = COL_alfonso_lópez_pumarejo
+		}
+		has_country_leader = {
+			character = COL_eduardo_santos
+		}
+		has_country_leader = {
+			character = COL_isidoro_sotomayor
+		}
+		has_country_leader = {
+			character = COL_eduardo_poirier_escobar
+		}
+		has_country_leader = {
+			character = COL_enrico_diaz_carias
+		}
+		has_country_leader = {
+			character = COS_hugo_montes_ramirez
+		}
+		has_country_leader = {
+			character = COS_oscar_padilla_sellean
+		}
+		has_country_leader = {
+			character = COS_hugo_siedler_mendoza
+		}
+		has_country_leader = {
+			character = COS_otto_cortes_fernandez
+		}
+		has_country_leader = {
+			character = CRI_ilyas_tarkhan
+		}
+		has_country_leader = {
+			name = "Ante Pavelic"
+		}
+		has_country_leader = {
+			character = CRO_ante_pavelic
+		}
+		has_country_leader = {
+			character = CUB_enrique_c_rolas
+		}
+		has_country_leader = {
+			character = CUB_palaez_menendez
+		}
+		has_country_leader = {
+			character = CUB_eduardo_chibas
+		}
+		has_country_leader = {
+			character = CUB_angel_gonzalez
+		}
+		has_country_leader = {
+			character = CUB_eugenio_molinet_castro
+		}
+		has_country_leader = {
+			character = CZE_edvard_benesh
+		}
+		has_country_leader = {
+			character = CZE_alois_vicherek
+		}
+		has_country_leader = {
+			character = CZE_antonin_hasal
+		}
+		has_country_leader = {
+			character = DAG_adil_girey_takhtarov
+		}
+		has_country_leader = {
+			character = DEN_aksel_larsen
+		}
+		has_country_leader = {
+			character = DEN_ebbe_gortz
+		}
+		has_country_leader = {
+			character = DEN_aage_vedel
+		}
+		has_country_leader = {
+			character = DEN_ejnar_warum
+		}
+		has_country_leader = {
+			name = "Albert Forster"
+		}
+		has_country_leader = {
+			character = DNZ_albert_forster
+		}
+		has_country_leader = {
+			name = "Arthur Brill"
+		}
+		has_country_leader = {
+			character = DNZ_arthur_brill
+		}
+		has_country_leader = {
+			name = "Anton Plenikowski"
+		}
+		has_country_leader = {
+			character = DNZ_anton_plenikowski
+		}
+		has_country_leader = {
+			character = DOM_horacio_cabral
+		}
+		has_country_leader = {
+			character = DOM_humberto_rojas
+		}
+		has_country_leader = {
+			character = DOM_honoracio_yuna_robles
+		}
+		has_country_leader = {
+			character = DOM_edgar_martinez
+		}
+		has_country_leader = {
+			character = DOM_anibal_vallejo_sosa
+		}
+		has_country_leader = {
+			character = DOM_elias_brache
+		}
+		has_country_leader = {
+			character = ECU_andrés_guilarte
+		}
+		has_country_leader = {
+			character = ECU_aurelio_mosquera
+		}
+		has_country_leader = {
+			character = ECU_uriarte_fanquil_del_ponte
+		}
+		has_country_leader = {
+			character = ECU_hugo_endara_penaherrera
+		}
+		has_country_leader = {
+			character = ELS_hector_escobar_serrano
+		}
+		has_country_leader = {
+			character = ELS_humbert_aberle
+		}
+		has_country_leader = {
+			character = ELS_horacio_carnejo_ibanez
+		}
+		has_country_leader = {
+			character = ELS_osmin_aguirre_y_salinas
+		}
+		has_country_leader = {
+			character = ELS_augustin_farabundo_marti
+		}
+		has_country_leader = {
+			character = ELS_humberto_costa
+		}
+		has_country_leader = {
+			character = ELS_oscar_a_bolanos
+		}
+		has_country_leader = {
+			name = "Ahmed Husayn"
+		}
+		has_country_leader = {
+			character = EGY_ahmed_husayn
+		}
+		has_country_leader = {
+			character = ENG_oswald_mosley
+		}
+		has_country_leader = {
+			character = ENG_alan_brooke
+		}
+		has_country_leader = {
+			character = ENG_alan_cunningham
+		}
+		has_country_leader = {
+			character = ENG_arthur_percival
+		}
+		has_country_leader = {
+			character = ENG_oliver_leese
+		}
+		has_country_leader = {
+			character = ENG_archibald_wavell
+		}
+		has_country_leader = {
+			character = ENG_andrew_cunningham
+		}
+		has_country_leader = {
+			character = ENG_algernon_willis
+		}
+		has_country_leader = {
+			character = ENG_arthur_power
+		}
+		has_country_leader = {
+			character = ENG_arthur_harris
+		}
+		has_country_leader = {
+			character = ENG_edmund_ironside
+		}
+		has_country_leader = {
+			character = ENG_ernle_chatfield
+		}
+		has_country_leader = {
+			character = ENG_edward_ellington
+		}
+		has_country_leader = {
+			character = ENG_ernest_bevin
+		}
+		has_country_leader = {
+			character = ENG_alan_turing
+		}
+		has_country_leader = {
+			name = "Edward VIII"
+		}
+		has_country_leader = {
+			character = ENG_edward_viii
+		}
+		has_country_leader = {
+			character = EST_artur_sirk
+		}
+		has_country_leader = {
+			character = EST_andres_larka
+		}
+		has_country_leader = {
+			character = EST_otto_heinze
+		}
+		has_country_leader = {
+			character = EST_aleksander_jaakson
+		}
+		has_country_leader = {
+			character = EST_alex_nirk
+		}
+		has_country_leader = {
+			character = EST_alfons_rebane
+		}
+		has_country_leader = {
+			character = EST_oskar_eiriksson
+		}
+		has_country_leader = {
+			character = EST_alfred_vendt
+		}
+		has_country_leader = {
+			character = EST_august_rei
+		}
+		has_country_leader = {
+			character = EST_august_jakobson
+		}
+		has_country_leader = {
+			name = "August Kork"
+		}
+		has_country_leader = {
+			character = EST_august_kork
+		}
+		has_country_leader = {
+			character = ETH_haile_selassie
+		}
+		has_country_leader = {
+			character = ETH_haile_selassie_gugsa
+		}
+		has_country_leader = {
+			character = ETH_hailu_tekle_haymanot
+		}
+		has_country_leader = {
+			character = ETH_abba_jofir
+		}
+		has_country_leader = {
+			character = ETH_alemework_beyene
+		}
+		has_country_leader = {
+			character = ETH_ras_imru_haile_selassie
+		}
+		has_country_leader = {
+			character = ETH_amha_selassie
+		}
+		has_country_leader = {
+			character = ETH_abebe_aregai
+		}
+		has_country_leader = {
+			character = ETH_ayalew_birru
+		}
+		has_country_leader = {
+			character = ETH_heruy_wolde_selassie
+		}
+		has_country_leader = {
+			character = ETH_amare_makonnen
+		}
+		has_country_leader = {
+			character = ETH_haile_mariam
+		}
+		has_country_leader = {
+			character = ETH_haile_abba_mersa
+		}
+		has_country_leader = {
+			character = FIN_aimo_aaltonen
+		}
+		has_country_leader = {
+			character = FIN_erik_heinrichs
+		}
+		has_country_leader = {
+			character = FIN_akseli_anttila
+		}
+		has_country_leader = {
+			character = FIN_eero_rahola
+		}
+		has_country_leader = {
+			character = FIN_olavi_sarko
+		}
+		has_country_leader = {
+			character = FIN_ake_henrik_gartz
+		}
+		has_country_leader = {
+			character = FIN_antti_hackzell
+		}
+		has_country_leader = {
+			character = FRA_edouard_daladier
+		}
+		has_country_leader = {
+			character = FRA_alphonse_juin
+		}
+		has_country_leader = {
+			character = FRA_alphonse_georges
+		}
+		has_country_leader = {
+			character = FRA_henri_giraud
+		}
+		has_country_leader = {
+			character = FRA_henry_freydenberg
+		}
+		has_country_leader = {
+			character = FRA_henri_marie_auguste_bineau
+		}
+		has_country_leader = {
+			character = FRA_emile_muselier
+		}
+		has_country_leader = {
+			character = FRA_alfred_heurtaux
+		}
+		has_country_leader = {
+			name = "Henri VI"
+		}
+		has_country_leader = {
+			character = FRA_henri_vi
+		}
+		has_country_leader = {
+			name = "Alphonse I"
+		}
+		has_country_leader = {
+			character = FRA_alphonse_i
+		}
+		has_country_leader = {
+			character = GER_adolf_hitler
+		}
+		has_country_leader = {
+			character = GER_august_von_mackensen
+		}
+		has_country_leader = {
+			character = GER_erwin_rommel
+		}
+		has_country_leader = {
+			character = GER_erich_von_manstein
+		}
+		has_country_leader = {
+			character = GER_ewald_von_kleist
+		}
+		has_country_leader = {
+			character = GER_erwin_von_witzleben
+		}
+		has_country_leader = {
+			character = GER_alfred_jodl
+		}
+		has_country_leader = {
+			character = GER_albert_kesselring
+		}
+		has_country_leader = {
+			character = GER_ernsteberhard_hell
+		}
+		has_country_leader = {
+			character = GER_erich_raeder
+		}
+		has_country_leader = {
+			character = GER_alfred_saalwachter
+		}
+		has_country_leader = {
+			character = GER_alexander_von_falkenhausen
+		}
+		has_country_leader = {
+			character = GER_ernst_udet
+		}
+		has_country_leader = {
+			character = GER_otto_ciliax
+		}
+		has_country_leader = {
+			character = GER_erhard_milch
+		}
+		has_country_leader = {
+			character = GER_erich_bey
+		}
+		has_country_leader = {
+			character = GER_albert_speer
+		}
+		has_country_leader = {
+			character = GER_ernst_thalmann
+		}
+		has_country_leader = {
+			character = GER_alfred_hugenberg
+		}
+		has_country_leader = {
+			name = "Adolfos I"
+		}
+		has_country_leader = {
+			name = "Adolphe Ier"
+		}
+		has_country_leader = {
+			name = "Erich Koch"
+		}
+		has_country_leader = {
+			name = "Achim Hund"
+		}
+		has_country_leader = {
+			name = "Otto Skorzeny"
+		}
+		has_country_leader = {
+			name = "Eleysa Bazna"
+		}
+		has_country_leader = {
+			name = "Elyesa Bazna"
+		}
+		has_country_leader = {
+			name = "Alfonso Daniel Castelao"
+		}
+		has_country_leader = {
+			character = GLC_alfonso_daniel_castelao
+		}
+		has_country_leader = {
+			character = GRE_ioannis_metaxas
+		}
+		has_country_leader = {
+			character = GRE_alexandros_sakellariou
+		}
+		has_country_leader = {
+			character = GRE_alexandros_papagos
+		}
+		has_country_leader = {
+			character = GRE_eleftherios_venizelos
+		}
+		has_country_leader = {
+			character = GRE_epameinondas_kavvadias
+		}
+		has_country_leader = {
+			character = GRE_aristeidis_moraitinis
+		}
+		has_country_leader = {
+			character = GRE_aris_velouchiotis
+		}
+		has_country_leader = {
+			character = GRE_aristeidis_dimitratos
+		}
+		has_country_leader = {
+			character = GRE_evripidis_bakirtris
+		}
+		has_country_leader = {
+			character = GRE_aristotle_onassis
+		}
+		has_country_leader = {
+			character = GRE_emmanouil_tsouderos
+		}
+		has_country_leader = {
+			character = GUA_eduardo_villagran_ariza
+		}
+		has_country_leader = {
+			character = HAI_emilie_lescot
+		}
+		has_country_leader = {
+			character = HAI_andre_sainte_frederic
+		}
+		has_country_leader = {
+			character = HAI_andre_dumont
+		}
+		has_country_leader = {
+			character = HAI_antoine_levelt
+		}
+		has_country_leader = {
+			character = HAI_ernst_severe
+		}
+		has_country_leader = {
+			character = HAI_g_edouard_roy
+		}
+		has_country_leader = {
+			character = HOL_anton_mussert
+		}
+		has_country_leader = {
+			character = HOL_izaak_reijnders
+		}
+		has_country_leader = {
+			character = HOL_adrianus_rudolphus_van_den_bent
+		}
+		has_country_leader = {
+			character = HOL_antonie_pannekoek
+		}
+		has_country_leader = {
+			character = HOL_anton_de_kom
+		}
+		has_country_leader = {
+			character = HOL_adriaan_dijxhoorn
+		}
+		has_country_leader = {
+			character = HON_oswaldo_lopez_arellano
+		}
+		has_country_leader = {
+			character = HON_enrique_doll_rojas
+		}
+		has_country_leader = {
+			character = HON_orlando_rodriguez_jimino
+		}
+		has_country_leader = {
+			character = HON_abraham_williams_calderon
+		}
+		has_country_leader = {
+			character = HON_hernan_fernandez_silva
+		}
+		has_country_leader = {
+			character = HUN_otto_von_habsburg
+		}
+		has_country_leader = {
+			character = HUN_arpad_szakasits
+		}
+		has_country_leader = {
+			character = HUN_istvan_szechenyi
+		}
+		has_country_leader = {
+			character = HUN_ivan_hindy
+		}
+		has_country_leader = {
+			name = "Einar Olgeirsson"
+		}
+		has_country_leader = {
+			character = ICE_einar_olgeirsson
+		}
+		has_country_leader = {
+			character = INS_a_t_van_starkenborgh_stachouwer
+		}
+		has_country_leader = {
+			character = INS_amir_sjarifuddin_harahap
+		}
+		has_country_leader = {
+			character = IRE_Éamon_de_valera
+		}
+		has_country_leader = {
+			character = IRE_eoin_oduffy
+		}
+		has_country_leader = {
+			character = IRE_a_t_lawlor
+		}
+		has_country_leader = {
+			character = IRE_oscar_traynor
+		}
+		has_country_leader = {
+			character = IRQ_abd_almalik_ibn_hisham
+		}
+		has_country_leader = {
+			character = IRQ_ali_mahmud_al_shaykh
+		}
+		has_country_leader = {
+			character = IRQ_iskandar_al-shami
+		}
+		has_country_leader = {
+			character = IRQ_abdullah_al-tell
+		}
+		has_country_leader = {
+			character = IRQ_ali_ben_jawad
+		}
+		has_country_leader = {
+			character = IRQ_abdullah
+		}
+		has_country_leader = {
+			character = IRQ_amir_al_illah
+		}
+		has_country_leader = {
+			character = IRQ_ali_abn_hussein
+		}
+		has_country_leader = {
+			name = "Itzhak Gaster"
+		}
+		has_country_leader = {
+			character = ITA_antonio_gramsci
+		}
+		has_country_leader = {
+			character = ITA_emilio_de_bono
+		}
+		has_country_leader = {
+			character = ITA_italo_balbo
+		}
+		has_country_leader = {
+			character = ITA_ugo_cavallero
+		}
+		has_country_leader = {
+			character = ITA_ubaldo_soddu
+		}
+		has_country_leader = {
+			character = ITA_ettore_bastico
+		}
+		has_country_leader = {
+			character = ITA_italo_gariboldi
+		}
+		has_country_leader = {
+			character = ITA_alfredo_guzzoni
+		}
+		has_country_leader = {
+			character = ITA_ezio_rosi
+		}
+		has_country_leader = {
+			character = ITA_alessandro_pirzio_biroli
+		}
+		has_country_leader = {
+			character = ITA_ettore_baldassarre
+		}
+		has_country_leader = {
+			character = ITA_amedeo_guillet
+		}
+		has_country_leader = {
+			character = ITA_annibale_bergonzoli
+		}
+		has_country_leader = {
+			character = ITA_ibrahim_farag_mohammed
+		}
+		has_country_leader = {
+			character = ITA_inigo_campioni
+		}
+		has_country_leader = {
+			character = ITA_alberto_da_zara
+		}
+		has_country_leader = {
+			character = ITA_prince_aimone
+		}
+		has_country_leader = {
+			character = ITA_angelo_iachino
+		}
+		has_country_leader = {
+			character = ITA_amedeo_mecozzi
+		}
+		has_country_leader = {
+			character = ITA_alberto_pariani
+		}
+		has_country_leader = {
+			character = ITA_arturo_riccardi
+		}
+		has_country_leader = {
+			character = ITA_aldo_pellegrini
+		}
+		has_country_leader = {
+			character = ITA_ettore_muti
+		}
+		has_country_leader = {
+			character = ITA_achille_starace
+		}
+		has_country_leader = {
+			character = ITA_alberto_beneduce
+		}
+		has_country_leader = {
+			character = ITA_adelchi_serena
+		}
+		has_country_leader = {
+			character = ITA_ugo_luca
+		}
+		has_country_leader = {
+			character = ITA_enrico_fermi
+		}
+		has_country_leader = {
+			character = ITA_alberto_de_stefani
+		}
+		has_country_leader = {
+			character = ITA_ivanoe_bonomi
+		}
+		has_country_leader = {
+			character = ITA_alcide_de_gasperi
+		}
+		has_country_leader = {
+			character = ITA_alberto_tarchiani
+		}
+		has_country_leader = {
+			character = ITA_amadeo_bordiga
+		}
+		has_country_leader = {
+			character = ITA_antonio_pesenti
+		}
+		has_country_leader = {
+			character = ITA_ignazio_silone
+		}
+		has_country_leader = {
+			character = ITA_haile_selassie_gugsa_doppleganger
+		}
+		has_country_leader = {
+			character = ITA_abba_jofir_doppleganger
+		}
+		has_country_leader = {
+			character = ITA_hailu_tekle_haymanot_doppleganger
+		}
+		has_country_leader = {
+			name = "Augustus Mussolini"
+		}
+		has_country_leader = {
+			character = ITA_prince_adalberto
+		}
+		has_country_leader = {
+			character = ITA_prince_umberto
+		}
+		has_country_leader = {
+			name = "Emilio Faldella"
+		}
+		has_country_leader = {
+			name = "Edgardo Sogno"
+		}
+		has_country_leader = {
+			name = "Hugh O'Flaherty"
+		}
+		has_country_leader = {
+			character = JAP_akira_muto
+		}
+		has_country_leader = {
+			character = JAP_otozo_yamada
+		}
+		has_country_leader = {
+			character = JAP_iwane_matsui
+		}
+		has_country_leader = {
+			character = JAP_isoroku_yamamoto
+		}
+		has_country_leader = {
+			character = JAP_osami_nagano
+		}
+		has_country_leader = {
+			name = "Abdullah bin al-Hussein"
+		}
+		has_country_leader = {
+			character = JOR_abdullah_bin_al_hussein
+		}
+		has_country_leader = {
+			character = KAL_im_badmayev
+		}
+		has_country_leader = {
+			name = "Ilyas Zhansugurov"
+		}
+		has_country_leader = {
+			character = KAZ_ilyas_zhansugurov
+		}
+		has_country_leader = {
+			character = KKP_islam_sadyk
+		}
+		has_country_leader = {
+			character = KAR_ukki_vainamoinen
+		}
+		has_country_leader = {
+			name = "Aleksander Majkowski"
+		}
+		has_country_leader = {
+			character = KSH_aleksander_majkowski
+		}
+		has_country_leader = {
+			character = KUR_ahmed_barzani
+		}
+		has_country_leader = {
+			name = "Îhsan Nûrî"
+		}
+		has_country_leader = {
+			character = KUR_ihsan_nuri
+		}
+		has_country_leader = {
+			character = LAT_alberts_kvesis
+		}
+		has_country_leader = {
+			character = LAT_augusts_kirhensteins
+		}
+		has_country_leader = {
+			character = LAT_andrejs_krustinsh
+		}
+		has_country_leader = {
+			character = LAT_arturs_sprogis
+		}
+		has_country_leader = {
+			character = LAT_arturs_silgailis
+		}
+		has_country_leader = {
+			character = LAT_otto_hellmich
+		}
+		has_country_leader = {
+			name = "Ettore Bastico"
+		}
+		has_country_leader = {
+			character = LBA_ettore_bastico
+		}
+		has_country_leader = {
+			name = "Idris Senussi"
+		}
+		has_country_leader = {
+			character = LBA_idris_senussi
+		}
+		has_country_leader = {
+			character = LIB_edgar_cailloux
+		}
+		has_country_leader = {
+			character = LIB_andre_fields
+		}
+		has_country_leader = {
+			character = LIB_aaron_pinn
+		}
+		has_country_leader = {
+			character = LIB_iver_virgin
+		}
+		has_country_leader = {
+			name = "Edwin Barclay"
+		}
+		has_country_leader = {
+			character = LIB_edwin_barclay
+		}
+		has_country_leader = {
+			character = LIT_antanas_smetona
+		}
+		has_country_leader = {
+			character = LIT_antanas_snieckus
+		}
+		has_country_leader = {
+			character = LIT_augustinas_voldemaras
+		}
+		has_country_leader = {
+			character = LIT_edvardas_adamkavicius
+		}
+		has_country_leader = {
+			character = LIT_antanas_kaskelis
+		}
+		has_country_leader = {
+			character = LIT_antanas_gustaitis
+		}
+		has_country_leader = {
+			character = LIT_albinas_cepas
+		}
+		has_country_leader = {
+			character = LIT_adolfas_ramanauskas
+		}
+		has_country_leader = {
+			character = LIT_antanas_venclova
+		}
+		has_country_leader = {
+			character = LIT_ernestas_galvanauskas
+		}
+		has_country_leader = {
+			character = LIT_aleksandras_stulginskis
+		}
+		has_country_leader = {
+			character = LUX_alexander_von_falkenhausen
+		}
+		has_country_leader = {
+			character = LUX_alex_federspiel
+		}
+		has_country_leader = {
+			character = LUX_henri_ahnen
+		}
+		has_country_leader = {
+			character = LUX_emile_speller
+		}
+		has_country_leader = {
+			character = LUX_aloyse_glodt
+		}
+		has_country_leader = {
+			character = MAL_onn_jaafar
+		}
+		has_country_leader = {
+			character = MAL_ibrahim_hj_yaacob
+		}
+		has_country_leader = {
+			character = MAN_aisin_gioro_puyi
+		}
+		has_country_leader = {
+			character = MAN_aisin_gioro_xiqia
+		}
+		has_country_leader = {
+			character = MEX_adolfo_de_la_huerta
+		}
+		has_country_leader = {
+			character = MEX_hernan_laborde
+		}
+		has_country_leader = {
+			character = MEX_heliodoro_charis
+		}
+		has_country_leader = {
+			character = MEX_abelardo_rodriguez
+		}
+		has_country_leader = {
+			character = MEX_othon_blanco
+		}
+		has_country_leader = {
+			character = MEX_heriberto_corona
+		}
+		has_country_leader = {
+			character = MEX_alberto_gorostieta_vega
+		}
+		has_country_leader = {
+			character = MEX_enrique_estrada
+		}
+		has_country_leader = {
+			character = MEX_agustin_olachea
+		}
+		has_country_leader = {
+			character = MEX_antonio_cardenas_rodriguez
+		}
+		has_country_leader = {
+			character = MEX_hector_meixueiro
+		}
+		has_country_leader = {
+			character = MEX_aaron_saenz
+		}
+		has_country_leader = {
+			character = MEX_eduardo_hay
+		}
+		has_country_leader = {
+			character = MEX_alberto_pani
+		}
+		has_country_leader = {
+			character = MON_anandyn_amar
+		}
+		has_country_leader = {
+			character = MON_ulanhu
+		}
+		has_country_leader = {
+			character = MON_olziytrygyn_badrak
+		}
+		has_country_leader = {
+			name = "Eduardo Tsonga"
+		}
+		has_country_leader = {
+			character = MZB_eduardo_tsonga
+		}
+		has_country_leader = {
+			character = NEP_amar_thapa
+		}
+		has_country_leader = {
+			character = NEP_alaap_lokesh
+		}
+		has_country_leader = {
+			character = NIC_anastasio_somoza_garcía
+		}
+		has_country_leader = {
+			character = NIC_augusto_caraval_antonio
+		}
+		has_country_leader = {
+			character = NOR_adam_egedenissen
+		}
+		has_country_leader = {
+			character = NOR_elias_corneliussen
+		}
+		has_country_leader = {
+			character = NOR_ole_reistad
+		}
+		has_country_leader = {
+			character = NOR_edgar_otto
+		}
+		has_country_leader = {
+			character = NZL_edmund_rupert_drummond
+		}
+		has_country_leader = {
+			character = NZL_arthur_dawes
+		}
+		has_country_leader = {
+			character = NZL_edward_puttick
+		}
+		has_country_leader = {
+			character = NZL_eric_prendergast
+		}
+		has_country_leader = {
+			character = NZL_a_j_stallworthy
+		}
+		has_country_leader = {
+			character = NZL_a_e_davy
+		}
+		has_country_leader = {
+			character = OMA_ahmad_ibn_jafar
+		}
+		has_country_leader = {
+			character = OMA_iskandar_ibn_ali
+		}
+		has_country_leader = {
+			character = OMA_abdul_rahal
+		}
+		has_country_leader = {
+			character = OMA_abdallah_ibn_timur
+		}
+		has_country_leader = {
+			name = "Iftikhar Khan Janjua"
+		}
+		has_country_leader = {
+			character = PAK_iftikhar_khan_janjua
+		}
+		has_country_leader = {
+			name = "Akbar Khan"
+		}
+		has_country_leader = {
+			name = "Ahmed Hilmi Pasha"
+		}
+		has_country_leader = {
+			character = PAL_ahmed_hilmi_pasha
+		}
+		has_country_leader = {
+			name = "Amin al-Husseini"
+		}
+		has_country_leader = {
+			character = PAL_amin_al_husseini
+		}
+		has_country_leader = {
+			character = PAN_harmodio_arias_madrid
+		}
+		has_country_leader = {
+			character = PAN_aniceto_andino
+		}
+		has_country_leader = {
+			character = PAN_enrique_jimenez_brin
+		}
+		has_country_leader = {
+			character = PAN_arturo_osborne_irraga
+		}
+		has_country_leader = {
+			character = PAN_enrico_fabrego_paz
+		}
+		has_country_leader = {
+			character = PAN_omar_torrijos
+		}
+		has_country_leader = {
+			character = PAR_emilio_melgarejo
+		}
+		has_country_leader = {
+			character = PAR_higinio_morinigo
+		}
+		has_country_leader = {
+			character = PAR_hector_velasquez
+		}
+		has_country_leader = {
+			character = PAR_isaias_baez_allende
+		}
+		has_country_leader = {
+			character = PAR_alfred_stroessner_matiauda
+		}
+		has_country_leader = {
+			character = PAR_amancio_pampliega
+		}
+		has_country_leader = {
+			character = PAR_hernan_rojas_baltassare
+		}
+		has_country_leader = {
+			character = PAR_higenio_morinigo_martinez
+		}
+		has_country_leader = {
+			character = PER_ahmad_khan_nakhjavan
+		}
+		has_country_leader = {
+			character = PER_ali_razmara
+		}
+		has_country_leader = {
+			character = PER_ahmad_mira_khosravani
+		}
+		has_country_leader = {
+			character = PER_ahmad_khan_nakhjaavan
+		}
+		has_country_leader = {
+			character = PER_abdolreza_afkhami
+		}
+		has_country_leader = {
+			character = PER_ali_akbar_deiva
+		}
+		has_country_leader = {
+			character = PER_ali_zohayli
+		}
+		has_country_leader = {
+			character = PER_ali_khan_mansour
+		}
+		has_country_leader = {
+			character = PHI_hermano_jacinto
+		}
+		has_country_leader = {
+			character = PHI_heraclio_alano
+		}
+		has_country_leader = {
+			character = PHI_edwin_andrews
+		}
+		has_country_leader = {
+			character = PHI_eustacio_orobia
+		}
+		has_country_leader = {
+			character = PHI_emilio_aguinaldo
+		}
+		has_country_leader = {
+			character = POL_ignacy_moscicki
+		}
+		has_country_leader = {
+			character = POL_edward_rydzsmigly
+		}
+		has_country_leader = {
+			character = POL_edward_osobka_morawski
+		}
+		has_country_leader = {
+			character = POL_aleksander_kakowski
+		}
+		has_country_leader = {
+			character = POL_eugeniusz_kwiatkowiski
+		}
+		has_country_leader = {
+			character = POR_antónio_de_oliveira_salazar
+		}
+		has_country_leader = {
+			character = POR_humberto_delgado
+		}
+		has_country_leader = {
+			character = POR_humberto_carmona
+		}
+		has_country_leader = {
+			character = POR_antonio_oscar_carmona
+		}
+		has_country_leader = {
+			character = POR_americo_tomas
+		}
+		has_country_leader = {
+			character = POR_alvaro_cunhal
+		}
+		has_country_leader = {
+			character = POR_alberto_monsaraz
+		}
+		has_country_leader = {
+			character = POR_augusto_de_vasconcelos
+		}
+		has_country_leader = {
+			character = POR_alfredo_da_silva
+		}
+		has_country_leader = {
+			character = POR_jose_hipolito_raposo
+		}
+		has_country_leader = {
+			character = POR_dom_duarte_nuno
+		}
+		has_country_leader = {
+			name = "Armando Agatão Lança"
+		}
+		has_country_leader = {
+			character = POR_armando_pereira_de_castro_agatao_lanca
+		}
+		has_country_leader = {
+			character = PRC_otto_braun
+		}
+		has_country_leader = {
+			character = PRU_Óscar_benavides
+		}
+		has_country_leader = {
+			character = PRU_hilarión_lynch
+		}
+		has_country_leader = {
+			character = PRU_alberto_lopez_flores
+		}
+		has_country_leader = {
+			character = PRU_oscar_gilardi
+		}
+		has_country_leader = {
+			character = PRU_eduardo_cantabria_gomez
+		}
+		has_country_leader = {
+			character = PRU_ernesto_scroth
+		}
+		has_country_leader = {
+			character = PRU_manuel_odria_amoretti
+		}
+		has_country_leader = {
+			character = PRU_oscar_benavides_larrea
+		}
+		has_country_leader = {
+			character = PRU_alberto_roque_saldias
+		}
+		has_country_leader = {
+			character = PRU_eloy_g_ureta
+		}
+		has_country_leader = {
+			character = PRU_eduardo_montero_rojas
+		}
+		has_country_leader = {
+			character = PRU_oscar_miro_quesada
+		}
+		has_country_leader = {
+			character = PRU_armando_reveredo_iglesias
+		}
+		has_country_leader = {
+			character = RAJ_orde_wingate
+		}
+		has_country_leader = {
+			character = RAJ_anyang_bhula
+		}
+		has_country_leader = {
+			character = RAJ_arthur_a_barrett
+		}
+		has_country_leader = {
+			character = RAJ_archibald_wavell
+		}
+		has_country_leader = {
+			character = RAJ_arjan_singh_vibhusan
+		}
+		has_country_leader = {
+			character = RAJ_aspy_merwan_engineer
+		}
+		has_country_leader = {
+			character = RIF_abd_el_krim
+		}
+		has_country_leader = {
+			character = ROM_armand_calinescu
+		}
+		has_country_leader = {
+			character = ROM_octavian_goga
+		}
+		has_country_leader = {
+			character = ROM_emanoil_ionescu
+		}
+		has_country_leader = {
+			character = ROM_ion_antonescu
+		}
+		has_country_leader = {
+			character = ROM_ermil_gheorghiu
+		}
+		has_country_leader = {
+			character = SAF_adolf_malan
+		}
+		has_country_leader = {
+			character = SAF_abram_fischer
+		}
+		has_country_leader = {
+			character = SAF_e_g_jansen
+		}
+		has_country_leader = {
+			character = SAU_abdulaziz_ibn_saud
+		}
+		has_country_leader = {
+			character = SAU_ismail_ali_al_salhi
+		}
+		has_country_leader = {
+			character = SAU_ali_muhammed_khan
+		}
+		has_country_leader = {
+			character = SIK_isa_yusuf_alptekin
+		}
+		has_country_leader = {
+			character = SLO_emil_lendvay
+		}
+		has_country_leader = {
+			character = SLO_gustav_malar
+		}
+		has_country_leader = {
+			character = SLO_anton_pulanick
+		}
+		has_country_leader = {
+			character = SOV_aleksandr_vasilevsky
+		}
+		has_country_leader = {
+			character = SOV_ivan_konev
+		}
+		has_country_leader = {
+			character = SOV_ivan_chernyakhovsky
+		}
+		has_country_leader = {
+			character = SOV_issa_pliyev
+		}
+		has_country_leader = {
+			character = SOV_andrey_yeryomenko
+		}
+		has_country_leader = {
+			character = SOV_yakov_cherevichenko
+		}
+		has_country_leader = {
+			character = SOV_andrey_vlasov
+		}
+		has_country_leader = {
+			character = SOV_ivan_fedyuninsky
+		}
+		has_country_leader = {
+			character = SOV_aleksandr_gorbatov
+		}
+		has_country_leader = {
+			character = SOV_andrey_grechko
+		}
+		has_country_leader = {
+			character = SOV_arseny_golovko
+		}
+		has_country_leader = {
+			character = SOV_ivan_yumashev
+		}
+		has_country_leader = {
+			character = SOV_yakov_smushkevich
+		}
+		has_country_leader = {
+			character = SOV_aleksandr_golovanov
+		}
+		has_country_leader = {
+			character = SOV_igor_kurchatov
+		}
+		has_country_leader = {
+			character = SOV_aleksandr_yegorov
+		}
+		has_country_leader = {
+			character = SOV_aleksandr_novikov
+		}
+		has_country_leader = {
+			character = SOV_anton_denikin
+		}
+		has_country_leader = {
+			character = SOV_aleksandr_rodzyanko
+		}
+		has_country_leader = {
+			character = SOV_andrey_shkuro
+		}
+		has_country_leader = {
+			character = SOV_ivan_smirnov
+		}
+		has_country_leader = {
+			character = SOV_ivar_smilga
+		}
+		has_country_leader = {
+			character = SOV_yevgeny_preobrazhensky
+		}
+		has_country_leader = {
+			character = SOV_aleksandr_shlyapnikov
+		}
+		has_country_leader = {
+			character = SOV_aleksey_rykov
+		}
+		has_country_leader = {
+			character = SOV_anastasy_vonsyatsky
+		}
+		has_country_leader = {
+			character = SOV_aleksandr_kazembek
+		}
+		has_country_leader = {
+			character = SOV_aleksandr_prokofyev_seversky
+		}
+		has_country_leader = {
+			name = "Alexander Radó"
+		}
+		has_country_leader = {
+			character = SPR_alejandro_lerroux
+		}
+		has_country_leader = {
+			character = SPA_emilio_herrera
+		}
+		has_country_leader = {
+			character = SPR_antonio_cordon_garcia
+		}
+		has_country_leader = {
+			name = "Emilio Mola"
+		}
+		has_country_leader = {
+			character = SPA_emilio_mola
+		}
+		has_country_leader = {
+			character = SPA_emilio_esteban_infantes
+		}
+		has_country_leader = {
+			character = SPA_agustin_munoz_grandes
+		}
+		has_country_leader = {
+			character = SPA_heli_rolando_de_tella
+		}
+		has_country_leader = {
+			character = SPA_enrique_canovas_lacruz
+		}
+		has_country_leader = {
+			character = SPR_andres_saborit_colomer
+		}
+		has_country_leader = {
+			character = SPR_andres_nin
+		}
+		has_country_leader = {
+			character = SPR_etelvino_vega
+		}
+		has_country_leader = {
+			character = SPR_indalecio_prieto_tuero
+		}
+		has_country_leader = {
+			character = SPA_angel_salas_larrazabal
+		}
+		has_country_leader = {
+			character = SPA_alfredo_kindelan_duany
+		}
+		has_country_leader = {
+			character = SPR_ignacio_hidalgo_de_cisneros
+		}
+		has_country_leader = {
+			character = SPR_andres_garcia_la_calle
+		}
+		has_country_leader = {
+			character = SPR_alberto_bayo
+		}
+		has_country_leader = {
+			character = SPR_antonio_ortega_gutierrez
+		}
+		has_country_leader = {
+			character = SPR_antonio_azarola_y_gresillon
+		}
+		has_country_leader = {
+			character = SPR_antonio_escobar_huerta
+		}
+		has_country_leader = {
+			character = SPR_augusto_barcia_trelles
+		}
+		has_country_leader = {
+			character = SPR_alexander_orlov
+		}
+		has_country_leader = {
+			character = SPR_indalecio_prieto
+		}
+		has_country_leader = {
+			name = "Alfonso XIII"
+		}
+		has_country_leader = {
+			character = SPR_alfonso_xiii
+		}
+		has_country_leader = {
+			name = "Eduardo Medrano Rivas"
+		}
+		has_country_leader = {
+			character = SPR_eduardo_medrano_rivas
+		}
+		has_country_leader = {
+			character = SWE_axel_pehrssonbramstorp
+		}
+		has_country_leader = {
+			character = SWE_erik_af_edholm
+		}
+		has_country_leader = {
+			character = SWE_erik_palmstierna
+		}
+		has_country_leader = {
+			character = SWE_olof_thornell
+		}
+		has_country_leader = {
+			character = SWE_ivar_holmquist
+		}
+		has_country_leader = {
+			character = SWE_axel_rappe
+		}
+		has_country_leader = {
+			character = SWE_oscar_nygren
+		}
+		has_country_leader = {
+			character = SWE_axel_ljungdahl
+		}
+		has_country_leader = {
+			character = SWE_archibald_douglas
+		}
+		has_country_leader = {
+			character = SWE_ernst_wigforss
+		}
+		has_country_leader = {
+			character = SWE_osten_unden
+		}
+		has_country_leader = {
+			character = SWI_albert_meyer
+		}
+		has_country_leader = {
+			character = SWI_ernest_beuin
+		}
+		has_country_leader = {
+			character = SWI_henri_guisan
+		}
+		has_country_leader = {
+			character = SWI_ernst_laur
+		}
+		has_country_leader = {
+			character = SWI_etienne_primault
+		}
+		has_country_leader = {
+			character = SWI_eugen_bircher
+		}
+		has_country_leader = {
+			character = SWI_oskar_bider
+		}
+		has_country_leader = {
+			character = SWI_eduard_von_steiger
+		}
+		has_country_leader = {
+			character = SWI_august_lindt
+		}
+		has_country_leader = {
+			character = SWI_enrico_celio
+		}
+		has_country_leader = {
+			character = SWI_ernst_nobs
+		}
+		has_country_leader = {
+			character = SWI_adolf_brunner
+		}
+		has_country_leader = {
+			character = SWI_adolf_furrer
+		}
+		has_country_leader = {
+			character = SWI_ernst_wetter
+		}
+		has_country_leader = {
+			name = "Antun Saadeh"
+		}
+		has_country_leader = {
+			character = SYR_antun_saadeh
+		}
+		has_country_leader = {
+			character = TAN_alaverdov
+		}
+		has_country_leader = {
+			character = TAN_i_p_rugalinskij
+		}
+		has_country_leader = {
+			character = TAT_alexandr_alemasov
+		}
+		has_country_leader = {
+			character = TUR_ismet_inonu
+		}
+		has_country_leader = {
+			character = TUR_izzettin_calislar
+		}
+		has_country_leader = {
+			character = TUR_izzettin_chalishlar
+		}
+		has_country_leader = {
+			character = TUR_fakhri_pasha
+		}
+		has_country_leader = {
+			character = TUR_ahmet_fevzi_pasha
+		}
+		has_country_leader = {
+			character = TUR_ali_ihsan_sabis
+		}
+		has_country_leader = {
+			character = TUR_ali_fuat_cebesoy
+		}
+		has_country_leader = {
+			character = TUR_erkan_gataly
+		}
+		has_country_leader = {
+			character = TUR_ahmet_ali_celikten
+		}
+		has_country_leader = {
+			character = TUR_ali_orlungat
+		}
+		has_country_leader = {
+			character = TUR_adnan_menderes
+		}
+		has_country_leader = {
+			character = TUR_elyesa_bazna
+		}
+		has_country_leader = {
+			character = TUR_mehmet_emin_yurdakul
+		}
+		has_country_leader = {
+			character = TUR_halife_abdulmecid_efendi
+		}
+		has_country_leader = {
+			character = URG_alfredo_baldomir_ferrari
+		}
+		has_country_leader = {
+			character = URG_ernesto_sanchez_elizondo
+		}
+		has_country_leader = {
+			character = URG_a_martin_de_la_flores
+		}
+		has_country_leader = {
+			character = URG_hector_lopez_camara
+		}
+		has_country_leader = {
+			character = URG_enrico_amancias_rodriguez
+		}
+		has_country_leader = {
+			character = URG_eleazar_diaz_caminate
+		}
+		has_country_leader = {
+			character = URG_alfredo_baldomir
+		}
+		has_country_leader = {
+			character = URG_horacio_arredondo
+		}
+		has_country_leader = {
+			character = URG_emilio_frugoni
+		}
+		has_country_leader = {
+			character = USA_earl_browder
+		}
+		has_country_leader = {
+			character = USA_omar_bradley
+		}
+		has_country_leader = {
+			character = USA_edward_brooks
+		}
+		has_country_leader = {
+			character = USA_alexander_patch
+		}
+		has_country_leader = {
+			character = USA_oscar_griswold
+		}
+		has_country_leader = {
+			character = USA_alexander_vandegrift
+		}
+		has_country_leader = {
+			character = USA_ernest_king
+		}
+		has_country_leader = {
+			character = USA_arleigh_burke
+		}
+		has_country_leader = {
+			name = "Alf Landon"
+		}
+		has_country_leader = {
+			character = USA_alf_landon
+		}
+		has_country_leader = {
+			name = "Adam Hilt"
+		}
+		has_country_leader = {
+			character = VEN_eleazar_lópez_contreras
+		}
+		has_country_leader = {
+			character = VEN_isaias_medina_angarita
+		}
+		has_country_leader = {
+			character = VEN_humberto_santabria_villa
+		}
+		has_country_leader = {
+			character = VEN_antonio_casas_gonzalez
+		}
+		has_country_leader = {
+			character = VEN_isidoro_ruiz_tuerro
+		}
+		has_country_leader = {
+			character = VGE_aleksander_heck
+		}
+		has_country_leader = {
+			character = XSM_au_yongrui
+		}
+		has_country_leader = {
+			character = YEM_abd_al_husseini
+		}
+		has_country_leader = {
+			character = YEM_ahmad_bin_yaha
+		}
+		has_country_leader = {
+			character = YEM_ahmad_al_hamid
+		}
+		has_country_leader = {
+			character = YEM_ali_halukeh
+		}
+		has_country_leader = {
+			character = YAK_anatoly_pepelyayev
+		}
+		has_country_leader = {
+			character = YUG_ivan_gosnjak
+		}
+		has_country_leader = {
+			character = YUG_arso_jovanovic
+		}
+		has_country_leader = {
+			character = YUG_ivan_ribar
+		}
+		has_country_leader = {
+			character = YUG_ivo_lola_ribar
+		}
+	}
+}
+frloc_collabgov_sg_fem_vow_04 = {
+	AND = {
+		has_autonomy_state = autonomy_collaboration_government
+		OR = {
+			tag = ERY
+			tag = SPA
+			tag = SPB
+			tag = SPC
+			original_tag = ERY
+			original_tag = SPA
+			original_tag = SPB
+			original_tag = SPC
+		}
+	}
+}
+frloc_cosmtags_sg_masc_cons_dansle_01 = {
+	OR = {
+		AND = {
+			has_cosmetic_tag = jimma
+			has_government = fascism
+		}
+		AND = {
+			has_cosmetic_tag = jimma
+			has_government = neutrality
+		}
+		AND = {
+			has_cosmetic_tag = gojjam
+			OR = {
+				has_government = neutrality
+				has_government = democratic
+			}
+		}
+		AND = {
+			OR = {
+				tag = SPA
+				tag = SPB
+				tag = SPC
+				original_tag = SPA
+				original_tag = SPB
+				original_tag = SPC
+			}
+			has_cosmetic_tag = SPA_directory
+			OR = {
+				has_government = fascism
+				has_government = neutrality
+			}
+		}
+		AND = {
+			OR = {
+				tag = SPA
+				tag = SPB
+				tag = SPC
+				original_tag = SPA
+				original_tag = SPB
+				original_tag = SPC
+			}
+			has_cosmetic_tag = SPR_anarchist_spain
+			has_government = neutrality
+		}
+		AND = {
+			OR = {
+				tag = SPA
+				tag = SPB
+				tag = SPC
+				original_tag = SPA
+				original_tag = SPB
+				original_tag = SPC
+			}
+			has_cosmetic_tag = SPB_kingdom
+			has_government = neutrality
+		}
+		AND = {
+			OR = {
+				tag = SPA
+				tag = SPB
+				tag = SPC
+				original_tag = SPA
+				original_tag = SPB
+				original_tag = SPC
+			}
+			has_cosmetic_tag = SPC_regional_defense_council_of_iberia
+			has_government = neutrality
+		}
+		AND = {
+			OR = {
+				tag = SPA
+				tag = SPB
+				tag = SPC
+				original_tag = SPA
+				original_tag = SPB
+				original_tag = SPC
+			}
+			has_cosmetic_tag = SPC_global_defense_council
+			has_government = neutrality
+		}
+		AND = {
+			OR = {
+				tag = SPA
+				tag = SPB
+				tag = SPC
+				original_tag = SPA
+				original_tag = SPB
+				original_tag = SPC
+			}
+			has_cosmetic_tag = SPR_anarchist_castille
+			has_government = neutrality
+		}
+		AND = {
+			has_cosmetic_tag = dalmatia
+			has_government = neutrality
+		}
+	}
+}
+frloc_cosmtags_sg_masc_vow_dansl_03 = {
+	OR = {
+		AND = {
+			has_cosmetic_tag = gojjam
+			has_government = fascism
+		}
+		AND = {
+			has_cosmetic_tag = USA_REBEL
+			has_government = fascism
+		}
+		AND = {
+			OR = {
+				tag = SPA
+				tag = SPB
+				tag = SPC
+				original_tag = SPA
+				original_tag = SPB
+				original_tag = SPC
+			}
+			has_cosmetic_tag = SPA_spanish_empire
+			has_government = fascism
+		}
+		AND = {
+			OR = {
+				tag = SPA
+				tag = SPB
+				tag = SPC
+				original_tag = SPA
+				original_tag = SPB
+				original_tag = SPC
+			}
+			has_cosmetic_tag = ESU_POR_unified
+			has_government = fascism
+		}
+	}
+}
+frloc_cosmtags_sg_fem_cons_dansla_dela_05 = {
+	OR = {
+		AND = {
+			has_cosmetic_tag = greater_jimma
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+		}
+		AND = {
+			has_cosmetic_tag = greater_jimma
+			has_government = democratic
+		}
+		AND = {
+			has_cosmetic_tag = greater_jimma
+			has_government = communism
+		}
+		AND = {
+			has_cosmetic_tag = greater_ethiopia
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+		}
+		AND = {
+			has_cosmetic_tag = greater_ethiopia
+			has_government = democratic
+		}
+		AND = {
+			has_cosmetic_tag = greater_ethiopia
+			has_government = communism
+		}
+		AND = {
+			has_cosmetic_tag = greater_gojjam
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+		}
+		AND = {
+			has_cosmetic_tag = greater_gojjam
+			has_government = democratic
+		}
+		AND = {
+			has_cosmetic_tag = greater_gojjam
+			has_government = communism
+		}
+		AND = {
+			has_cosmetic_tag = jimma
+			has_government = democratic
+		}
+		AND = {
+			has_cosmetic_tag = jimma
+			has_government = communism
+		}
+		AND = {
+			has_cosmetic_tag = gojjam
+			has_government = communism
+		}
+		AND = {
+			WTT_is_ROOT_current_leader_of_china = yes
+			has_cosmetic_tag = CHI_warlord_leader
+			has_government = democratic
+		}
+		AND = {
+			OR = {
+				tag = SPA
+				tag = SPB
+				tag = SPC
+				original_tag = SPA
+				original_tag = SPB
+				original_tag = SPC
+			}
+			has_cosmetic_tag = SPR_anarchist_spain
+			has_government = communism
+		}
+		AND = {
+			OR = {
+				tag = SPA
+				tag = SPB
+				tag = SPC
+				original_tag = SPA
+				original_tag = SPB
+				original_tag = SPC
+			}
+			has_cosmetic_tag = SPR_republican_spain
+			has_government = communism
+		}
+		AND = {
+			OR = {
+				tag = SPA
+				tag = SPB
+				tag = SPC
+				original_tag = SPA
+				original_tag = SPB
+				original_tag = SPC
+			}
+			has_cosmetic_tag = SPC_poum
+			has_government = communism
+		}
+		AND = {
+			has_cosmetic_tag = dalmatia
+			has_government = fascism
+		}
+		AND = {
+			has_cosmetic_tag = dalmatia
+			has_government = democratic
+		}
+		AND = {
+			has_cosmetic_tag = dalmatia
+			has_government = communism
+		}
+		AND = {
+			has_cosmetic_tag = transylvania
+			OR = {
+				has_government = fascism
+				has_government = neutrality
+			}
+		}
+		AND = {
+			has_cosmetic_tag = USA_CSA
+			has_government = neutrality
+		}
+	}
+}
+frloc_cosmtags_sg_fem_cons_en_de_06 = {
+	OR = {
+		AND = {
+			WTT_is_ROOT_current_leader_of_china = yes
+			has_cosmetic_tag = CHI_warlord_leader
+			has_government = neutrality
+		}
+		AND = {
+			has_cosmetic_tag = transylvania
+			has_government = democratic
+		}
+		AND = {
+			has_cosmetic_tag = vojvodina
+		}
+	}
+}
+frloc_cosmtags_sg_fem_cons_en_dela_07 = {
+	OR = {
+		AND = {
+			has_cosmetic_tag = USA_CSA
+			has_government = democratic
+		}
+		AND = {
+			has_cosmetic_tag = USA_CSA
+			has_government = communism
+		}
+	}
+}
+frloc_cosmtags_sg_fem_vow_en_d_08 = {
+	OR = {
+		AND = {
+			OR = {
+				tag = SPA
+				tag = SPB
+				tag = SPC
+				original_tag = SPA
+				original_tag = SPB
+				original_tag = SPC
+			}
+			has_cosmetic_tag = SPR_republican_spain
+			has_government = democratic
+		}
+		AND = {
+			OR = {
+				tag = SPA
+				tag = SPB
+				tag = SPC
+				original_tag = SPA
+				original_tag = SPB
+				original_tag = SPC
+			}
+			has_cosmetic_tag = ESU_POR_unified
+			has_government = neutrality
+		}
+	}
+}
+frloc_cosmtags_sg_fem_vow_dansl_del_10 = {
+	OR = {
+		AND = {
+			OR = {
+				tag = SPA
+				tag = SPB
+				tag = SPC
+				original_tag = SPA
+				original_tag = SPB
+				original_tag = SPC
+			}
+			has_cosmetic_tag = SPR_nationalist_spain
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+		}
+		AND = {
+			OR = {
+				tag = SPA
+				tag = SPB
+				tag = SPC
+				original_tag = SPA
+				original_tag = SPB
+				original_tag = SPC
+			}
+			has_cosmetic_tag = SPR_carlist_spain
+			has_government = neutrality
+		}
+		AND = {
+			OR = {
+				tag = SPA
+				tag = SPB
+				tag = SPC
+				original_tag = SPA
+				original_tag = SPB
+				original_tag = SPC
+			}
+			has_cosmetic_tag = ESU_POR_unified
+			has_government = communism
+		}
+		AND = {
+			has_cosmetic_tag = transylvania
+			has_government = communism
+		}
+	}
+}
+frloc_cosmtags_pl_masc_11 = {
+	OR = {
+		AND = {
+			has_cosmetic_tag = USA_CSA
+			has_government = fascism
+		}
+		AND = {
+			has_cosmetic_tag = USA_REBEL
+			has_government = democratic
+		}
+		AND = {
+			has_cosmetic_tag = USA_REBEL
+			has_government = communism
+		}
+		AND = {
+			has_cosmetic_tag = USA_REBEL
+			has_government = neutrality
+		}
+	}
+}
+frloc_cosmtags_pl_fem_12 = {
+	OR = {
+		AND = {
+			OR = {
+				tag = SPA
+				tag = SPB
+				tag = SPC
+				original_tag = SPA
+				original_tag = SPB
+				original_tag = SPC
+			}
+			has_cosmetic_tag = ESU_POR_unified
+			has_government = democratic
+		}
+	}
+}
+frloc_tags_sg_masc_vow_l_del_dansl_02a = {
+	OR = {
+		AND = {
+			has_government = neutrality
+			OR = {
+				tag = SPA
+				tag = SPB
+				tag = SPC
+				original_tag = SPA
+				original_tag = SPB
+				original_tag = SPC
+			}
+		}
+	}
+}
+frloc_tags_sg_fem_vow_l_d_en_04a = {
+	OR = {
+		AND = {
+			has_government = democratic
+			OR = {
+				tag = SPA
+				tag = SPB
+				tag = SPC
+				original_tag = SPA
+				original_tag = SPB
+				original_tag = SPC
+			}
+		}
+	}
+}
+frloc_tags_sg_fem_vow_l_del_dansl_04b = {
+	OR = {
+		AND = {
+			has_government = fascism
+			OR = {
+				tag = SPA
+				tag = SPB
+				tag = SPC
+				original_tag = SPA
+				original_tag = SPB
+				original_tag = SPC
+			}
+		}
+		AND = {
+			has_government = communism
+			OR = {
+				tag = SPA
+				tag = SPB
+				tag = SPC
+				original_tag = SPA
+				original_tag = SPB
+				original_tag = SPC
+			}
+		}
+	}
+}
+frloc_parties_sg_masc_cons_01a_all = {
+	OR = {
+		AND = {
+			has_government = communism
+			OR = {
+				tag = SPA
+				tag = SPB
+				tag = SPC
+				original_tag = SPA
+				original_tag = SPB
+				original_tag = SPC
+			}
+		}
+	}
+}
+frloc_parties_sg_fem_cons_03a_all = {
+	OR = {
+		AND = {
+			has_government = fascism
+			OR = {
+				tag = SPA
+				tag = SPB
+				tag = SPC
+				original_tag = SPA
+				original_tag = SPB
+				original_tag = SPC
+			}
+		}
+		AND = {
+			has_government = neutrality
+			OR = {
+				tag = SPA
+				tag = SPB
+				tag = SPC
+				original_tag = SPA
+				original_tag = SPB
+				original_tag = SPC
+			}
+		}
+	}
+}
+frloc_parties_sg_fem_cons_03a_fasc = {
+	OR = {
+		tag = SPA
+		tag = SPB
+		tag = SPC
+		original_tag = SPA
+		original_tag = SPB
+		original_tag = SPC
+	}
+}
+frloc_parties_sg_masc_cons_01a_comm = {
+	OR = {
+		tag = SPA
+		tag = SPB
+		tag = SPC
+		original_tag = SPA
+		original_tag = SPB
+		original_tag = SPC
+	}
+}
+frloc_parties_sg_fem_cons_03a_neut = {
+	OR = {
+		tag = SPA
+		tag = SPB
+		tag = SPC
+		original_tag = SPA
+		original_tag = SPB
+		original_tag = SPC
+	}
+}
+frloc_capital_au_du_audessusdu = {
+	is_capital = yes
+	OR = {
+		state = 8
+	}
+}
+frloc_capital_autourde_de_audessusde = {
+	is_capital = yes
+	OR = {
+		state = 10
+		state = 11
+	}
+}
+frloc_capital_dansle_du_audessusdu = {
+	is_capital = yes
+	OR = {
+		state = 2
+		state = 12
+		state = 13
+		state = 20
+		state = 22
+		state = 23
+		state = 24
+		state = 25
+	}
+}
+frloc_capital_dansles_des_audessusdes = {
+	is_capital = yes
+	OR = {
+		state = 6
+	}
+}
+frloc_capital_en_de_audessusdela = {
+	is_capital = yes
+	OR = {
+		state = 1
+		state = 3
+		state = 4
+		state = 7
+		state = 9
+		state = 14
+		state = 15
+		state = 17
+		state = 18
+		state = 21
+		state = 27
+	}
+}
+frloc_capital_en_d_audessusdel = {
+	is_capital = yes
+	OR = {
+		state = 5
+		state = 16
+		state = 19
+		state = 26
+		state = 28
+	}
+}
+frloc_state_sg_masc_cons_art_le_du_x_01 = {
+	OR = {
+		state = 2
+		state = 8
+		state = 12
+		state = 13
+		state = 20
+		state = 22
+		state = 23
+		state = 24
+		state = 25
+	}
+}
+frloc_state_sg_fem_cons_art_la_dela_e_06 = {
+	OR = {
+		state = 1
+		state = 3
+		state = 4
+		state = 7
+		state = 9
+		state = 14
+		state = 15
+		state = 17
+		state = 18
+		state = 21
+		state = 27
+	}
+}
+frloc_state_sg_fem_cons_noart_x_de_e_07 = {
+	OR = {
+		state = 10
+		state = 11
+	}
+}
+frloc_state_sg_fem_vow_art_l_del_e_08 = {
+	OR = {
+		state = 16
+	}
+}
+frloc_state_sg_fem_vow_art_l_d_e_09 = {
+	OR = {
+		state = 5
+		state = 19
+		state = 26
+		state = 28
+	}
+}
+frloc_state_pl_fem_cons_art_les_des_es_15 = {
+	OR = {
+		state = 6
+	}
+}
+frloc_state_pl_fem_vow_art_x_des_es_17 = { }
+frloc_strategic_area_audessusdel = {
+	OR = {
+		region = 3
+		region = 4
+		region = 8
+		region = 17
+		region = 23
+		region = 24
+		region = 26
+		region = 33
+		region = 34
+		region = 38
+		region = 39
+		region = 60
+		region = 66
+		region = 71
+		region = 99
+	}
+}
+frloc_strategic_area_audessusdela = {
+	OR = {
+		region = 9
+		region = 13
+		region = 14
+		region = 16
+		region = 18
+		region = 22
+		region = 25
+		region = 29
+		region = 30
+		region = 40
+		region = 41
+		region = 45
+		region = 46
+		region = 49
+		region = 50
+		region = 53
+		region = 55
+		region = 57
+		region = 59
+		region = 61
+		region = 64
+		region = 67
+		region = 68
+		region = 69
+		region = 70
+		region = 75
+		region = 76
+		region = 77
+		region = 78
+		region = 79
+		region = 80
+		region = 81
+		region = 83
+		region = 84
+		region = 86
+		region = 87
+		region = 88
+		region = 91
+		region = 92
+		region = 93
+		region = 94
+		region = 95
+		region = 96
+		region = 97
+		region = 98
+		region = 100
+	}
+}
+frloc_strategic_area_audessusdes = {
+	OR = {
+		region = 21
+		region = 37
+		region = 43
+		region = 47
+		region = 48
+		region = 54
+		region = 63
+		region = 89
+		region = 90
+	}
+}
+frloc_strategic_area_audessusdu = {
+	OR = {
+		region = 1
+		region = 2
+		region = 5
+		region = 6
+		region = 7
+		region = 10
+		region = 11
+		region = 12
+		region = 19
+		region = 20
+		region = 27
+		region = 28
+		region = 31
+		region = 32
+		region = 35
+		region = 36
+		region = 42
+		region = 44
+		region = 51
+		region = 52
+		region = 56
+		region = 58
+		region = 62
+		region = 65
+		region = 72
+		region = 73
+		region = 74
+		region = 82
+		region = 85
+	}
+}

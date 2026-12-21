@@ -1,0 +1,27 @@
+ideas = {
+	country = {
+		URG_terra_dictatorship = {
+			allowed = {
+				always = yes
+			}
+			allowed_civil_war = {
+				has_government = democratic
+			}
+			available = {
+				has_country_leader = {
+					ruling_only = yes
+					character = URG_gabriel_terra
+				}
+			}
+			removal_cost = -1
+			picture = idea_URG_terra_dictatorship
+			modifier = {
+				democratic_acceptance = -60
+				political_power_factor = 0.2
+				drift_defence_factor = 0.1
+				stability_factor = 0.15
+				war_support_factor = -0.1
+			}
+		}
+	}
+}

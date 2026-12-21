@@ -1,0 +1,3 @@
+defined_text = {
+	name = SSB_resource_event_scripted_loc
+}

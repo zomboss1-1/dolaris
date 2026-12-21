@@ -1,0 +1,23 @@
+characters = {
+	NEP_amar_thapa = {
+		name = NEP_amar_thapa
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Amar_Thapa
+			}
+		}
+		country_leader = {
+			ideology = gen_nazism
+			expire = "1945.1.1.12"
+			id = -1
+		}
+	}
+	NEP_alaap_lokesh = {
+		name = NEP_alaap_lokesh
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_navy_asia_3"
+			}
+		}
+	}
+}

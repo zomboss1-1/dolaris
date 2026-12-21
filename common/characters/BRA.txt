@@ -1,0 +1,291 @@
+characters = {
+	BRA_arlindo_veiga_dos_santos = {
+		name = BRA_arlindo_veiga_dos_santos
+		portraits = {
+			civilian = {
+				large = GFX_portrait_BRA_arlindo_veiga_dos_santos
+			}
+		}
+		country_leader = {
+			expire = "1954.8.24"
+			ideology = despotism
+			id = -1
+			traits = { staunch_monarchist }
+		}
+	}
+	BRA_eurico_gaspar_dutra = {
+		instance = {
+			allowed = {
+				has_dlc = "Trial of Allegiance"
+			}
+			name = BRA_eurico_gaspar_dutra
+			portraits = {
+				army = {
+					large = GFX_portrait_BRA_eurico_dutra
+					small = GFX_portrait_BRA_eurico_dutra_military_small
+				}
+				civilian = {
+					large = GFX_portrait_BRA_eurico_dutra
+					small = GFX_portrait_BRA_eurico_dutra_civilian_small
+				}
+			}
+			corps_commander = {
+				traits = { ranger }
+				skill = 3
+				attack_skill = 2
+				defense_skill = 3
+				planning_skill = 2
+				logistics_skill = 3
+				legacy_id = -1
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Trial of Allegiance"
+				}
+			}
+			name = BRA_eurico_gaspar_dutra
+			portraits = {
+				army = {
+					large = GFX_Portrait_South_America_Generic_land_1
+					small = GFX_idea_generic_army_south_america_1
+				}
+			}
+			corps_commander = {
+				traits = { ranger }
+				skill = 3
+				attack_skill = 2
+				defense_skill = 3
+				planning_skill = 2
+				logistics_skill = 3
+				legacy_id = -1
+			}
+		}
+	}
+	BRA_mascarenhas_de_morais = {
+		instance = {
+			allowed = {
+				has_dlc = "Trial of Allegiance"
+			}
+			name = BRA_mascarenhas_de_morais
+			portraits = {
+				army = {
+					large = GFX_portrait_BRA_mascarenhas_de_morais_2
+					small = GFX_portrait_BRA_mascarenhas_de_morais_2_small
+				}
+			}
+			corps_commander = {
+				traits = { jungle_rat }
+				skill = 4
+				attack_skill = 2
+				defense_skill = 4
+				planning_skill = 3
+				logistics_skill = 4
+				legacy_id = -1
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Trial of Allegiance"
+				}
+			}
+			name = BRA_mascarenhas_de_morais
+			portraits = {
+				army = {
+					large = GFX_portrait_BRA_mascarenhas_de_morais_1
+					small = GFX_portrait_BRA_mascarenhas_de_morais_1_small
+				}
+			}
+			corps_commander = {
+				traits = { jungle_rat }
+				skill = 4
+				attack_skill = 2
+				defense_skill = 4
+				planning_skill = 3
+				logistics_skill = 4
+				legacy_id = -1
+			}
+		}
+	}
+	BRA_augusto_rademaker = {
+		name = BRA_augusto_rademaker
+		portraits = {
+			army = {
+				large = GFX_portrait_BRA_augusto_rademaker
+				small = GFX_portrait_BRA_augusto_rademaker_small
+			}
+		}
+		navy_leader = {
+			traits = { navy_career_officer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 2
+			legacy_id = -1
+		}
+	}
+	BRA_eduardo_gomes = {
+		instance = {
+			allowed = {
+				has_dlc = "Trial of Allegiance"
+			}
+			name = BRA_eduardo_gomes
+			portraits = {
+				army = {
+					small = "GFX_portrait_BRA_eduardo_gomes_military_small"
+					large = "GFX_portrait_BRA_eduardo_gomes"
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Trial of Allegiance"
+				}
+			}
+			name = BRA_eduardo_gomes
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_army_south_america_3"
+					large = "GFX_Portrait_South_America_Generic_3"
+				}
+			}
+		}
+	}
+	BRA_nero_fiuza_de_castro = {
+		name = BRA_nero_fiuza_de_castro
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_south_america_1"
+			}
+		}
+	}
+	BRA_ismael_motta_paes = {
+		name = BRA_ismael_motta_paes
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_south_america_2"
+			}
+		}
+	}
+	BRA_epaminondas_dos_santos = {
+		name = BRA_epaminondas_dos_santos
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_south_america_1"
+			}
+		}
+	}
+	BRA_agliberto_vieira = {
+		name = BRA_agliberto_vieira
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_navy_south_america_2"
+			}
+		}
+	}
+	BRA_artur_da_costa_e_silva = {
+		name = BRA_artur_da_costa_e_silva
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_south_america_4"
+			}
+		}
+	}
+	BRA_osvaldo_aranha = {
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Trial of Allegiance"
+				}
+			}
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_political_advisor_south_america_2"
+				}
+			}
+			name = BRA_osvaldo_aranha
+		}
+		instance = {
+			allowed = {
+				has_dlc = "Trial of Allegiance"
+			}
+			portraits = {
+				civilian = {
+					small = "GFX_portrait_BRA_osvaldo_aranha_small"
+				}
+			}
+			name = BRA_osvaldo_aranha
+		}
+	}
+	BRA_afranio_de_mello_franco = {
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Trial of Allegiance"
+				}
+			}
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_political_advisor_south_america_3"
+				}
+			}
+			name = BRA_afranio_de_mello_franco
+		}
+		instance = {
+			allowed = {
+				has_dlc = "Trial of Allegiance"
+			}
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_political_advisor_south_america_3"
+				}
+			}
+			name = BRA_afranio_de_mello_franco
+		}
+	}
+	BRA_lindolfo_collor = {
+		name = BRA_lindolfo_collor
+		portraits = {
+			army = {
+				small = "GFX_portrait_BRA_lindolfo_collor_small"
+				large = "GFX_portrait_BRA_lindolfo_collor"
+			}
+		}
+	}
+	BRA_anisio_teixeira = {
+		name = BRA_anisio_teixeira
+		portraits = {
+			army = {
+				large = "GFX_portrait_BRA_ansio_teixeira"
+				small = "GFX_portrait_BRA_ansio_teixeira_small"
+			}
+		}
+	}
+	BRA_armando_de_sales_oliveira = {
+		name = BRA_armando_de_sales_oliveira
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_BRA_armando_sales_oliveria"
+				small = "GFX_portrait_BRA_armando_sales_oliveria_small"
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			expire = "1965.1.1.1"
+			traits = { democratic_reformer }
+		}
+	}
+	BRA_minervino_de_oliveira = {
+		name = BRA_minervino_de_oliveira
+		portraits = {
+			army = {
+				small = "GFX_portrait_BRA_minervino_de_oliveira_small"
+				large = "GFX_portrait_BRA_minervino_de_oliveira"
+			}
+		}
+	}
+}

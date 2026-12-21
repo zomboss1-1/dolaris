@@ -1,0 +1,40 @@
+SIA_increase_military_approval = {
+	if = {
+		limit = {
+			NOT = {
+				has_country_flag = SIA_turn_off_the_khana_ratsadon
+			}
+		}
+	}
+}
+SIA_decrease_military_approval = {
+	if = {
+		limit = {
+			NOT = {
+				has_country_flag = SIA_turn_off_the_khana_ratsadon
+			}
+		}
+	}
+}
+SIA_increase_civilian_approval = {
+	if = {
+		limit = {
+			NOT = {
+				has_country_flag = SIA_turn_off_the_khana_ratsadon
+			}
+		}
+	}
+}
+SIA_decrease_civilian_approval = {
+	if = {
+		limit = {
+			NOT = {
+				has_country_flag = SIA_turn_off_the_khana_ratsadon
+			}
+		}
+	}
+}
+SIA_refresh_nsb_spirit = {
+	hidden_effect = { }
+}
+SIA_raid_destroy_all_indochina_ports = { }

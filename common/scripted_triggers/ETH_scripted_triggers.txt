@@ -1,0 +1,13 @@
+has_anarchist_government = {
+	custom_trigger_tooltip = {
+		tooltip = has_anarchist_government_tt
+		OR = {
+			has_country_leader_ideology = anarchist_communism
+			has_country_leader_ideology = anarchism
+		}
+	}
+}
+has_military_academy = { }
+has_naval_academy = { }
+has_air_academy = { }
+has_air_force_command = { }

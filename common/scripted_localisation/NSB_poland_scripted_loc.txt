@@ -1,0 +1,66 @@
+defined_text = {
+	name = GetLeftDesc
+	text = {
+		localization_key = POL_san_left_desc
+	}
+}
+defined_text = {
+	name = GetRightDesc
+	text = {
+		localization_key = POL_san_right_desc
+	}
+}
+defined_text = {
+	name = GetKingQueen
+	text = {
+		trigger = {
+			is_female = yes
+		}
+		localization_key = queen
+	}
+	text = {
+		trigger = {
+			is_female = no
+		}
+		localization_key = king
+	}
+}
+defined_text = {
+	name = GetStalinistOrTrotskyite
+}
+defined_text = {
+	name = GetPolRoyalClaimStrength
+}
+defined_text = {
+	name = GetRoyalClaim
+}
+defined_text = {
+	name = GetDismantleSovietEmpireDesc
+	text = {
+		localization_key = POL_dismantle_soviet_empire_desc_default
+	}
+}
+defined_text = {
+	name = GetSovietIndustrialInvestmentTitle
+	text = {
+		localization_key = POL_soviet_industry_default
+	}
+}
+defined_text = {
+	name = GetSovietIndustrialInvestmentDesc
+	text = {
+		localization_key = POL_soviet_industry_desc_default
+	}
+}
+defined_text = {
+	name = GetSovietPolishPeoplesRepublicDesc
+	text = {
+		localization_key = POL_polish_peoples_republic_desc_default
+	}
+}
+defined_text = {
+	name = GetAppropriateLeaderNameInBookmark
+	text = {
+		localization_key = POL_ignacy_moscicki
+	}
+}

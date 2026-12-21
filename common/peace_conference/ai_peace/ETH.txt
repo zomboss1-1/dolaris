@@ -1,0 +1,39 @@
+peace_ai_desires = {
+	ETH_agreed_expansion = {
+		peace_action_type = take_states
+		enable = {
+			OR = {
+				check_variable = {
+					ETH.host_nation = ROOT
+				}
+			}
+			FROM = {
+				OR = {
+					tag = ROOT
+				}
+			}
+			FROM.FROM.FROM = {
+				has_dynamic_modifier = {
+					modifier = ETH_arranged_expansion_modifier
+				}
+			}
+		}
+		ai_desire = 150
+	}
+	ETH_agreed_expansion = {
+		peace_action_type = liberate
+		enable = {
+			OR = {
+				check_variable = {
+					ETH.host_nation = ROOT
+				}
+			}
+			FROM.FROM.FROM = {
+				has_dynamic_modifier = {
+					modifier = ETH_arranged_expansion_modifier
+				}
+			}
+		}
+		ai_desire = -80
+	}
+}

@@ -1,0 +1,288 @@
+defined_text = {
+	name = GetImportOrDomesticFilmIndustry
+	text = {
+		trigger = {
+			is_major = yes
+		}
+		localization_key = DOMESTIC_FILM_INDUSTRY
+	}
+	text = {
+		localization_key = IMPORTED_FILM_INDUSTRY
+	}
+}
+defined_text = {
+	name = GetImportOrDomesticFilmIndustryDesc
+	text = {
+		trigger = {
+			is_major = yes
+		}
+		localization_key = DOMESTIC_FILM_INDUSTRY_DESC
+	}
+	text = {
+		localization_key = IMPORTED_FILM_INDUSTRY_DESC
+	}
+}
+defined_text = {
+	name = GetCountryAppropriateFilmProduction
+	text = {
+		trigger = {
+			if = {
+				limit = {
+					is_major = yes
+				}
+				always = no
+			}
+			else = {
+				always = no
+			}
+		}
+		random_list = {
+			seed = num_of_controlled_factories
+			10 = {
+				localization_key = the_lion_has_wings
+			}
+			10 = {
+				localization_key = the_battle_of_london
+			}
+			10 = {
+				localization_key = queens_messengers
+			}
+			10 = {
+				localization_key = in_which_we_serve
+			}
+			10 = {
+				localization_key = the_volunteer
+			}
+			10 = {
+				localization_key = fires_were_started
+			}
+		}
+	}
+	text = {
+		trigger = {
+			if = {
+				limit = {
+					is_major = yes
+				}
+				always = no
+			}
+			else = {
+				always = no
+			}
+		}
+		random_list = {
+			seed = num_of_controlled_factories
+			10 = {
+				localization_key = women_in_defense
+			}
+			10 = {
+				localization_key = winning_your_wings
+			}
+			10 = {
+				localization_key = the_world_at_war
+			}
+			10 = {
+				localization_key = mission_accomplished
+			}
+			10 = {
+				localization_key = road_to_victory
+			}
+			10 = {
+				localization_key = the_fleet_that_came_to_stay
+			}
+			10 = {
+				localization_key = fury_in_the_pacific
+			}
+			10 = {
+				localization_key = its_your_war_too
+			}
+		}
+	}
+	text = {
+		trigger = {
+			if = {
+				limit = {
+					is_major = yes
+				}
+				always = no
+			}
+			else = {
+				always = no
+			}
+		}
+		random_list = {
+			seed = num_of_controlled_factories
+			10 = {
+				localization_key = for_the_front
+			}
+			10 = {
+				localization_key = the_peoples_avengers
+			}
+			10 = {
+				localization_key = day_of_war
+			}
+			10 = {
+				localization_key = film_motherland
+			}
+			10 = {
+				localization_key = sons_of_the_motherland
+			}
+			10 = {
+				localization_key = moscow_strikes_back
+			}
+		}
+	}
+	text = {
+		trigger = {
+			if = {
+				limit = {
+					is_major = yes
+				}
+				always = no
+			}
+			else = {
+				always = no
+			}
+		}
+		random_list = {
+			seed = num_of_controlled_factories
+			10 = {
+				localization_key = fluchtlinge
+			}
+			10 = {
+				localization_key = film_bismarck
+			}
+			10 = {
+				localization_key = wunschkonzert
+			}
+			10 = {
+				localization_key = anschlag_auf_baku
+			}
+			10 = {
+				localization_key = die_entlassung
+			}
+			10 = {
+				localization_key = besatzung_dora
+			}
+			10 = {
+				localization_key = opfergang
+			}
+			10 = {
+				localization_key = panorama
+			}
+			10 = {
+				localization_key = kolberg
+			}
+		}
+	}
+	text = {
+		trigger = {
+			if = {
+				limit = {
+					is_major = yes
+				}
+				always = no
+			}
+			else = {
+				always = no
+			}
+		}
+		random_list = {
+			seed = num_of_controlled_factories
+			10 = {
+				localization_key = condottieri
+			}
+			10 = {
+				localization_key = scipio_africano
+			}
+			10 = {
+				localization_key = the_man_with_the_cross
+			}
+		}
+	}
+	text = {
+		trigger = {
+			if = {
+				limit = {
+					is_major = yes
+				}
+				always = no
+			}
+			else = {
+				always = no
+			}
+		}
+		random_list = {
+			seed = num_of_controlled_factories
+			10 = {
+				localization_key = momotarou_umi_no_shinpei
+			}
+			10 = {
+				localization_key = genghis_khan
+			}
+			10 = {
+				localization_key = vow_in_the_desert
+			}
+			10 = {
+				localization_key = song_of_the_white_orchid
+			}
+			10 = {
+				localization_key = five_scouts
+			}
+			10 = {
+				localization_key = fire_on_that_flag
+			}
+		}
+	}
+	text = {
+		trigger = {
+			if = {
+				limit = {
+					is_major = yes
+				}
+				always = no
+			}
+			else = {
+				always = no
+			}
+		}
+		random_list = {
+			seed = num_of_controlled_factories
+			10 = {
+				localization_key = mulan
+			}
+			10 = {
+				localization_key = defend_our_land
+			}
+			10 = {
+				localization_key = storm_on_the_border
+			}
+			10 = {
+				localization_key = children_of_china
+			}
+		}
+	}
+	text = {
+		random_list = {
+			seed = num_of_controlled_factories
+			10 = {
+				localization_key = our_war
+			}
+			10 = {
+				localization_key = the_war_for_our_existence
+			}
+			10 = {
+				localization_key = war_in_the_skies
+			}
+			10 = {
+				localization_key = flags_raised
+			}
+			10 = {
+				localization_key = the_day_of_sacrifice
+			}
+			10 = {
+				localization_key = blood_and_toil
+			}
+		}
+	}
+}

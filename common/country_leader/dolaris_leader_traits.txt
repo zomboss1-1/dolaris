@@ -28,7 +28,7 @@ leader_traits = {
     political_advisor_cost_factor = 0.05
     mobilization_laws_cost_factor = 0.05
     trade_laws_cost_factor = 0.05
-    economy_laws_cost_factor = 0.05
+    economy_cost_factor = 0.05
   }
   gen_absolute_rule = {
     random = no
@@ -41,7 +41,7 @@ leader_traits = {
     random = no
     sprite = 1
     stability_factor = 0.10
-    monarchism_drift = 0.01
+    fascism_drift = 0.01
     political_power_factor = -0.05
 
   }

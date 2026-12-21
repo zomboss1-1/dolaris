@@ -1,0 +1,93 @@
+characters = {
+	YUG_prince_paul = {
+		name = YUG_prince_paul
+		portraits = {
+			civilian = {
+				large = GFX_portrait_YUG_prince_paul
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	YUG_peter_ii = {
+		name = YUG_peter_ii
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_yugoslavia_peter_ii_young"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { underage_monarch }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { underage_monarch }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	YUG_josip_broz_tito = {
+		name = YUG_josip_broz_tito
+		country_leader = {
+			ideology = leninism
+			expire = "1966.1.1.1"
+			id = -1
+		}
+		portraits = {
+			army = {
+				small = "GFX_idea_YUG_josip_broz_tito"
+			}
+			civilian = {
+				large = GFX_portrait_YUG_josip_broz_tito
+			}
+		}
+	}
+	YUG_ivan_gosnjak = {
+		name = YUG_ivan_gosnjak
+		portraits = {
+			army = {
+				large = "GFX_Portrait_yugoslavia_ivan_gosnjak"
+				small = GFX_portrait_YUG_ivan_gosnjak_small
+			}
+		}
+		corps_commander = {
+			traits = { urban_assault_specialist }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+			legacy_id = -1
+		}
+	}
+	YUG_arso_jovanovic = {
+		name = YUG_arso_jovanovic
+		portraits = {
+			army = {
+				small = "GFX_idea_YUG_arso_jovanovic"
+			}
+		}
+	}
+	YUG_ivan_ribar = {
+		name = YUG_ivan_ribar
+		portraits = {
+			army = {
+				small = "GFX_idea_YUG_ivan_ribar"
+			}
+		}
+	}
+	YUG_ivo_lola_ribar = {
+		name = YUG_ivo_lola_ribar
+		portraits = {
+			army = {
+				small = "GFX_idea_YUG_ivo_lola_ribar"
+			}
+		}
+	}
+}

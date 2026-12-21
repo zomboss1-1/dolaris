@@ -1,0 +1,56 @@
+characters = {
+	DOM_horacio_cabral = {
+		name = "Horacio Cabral"
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Horacio_Cabral
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			traits = { economist quartermaster_general }
+			expire = "1944.1.1.12"
+			id = -1
+		}
+	}
+	DOM_humberto_rojas = {
+		name = "Humberto Rojas"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_navy_south_america_3"
+			}
+		}
+	}
+	DOM_honoracio_yuna_robles = {
+		name = "Honoracio Yuna Robles"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_navy_south_america_2"
+			}
+		}
+	}
+	DOM_edgar_martinez = {
+		name = "Edgar Martinez"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_south_america_3"
+			}
+		}
+	}
+	DOM_anibal_vallejo_sosa = {
+		name = "Anibal Vallejo Sosa"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_south_america_3"
+			}
+		}
+	}
+	DOM_elias_brache = {
+		name = "Elias Brache"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_political_advisor_south_america_3"
+			}
+		}
+	}
+}

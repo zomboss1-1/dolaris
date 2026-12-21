@@ -1,0 +1,473 @@
+add_namespace = stability
+country_event = {
+	id = stability.31
+	title = stability.31.t
+	desc = stability.31.desc
+	picture = GFX_report_event_generic_army
+	is_triggered_only = yes
+	option = {
+		name = stability.31.a
+		remove_ideas = { draft_dodging draft_dodging_2 draft_dodging_3 }
+		clr_country_flag = crisis_in_progress
+		clr_country_flag = crisis_solution_in_progress
+		set_country_flag = {
+			flag = draft_dodging_resolved
+			days = 90
+		}
+	}
+}
+country_event = {
+	id = stability.32
+	title = stability.32.t
+	desc = stability.32.desc
+	picture = GFX_report_event_generic_riot
+	is_triggered_only = yes
+	option = {
+		name = stability.32.a
+		add_stability = -0.05
+		add_war_support = -0.05
+		clr_country_flag = crisis_solution_in_progress
+	}
+}
+country_event = {
+	id = stability.33
+	title = stability.33.t
+	desc = stability.33.desc
+	picture = GFX_report_event_generic_battle
+	is_triggered_only = yes
+	option = {
+		name = stability.33.a
+		if = {
+			limit = {
+				has_government = democratic
+			}
+			start_civil_war = {
+				ideology = communism
+				size = 0.35
+			}
+		}
+		if = {
+			limit = {
+				OR = {
+					has_government = fascism
+					has_government = communism
+				}
+			}
+			start_civil_war = {
+				ideology = democratic
+				size = 0.45
+			}
+		}
+		clr_country_flag = crisis_in_progress
+		clr_country_flag = crisis_solution_in_progress
+		set_country_flag = {
+			flag = draft_dodging_resolved
+			days = 90
+		}
+	}
+}
+country_event = {
+	id = stability.34
+	title = stability.34.t
+	desc = stability.34.desc
+	picture = GFX_report_event_degaulle_inspect_troops
+	is_triggered_only = yes
+	option = {
+		name = stability.34.a
+		remove_ideas = { draft_dodging draft_dodging_2 draft_dodging_3 }
+		add_stability = 0.05
+		add_war_support = 0.05
+		clr_country_flag = crisis_in_progress
+		clr_country_flag = crisis_solution_in_progress
+		set_country_flag = {
+			flag = draft_dodging_resolved
+			days = 180
+		}
+	}
+}
+country_event = {
+	id = stability.35
+	title = stability.35.t
+	desc = stability.35.desc
+	picture = GFX_report_event_generic_army
+	is_triggered_only = yes
+	option = {
+		name = stability.35.a
+		remove_ideas = { draft_dodging draft_dodging_2 draft_dodging_3 }
+		clr_country_flag = crisis_in_progress
+		clr_country_flag = crisis_solution_in_progress
+		set_country_flag = {
+			flag = draft_dodging_resolved
+			days = 90
+		}
+	}
+}
+country_event = {
+	id = stability.36
+	title = stability.36.t
+	desc = stability.36.desc
+	picture = GFX_report_event_generic_riot
+	is_triggered_only = yes
+	option = {
+		name = stability.36.a
+		add_stability = -0.1
+		add_war_support = -0.1
+		clr_country_flag = crisis_solution_in_progress
+	}
+}
+country_event = {
+	id = stability.37
+	title = stability.37.t
+	desc = stability.37.desc
+	picture = GFX_report_event_degaulle_inspect_troops
+	is_triggered_only = yes
+	option = {
+		name = stability.37.a
+		remove_ideas = { draft_dodging draft_dodging_2 draft_dodging_3 }
+		add_stability = 0.05
+		add_war_support = 0.05
+		clr_country_flag = crisis_in_progress
+		clr_country_flag = crisis_solution_in_progress
+		set_country_flag = {
+			flag = draft_dodging_resolved
+			days = 180
+		}
+	}
+}
+country_event = {
+	id = stability.38
+	title = stability.38.t
+	desc = stability.38.desc
+	picture = GFX_report_event_generic_army
+	is_triggered_only = yes
+	option = {
+		name = stability.38.a
+		remove_ideas = { draft_dodging draft_dodging_2 draft_dodging_3 }
+		clr_country_flag = crisis_in_progress
+		clr_country_flag = crisis_solution_in_progress
+		set_country_flag = {
+			flag = draft_dodging_resolved
+			days = 90
+		}
+	}
+}
+country_event = {
+	id = stability.39
+	title = stability.39.t
+	desc = stability.39.desc
+	picture = GFX_report_event_generic_riot
+	is_triggered_only = yes
+	option = {
+		name = stability.39.a
+		add_stability = -0.1
+		clr_country_flag = crisis_solution_in_progress
+	}
+}
+country_event = {
+	id = stability.40
+	title = stability.40.t
+	desc = stability.40.desc
+	picture = GFX_report_event_degaulle_inspect_troops
+	is_triggered_only = yes
+	option = {
+		name = stability.40.a
+		remove_ideas = { draft_dodging draft_dodging_2 draft_dodging_3 }
+		add_stability = 0.05
+		clr_country_flag = crisis_in_progress
+		clr_country_flag = crisis_solution_in_progress
+		set_country_flag = {
+			flag = draft_dodging_resolved
+			days = 180
+		}
+	}
+}
+add_namespace = strikes_event
+country_event = {
+	id = strikes_event.1
+	title = strikes_event.1.t
+	desc = strikes_event.1.desc
+	picture = GFX_report_event_generic_military_parade
+	is_triggered_only = yes
+	option = {
+		name = strikes_event.1.a
+		remove_ideas = { strikes_1 strikes_2 strikes_3 }
+		clr_country_flag = crisis_in_progress
+		clr_country_flag = crisis_solution_in_progress
+		set_country_flag = {
+			flag = strikes_resolved
+			days = 90
+		}
+	}
+}
+country_event = {
+	id = strikes_event.2
+	title = strikes_event.2.t
+	desc = strikes_event.2.desc
+	picture = GFX_report_event_gathering_protest
+	is_triggered_only = yes
+	option = {
+		name = strikes_event.2.a
+		add_stability = -0.05
+		add_war_support = -0.05
+		clr_country_flag = crisis_solution_in_progress
+	}
+}
+country_event = {
+	id = strikes_event.3
+	title = strikes_event.3.t
+	desc = strikes_event.3.desc
+	picture = GFX_report_event_generic_factory
+	is_triggered_only = yes
+	option = {
+		name = strikes_event.3.a
+		remove_ideas = { strikes_1 strikes_2 strikes_3 }
+		clr_country_flag = crisis_in_progress
+		add_stability = 0.05
+		clr_country_flag = crisis_solution_in_progress
+		set_country_flag = {
+			flag = strikes_resolved
+			days = 180
+		}
+	}
+}
+country_event = {
+	id = strikes_event.4
+	title = strikes_event.4.t
+	desc = strikes_event.4.desc
+	picture = GFX_report_event_generic_lend_lease
+	is_triggered_only = yes
+	option = {
+		name = strikes_event.4.a
+		remove_ideas = { strikes_1 strikes_2 strikes_3 }
+		clr_country_flag = crisis_in_progress
+		clr_country_flag = crisis_solution_in_progress
+		set_country_flag = {
+			flag = strikes_resolved
+			days = 90
+		}
+	}
+}
+country_event = {
+	id = strikes_event.5
+	title = strikes_event.5.t
+	desc = strikes_event.5.desc
+	picture = GFX_report_event_generic_rally2
+	is_triggered_only = yes
+	option = {
+		name = strikes_event.5.a
+		add_stability = -0.1
+		add_war_support = -0.1
+		clr_country_flag = crisis_solution_in_progress
+	}
+}
+country_event = {
+	id = strikes_event.6
+	title = strikes_event.6.t
+	desc = strikes_event.6.desc
+	picture = GFX_report_event_tank_factory
+	is_triggered_only = yes
+	option = {
+		name = strikes_event.6.a
+		remove_ideas = { strikes_1 strikes_2 strikes_3 }
+		clr_country_flag = crisis_in_progress
+		add_stability = 0.05
+		clr_country_flag = crisis_solution_in_progress
+		set_country_flag = {
+			flag = strikes_resolved
+			days = 180
+		}
+	}
+}
+country_event = {
+	id = strikes_event.7
+	title = strikes_event.7.t
+	desc = strikes_event.7.desc
+	picture = GFX_report_event_polish_tanks_01
+	is_triggered_only = yes
+	option = {
+		name = strikes_event.7.a
+		remove_ideas = { strikes_1 strikes_2 strikes_3 }
+		clr_country_flag = crisis_in_progress
+		clr_country_flag = crisis_solution_in_progress
+		set_country_flag = {
+			flag = strikes_resolved
+			days = 90
+		}
+	}
+}
+country_event = {
+	id = strikes_event.8
+	title = strikes_event.8.t
+	desc = strikes_event.8.desc
+	picture = GFX_report_event_ger_civil_war
+	is_triggered_only = yes
+	option = {
+		name = strikes_event.8.a
+		add_stability = -0.1
+		add_war_support = -0.1
+		clr_country_flag = crisis_solution_in_progress
+	}
+}
+country_event = {
+	id = strikes_event.9
+	title = strikes_event.9.t
+	desc = strikes_event.9.desc
+	picture = GFX_report_event_generic_sign_treaty2
+	is_triggered_only = yes
+	option = {
+		name = strikes_event.9.a
+		remove_ideas = { strikes_1 strikes_2 strikes_3 }
+		clr_country_flag = crisis_in_progress
+		add_stability = 0.05
+		clr_country_flag = crisis_solution_in_progress
+		set_country_flag = {
+			flag = strikes_resolved
+			days = 180
+		}
+	}
+}
+add_namespace = mutiny_event
+country_event = {
+	id = mutiny_event.1
+	title = mutiny_event.1.t
+	desc = mutiny_event.1.desc
+	picture = GFX_report_event_japanese_soldiers
+	is_triggered_only = yes
+	option = {
+		name = mutiny_event.1.a
+		remove_ideas = { mutiny_1 mutiny_2 mutiny_3 }
+		clr_country_flag = crisis_in_progress
+		clr_country_flag = crisis_solution_in_progress
+		set_country_flag = {
+			flag = mutiny_resolved
+			days = 90
+		}
+	}
+}
+country_event = {
+	id = mutiny_event.2
+	title = mutiny_event.2.t
+	desc = mutiny_event.2.desc
+	picture = GFX_report_event_canada_army
+	is_triggered_only = yes
+	option = {
+		name = mutiny_event.2.a
+		add_stability = -0.05
+		add_war_support = -0.05
+		clr_country_flag = crisis_solution_in_progress
+	}
+}
+country_event = {
+	id = mutiny_event.3
+	title = mutiny_event.3.t
+	desc = mutiny_event.3.desc
+	picture = GFX_report_event_british_inspect_troops
+	is_triggered_only = yes
+	option = {
+		name = mutiny_event.3.a
+		remove_ideas = { mutiny_1 mutiny_2 mutiny_3 }
+		clr_country_flag = crisis_in_progress
+		add_stability = 0.05
+		clr_country_flag = crisis_solution_in_progress
+		set_country_flag = {
+			flag = mutiny_resolved
+			days = 180
+		}
+	}
+}
+country_event = {
+	id = mutiny_event.4
+	title = mutiny_event.4.t
+	desc = mutiny_event.4.desc
+	picture = GFX_report_event_czech_soldier_01
+	is_triggered_only = yes
+	option = {
+		name = mutiny_event.4.a
+		remove_ideas = { mutiny_1 mutiny_2 mutiny_3 }
+		clr_country_flag = crisis_in_progress
+		clr_country_flag = crisis_solution_in_progress
+		set_country_flag = {
+			flag = mutiny_resolved
+			days = 90
+		}
+	}
+}
+country_event = {
+	id = mutiny_event.5
+	title = mutiny_event.5.t
+	desc = mutiny_event.5.desc
+	picture = GFX_report_event_fascists_posing
+	is_triggered_only = yes
+	option = {
+		name = mutiny_event.5.a
+		add_stability = -0.1
+		add_war_support = -0.1
+		clr_country_flag = crisis_solution_in_progress
+	}
+}
+country_event = {
+	id = mutiny_event.6
+	title = mutiny_event.6.t
+	desc = mutiny_event.6.desc
+	picture = GFX_report_event_journalists_speech
+	is_triggered_only = yes
+	option = {
+		name = mutiny_event.6.a
+		remove_ideas = { mutiny_1 mutiny_2 mutiny_3 }
+		clr_country_flag = crisis_in_progress
+		add_stability = 0.05
+		clr_country_flag = crisis_solution_in_progress
+		set_country_flag = {
+			flag = mutiny_resolved
+			days = 180
+		}
+	}
+}
+country_event = {
+	id = mutiny_event.7
+	title = mutiny_event.7.t
+	desc = mutiny_event.7.desc
+	picture = GFX_report_event_nra_march
+	is_triggered_only = yes
+	option = {
+		name = mutiny_event.7.a
+		remove_ideas = { mutiny_1 mutiny_2 mutiny_3 }
+		clr_country_flag = crisis_in_progress
+		clr_country_flag = crisis_solution_in_progress
+		set_country_flag = {
+			flag = mutiny_resolved
+			days = 90
+		}
+	}
+}
+country_event = {
+	id = mutiny_event.8
+	title = mutiny_event.8.t
+	desc = mutiny_event.8.desc
+	picture = GFX_report_event_chinese_soldiers_01
+	is_triggered_only = yes
+	option = {
+		name = mutiny_event.8.a
+		add_stability = -0.1
+		add_war_support = -0.1
+		clr_country_flag = crisis_solution_in_progress
+	}
+}
+country_event = {
+	id = mutiny_event.9
+	title = mutiny_event.9.t
+	desc = mutiny_event.9.desc
+	picture = GFX_report_event_communists_cheer
+	is_triggered_only = yes
+	option = {
+		name = mutiny_event.9.a
+		remove_ideas = { mutiny_1 mutiny_2 mutiny_3 }
+		clr_country_flag = crisis_in_progress
+		add_stability = 0.05
+		clr_country_flag = crisis_solution_in_progress
+		set_country_flag = {
+			flag = mutiny_resolved
+			days = 180
+		}
+	}
+}

@@ -1,0 +1,34 @@
+characters = {
+	LIB_edgar_cailloux = {
+		name = "Edgar Cailloux"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_african_3"
+			}
+		}
+	}
+	LIB_andre_fields = {
+		name = "Andre Fields"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_navy_african_2"
+			}
+		}
+	}
+	LIB_aaron_pinn = {
+		name = "Aaron Pinn"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_african_2"
+			}
+		}
+	}
+	LIB_iver_virgin = {
+		name = "Iver Virgin"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_african_5"
+			}
+		}
+	}
+}

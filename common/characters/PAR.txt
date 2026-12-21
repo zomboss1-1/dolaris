@@ -1,0 +1,238 @@
+characters = {
+	PAR_rafael_franco = {
+		instance = {
+			allowed = {
+				has_dlc = "Trial of Allegiance"
+			}
+			name = "Rafael Franco"
+			portraits = {
+				civilian = {
+					large = "GFX_Portrait_paraguay_rafael_franco"
+				}
+			}
+			country_leader = {
+				ideology = marxism
+				traits = { JUNO_revolutionary_feberista_hero }
+				expire = "1965.1.1.1"
+				id = -1
+			}
+			corps_commander = {
+				traits = { inflexible_strategist organizer cavalry_officer }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 1
+				planning_skill = 1
+				logistics_skill = 2
+				legacy_id = -1
+				visible = {
+					OR = {
+						has_government = communism
+						has_government = democratic
+					}
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Trial of Allegiance"
+				}
+			}
+			name = "Rafael Franco"
+			portraits = {
+				civilian = {
+					large = "GFX_Portrait_paraguay_rafael_franco"
+				}
+			}
+			country_leader = {
+				ideology = marxism
+				expire = "1965.1.1.1"
+				id = -1
+			}
+		}
+	}
+	PAR_emilio_melgarejo = {
+		name = "Emilio Melgarejo"
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Emilio_Melgarejo
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { silent_workhorse quartermaster_general }
+			expire = "1950.1.1.12"
+			id = -1
+		}
+	}
+	PAR_higinio_morinigo = {
+		instance = {
+			allowed = {
+				has_dlc = "Trial of Allegiance"
+			}
+			name = "Higinio Morinigo"
+			portraits = {
+				civilian = {
+					large = GFX_portrait_PAR_higinio_morinigo
+					small = GFX_portrait_PAR_higinio_morinigo_small
+				}
+			}
+			country_leader = {
+				ideology = despotism
+				traits = { fascist_sympathies reluctant_veteran }
+				expire = "1950.1.1.12"
+				id = -1
+			}
+			corps_commander = {
+				traits = { skilled_staffer }
+				skill = 2
+				attack_skill = 1
+				defense_skill = 2
+				planning_skill = 2
+				logistics_skill = 2
+				legacy_id = -1
+				visible = {
+					NOT = {
+						has_government = communism
+					}
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Trial of Allegiance"
+				}
+			}
+			name = "Higinio Morinigo"
+			portraits = {
+				civilian = {
+					large = GFX_portrait_Higinio_Morinigo
+				}
+			}
+			country_leader = {
+				ideology = despotism
+				traits = { }
+				expire = "1950.1.1.12"
+				id = -1
+			}
+		}
+	}
+	PAR_Jose_Felix_Estigarribia = {
+		name = "José Félix Estigarribia"
+		portraits = {
+			civilian = {
+				large = GFX_portrait_PAR_jose_felix_estigarribia
+				small = GFX_portrait_PAR_jose_felix_estigarribia_small
+			}
+		}
+		corps_commander = {
+			traits = { war_hero brilliant_strategist infantry_leader organizer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+			legacy_id = -1
+			visible = {
+				NOT = {
+					has_government = communism
+				}
+			}
+		}
+	}
+	PAR_hector_velasquez = {
+		name = "Héctor Velasquez"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_south_america_2"
+			}
+		}
+	}
+	PAR_isaias_baez_allende = {
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_south_america_4"
+			}
+		}
+	}
+	PAR_alfred_stroessner_matiauda = {
+		instance = {
+			allowed = {
+				has_dlc = "Trial of Allegiance"
+			}
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_army_south_america_3"
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Trial of Allegiance"
+				}
+			}
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_army_south_america_3"
+				}
+			}
+		}
+	}
+	PAR_amancio_pampliega = {
+		instance = {
+			allowed = {
+				has_dlc = "Trial of Allegiance"
+			}
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_army_south_america_5"
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Trial of Allegiance"
+				}
+			}
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_army_south_america_5"
+				}
+			}
+		}
+	}
+	PAR_hernan_rojas_baltassare = {
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_south_america_3"
+			}
+		}
+	}
+	PAR_higenio_morinigo_martinez = {
+		instance = {
+			allowed = {
+				has_dlc = "Trial of Allegiance"
+			}
+			portraits = {
+				army = {
+					small = "GFX_portrait_PAR_higinio_morinigo_small"
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Trial of Allegiance"
+				}
+			}
+			portraits = {
+				army = {
+					small = GFX_idea_generic_political_advisor_south_america_3
+				}
+			}
+		}
+	}
+}

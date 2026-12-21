@@ -1,0 +1,52 @@
+ideas = {
+	country = {
+		PRC_soviet_tribute_1 = {
+			name = PRC_soviet_tribute
+			allowed = {
+				always = no
+			}
+			picture = generic_communism_drift_bonus
+			removal_cost = -1
+		}
+		PRC_soviet_tribute_2 = {
+			name = PRC_soviet_tribute
+			allowed = {
+				always = no
+			}
+			picture = generic_communism_drift_bonus
+			removal_cost = -1
+		}
+		PRC_soviet_tribute_3 = {
+			name = PRC_soviet_tribute
+			allowed = {
+				always = no
+			}
+			picture = generic_communism_drift_bonus
+			removal_cost = -1
+		}
+		PRC_soviet_tribute_4 = {
+			name = PRC_soviet_tribute
+			allowed = {
+				always = no
+			}
+			picture = generic_communism_drift_bonus
+			removal_cost = -1
+		}
+		PRC_soviet_tribute_5 = {
+			name = PRC_soviet_tribute
+			allowed = {
+				always = no
+			}
+			picture = generic_communism_drift_bonus
+			removal_cost = -1
+		}
+		PRC_soviet_tribute_6 = {
+			name = PRC_soviet_tribute
+			allowed = {
+				always = no
+			}
+			picture = generic_communism_drift_bonus
+			removal_cost = -1
+		}
+	}
+}

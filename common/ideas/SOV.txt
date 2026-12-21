@@ -1,0 +1,27 @@
+ideas = {
+	country = { }
+	country = {
+		comintern_influence = {
+			removal_cost = -1
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			picture = generic_communism_drift_bonus
+			modifier = {
+				communism_drift = 0.05
+			}
+		}
+		SOV_scientist_defect = {
+			picture = generic_research_bonus
+			allowed = {
+				always = no
+			}
+			research_bonus = {
+				armor = -0.75
+			}
+		}
+	}
+}

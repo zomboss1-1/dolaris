@@ -1,0 +1,48 @@
+characters = {
+	YEM_imam_yahya = {
+		name = YEM_imam_yahya
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_yemen_imam_yahya"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1.1"
+			traits = { YEM_supreme_imam_trait }
+			id = -1
+		}
+	}
+	YEM_abd_al_husseini = {
+		name = "Abd al Husseini"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_arab_1"
+			}
+		}
+	}
+	YEM_ahmad_bin_yaha = {
+		name = "Ahmad bin Yahya"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_arab_3"
+			}
+		}
+	}
+	YEM_ahmad_al_hamid = {
+		name = "Ahmad al Hamid"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_arab_2"
+			}
+		}
+	}
+	YEM_ali_halukeh = {
+		name = "Ali Halukeh"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_arab_3"
+			}
+		}
+	}
+}

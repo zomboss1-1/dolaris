@@ -1,6 +1,6 @@
 add_namespace = BEL_temp
 
-# MONARCHISM AND BELEJAN
+# FASCISM AND BELEJAN
 country_event = {
   id = BEL_temp.1
   title = BEL_temp.1.t

@@ -17,10 +17,10 @@ set_technology = {
 recruit_character = KIJ_zakiye_ekmekci
 
 set_popularities = {
-  monarchism = 30
+  fascism = 30
   democratic = 40
   neutrality = 20
-  anarchism = 10
+  communism = 10
 }
 
 set_politics = {

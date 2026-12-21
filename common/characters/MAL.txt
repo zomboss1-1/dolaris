@@ -1,0 +1,28 @@
+characters = {
+	MAL_onn_jaafar = {
+		name = MAL_onn_jaafar
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Onn_Jaafar
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "1953.3.1.1"
+			id = -1
+		}
+	}
+	MAL_ibrahim_hj_yaacob = {
+		name = MAL_ibrahim_hj_yaacob
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Ibrahim_Hj_Yaacob
+			}
+		}
+		country_leader = {
+			ideology = moderatism
+			expire = "1953.3.1.1"
+			id = -1
+		}
+	}
+}

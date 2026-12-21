@@ -1,0 +1,117 @@
+characters = {
+	PRU_Óscar_benavides = {
+		name = "Óscar Benavides"
+		portraits = {
+			civilian = {
+				large = "GFX_Portrait_peru_oscar_benavides"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	PRU_hilarión_lynch = {
+		name = "Hilarión Lynch"
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Hilarion_Lynch
+			}
+		}
+		country_leader = {
+			ideology = stalinism
+			traits = { ideological_crusader }
+			expire = "1943.1.1.12"
+			id = -1
+		}
+	}
+	PRU_alberto_lopez_flores = {
+		name = "Alberto Lopez Flores"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_south_america_1"
+			}
+		}
+	}
+	PRU_oscar_gilardi = {
+		name = "Oscar Gilardi"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_south_america_5"
+			}
+		}
+	}
+	PRU_eduardo_cantabria_gomez = {
+		name = "Eduardo Cantabria Gomez"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_south_america_2"
+			}
+		}
+	}
+	PRU_ernesto_scroth = {
+		name = "Ernesto Scroth"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_political_advisor_south_america_1"
+			}
+		}
+	}
+	PRU_oscar_benavides_larrea = {
+		name = "Oscar Benavides Larrea"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_south_america_2"
+			}
+		}
+	}
+	PRU_manuel_odria_amoretti = {
+		name = "Manuel Odria Amoretti"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_south_america_2"
+			}
+		}
+	}
+	PRU_alberto_roque_saldias = {
+		name = "Alberto Roque Saldías"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_navy_south_america_2"
+			}
+		}
+	}
+	PRU_eloy_g_ureta = {
+		name = "Eloy G. Ureta"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_south_america_1"
+			}
+		}
+	}
+	PRU_eduardo_montero_rojas = {
+		name = "Eduardo Montero Rojas"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_south_america_4"
+			}
+		}
+	}
+	PRU_oscar_miro_quesada = {
+		name = "Oscar Miro Quesada"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_political_advisor_south_america_2"
+			}
+		}
+	}
+	PRU_armando_reveredo_iglesias = {
+		name = "Armando Reveredo Iglesias"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_political_advisor_south_america_1"
+			}
+		}
+	}
+}

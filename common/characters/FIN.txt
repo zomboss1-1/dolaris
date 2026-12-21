@@ -1,0 +1,127 @@
+characters = {
+	FIN_erik_heinrichs = {
+		name = FIN_erik_heinrichs
+		portraits = {
+			army = {
+				large = GFX_portrait_FIN_erik_heinrichs
+				small = GFX_portrait_FIN_erik_heinrichs_small
+			}
+		}
+		corps_commander = {
+			traits = { winter_specialist ranger jaeger }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id = -1
+			visible = {
+				NOT = {
+					has_government = communism
+				}
+			}
+		}
+	}
+	FIN_akseli_anttila = {
+		name = FIN_akseli_anttila
+		portraits = {
+			army = {
+				small = GFX_portrait_FIN_akseli_anttila_small
+				large = GFX_portrait_FIN_akseli_anttila
+			}
+		}
+	}
+	FIN_eero_rahola = {
+		name = FIN_eero_rahola
+		portraits = {
+			army = {
+				small = GFX_portrait_FIN_eero_rahola_small
+			}
+		}
+	}
+	FIN_olavi_sarko = {
+		name = FIN_olavi_sarko
+		portraits = {
+			army = {
+				small = GFX_portrait_FIN_olavi_sarko_small
+			}
+		}
+	}
+	FIN_ake_henrik_gartz = {
+		name = FIN_ake_henrik_gartz
+		portraits = {
+			civilian = {
+				small = GFX_portrait_FIN_ake_henrik_gartz_small
+			}
+		}
+	}
+	FIN_antti_hackzell = {
+		name = FIN_antti_hackzell
+		portraits = {
+			civilian = {
+				small = GFX_portrait_FIN_antti_hackzell_small
+			}
+		}
+	}
+	FIN_aimo_aaltonen = {
+		instance = {
+			allowed = {
+				has_dlc = "Arms Against Tyranny"
+				has_dlc = "La Resistance"
+			}
+			name = FIN_aimo_aaltonen
+			portraits = {
+				civilian = {
+					large = GFX_portrait_FIN_aimo_aaltonen
+					small = GFX_portrait_FIN_aimo_aaltonen_small
+				}
+			}
+			country_leader = {
+				ideology = marxism
+				expire = "1965.1.1.1"
+				id = -1
+				traits = { committed_anti_fascist personal_agenda_aaltonen }
+			}
+		}
+		instance = {
+			allowed = {
+				has_dlc = "Arms Against Tyranny"
+				NOT = {
+					has_dlc = "La Resistance"
+				}
+			}
+			name = FIN_aimo_aaltonen
+			portraits = {
+				civilian = {
+					large = GFX_portrait_FIN_aimo_aaltonen
+					small = GFX_portrait_FIN_aimo_aaltonen_small
+				}
+			}
+			country_leader = {
+				ideology = marxism
+				expire = "1965.1.1.1"
+				id = -1
+				traits = { committed_anti_fascist_no_lar personal_agenda_aaltonen }
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Arms Against Tyranny"
+				}
+			}
+			name = FIN_aimo_aaltonen
+			portraits = {
+				civilian = {
+					large = GFX_portrait_FIN_aimo_aaltonen
+				}
+			}
+			country_leader = {
+				ideology = marxism
+				expire = "1965.1.1.1"
+				id = -1
+				traits = { captain_of_industry }
+			}
+		}
+	}
+}

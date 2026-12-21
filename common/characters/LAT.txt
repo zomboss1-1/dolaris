@@ -1,0 +1,88 @@
+characters = {
+	LAT_alberts_kvesis = {
+		name = LAT_alberts_kvesis
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_LAT_alberts_kviesis"
+			}
+			army = {
+				small = "GFX_idea_LAT_alberts_kviesis"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	LAT_augusts_kirhensteins = {
+		name = LAT_augusts_kirhensteins
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_LAT_augusts_kirhensteins"
+			}
+			army = {
+				small = "GFX_idea_LAT_augusts_kirhensteins"
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	LAT_andrejs_krustinsh = {
+		name = LAT_andrejs_krustinsh
+		portraits = {
+			army = {
+				large = "GFX_portrait_LAT_andrejs_krustins"
+				small = "GFX_idea_LAT_andrejs_krustins"
+			}
+		}
+		corps_commander = {
+			traits = { BALTIC_anti_bolshevik }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = -1
+			visible = {
+				has_dlc = "No Step Back"
+			}
+		}
+	}
+	LAT_arturs_sprogis = {
+		name = LAT_arturs_sprogis
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_europe_2"
+			}
+		}
+	}
+	LAT_arturs_silgailis = {
+		name = LAT_arturs_silgailis
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_europe_2"
+			}
+		}
+	}
+	LAT_otto_hellmich = {
+		name = LAT_otto_hellmich
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_europe_5"
+			}
+		}
+	}
+	LAT_emilija_veinberga = {
+		name = LAT_emilija_veinberga
+		portraits = {
+			army = {
+				small = "GFX_idea_LAT_emilija_veinberga"
+			}
+		}
+		gender = female
+	}
+}

@@ -1,0 +1,530 @@
+armor_generic = {
+	role = armor
+	upgrade_prio = {
+		base = 2
+		modifier = {
+			factor = 3
+			OR = {
+				has_tech = basic_medium_tank
+				has_tech = basic_medium_tank_chassis
+			}
+		}
+		modifier = {
+			factor = 2
+			OR = {
+				has_tech = main_battle_tank
+				has_tech = main_battle_tank_chassis
+			}
+		}
+	}
+	light_armor_early = {
+		upgrade_prio = {
+			base = 1
+			modifier = {
+				factor = 2
+			}
+		}
+		can_upgrade_in_field = {
+			has_equipment = {
+				light_tank_chassis < 500
+			}
+		}
+		target_template = {
+			support = {
+				engineer = 1
+				mot_recon = 1
+				artillery = 1
+			}
+			regimental_support = {
+				anti_tank_battery = 1
+			}
+			regiments = {
+				light_armor = 3
+				motorized = 6
+			}
+		}
+		replace_at_match = 1.5
+		replace_with = medium_armor_early
+		target_min_match = 0.5
+	}
+	medium_armor_early = {
+		upgrade_prio = {
+			base = 1
+			modifier = {
+				factor = 3
+				OR = {
+					has_tech = basic_medium_tank
+					has_tech = basic_medium_tank_chassis
+				}
+			}
+		}
+		target_template = {
+			support = {
+				engineer = 1
+				mot_recon = 1
+				artillery = 1
+				maintenance_company = 1
+				logistics_company = 1
+			}
+			regimental_support = {
+				anti_air_battery = 1
+				anti_tank_battery = 1
+			}
+			regiments = {
+				medium_armor = 2
+				light_armor = 1
+				motorized = 6
+			}
+		}
+		replace_at_match = 1.5
+		replace_with = medium_armor_mid
+		target_min_match = 0.5
+	}
+	medium_armor_mid = {
+		upgrade_prio = {
+			base = 1
+			modifier = {
+				factor = 4
+				OR = {
+					has_tech = improved_medium_tank
+					has_tech = improved_medium_tank_chassis
+				}
+			}
+			modifier = {
+				factor = 0
+				NOT = {
+					has_tech = armored_car1
+				}
+			}
+		}
+		target_template = {
+			support = {
+				engineer = 1
+				mot_recon = 1
+				artillery = 1
+				maintenance_company = 1
+				logistics_company = 1
+			}
+			regimental_support = {
+				anti_air_battery = 1
+				anti_tank_battery = 1
+			}
+			regiments = {
+				medium_armor = 3
+				motorized = 7
+			}
+		}
+		replace_at_match = 1.5
+		replace_with = modern_armor_default
+		target_min_match = 0.5
+	}
+	modern_armor_default = {
+		upgrade_prio = {
+			base = 1
+			modifier = {
+				factor = 5
+				OR = {
+					has_tech = main_battle_tank
+					has_tech = main_battle_tank_chassis
+				}
+			}
+		}
+		target_template = {
+			support = {
+				engineer = 1
+				mot_recon = 1
+				maintenance_company = 1
+				logistics_company = 1
+				signal_company = 1
+			}
+			regimental_support = {
+				anti_air_battery = 1
+				anti_tank_battery = 1
+			}
+			regiments = {
+				modern_armor = 3
+				mechanized = 7
+				modern_sp_artillery_brigade = 1
+			}
+		}
+	}
+}
+garrison_generic = {
+	role = garrison
+	upgrade_prio = {
+		base = 0.5
+		modifier = {
+			factor = 20
+			NOT = {
+				ai_has_role_template = garrison
+			}
+		}
+	}
+	garrison_generic = {
+		reinforce_prio = 0
+		custom_icon = 7
+		upgrade_prio = {
+			base = 2
+			modifier = {
+				factor = 1
+			}
+		}
+		target_template = {
+			support = {
+				engineer = 1
+			}
+			regiments = {
+				infantry = 4
+			}
+		}
+	}
+}
+suppression_generic = {
+	role = suppression
+	upgrade_prio = {
+		base = 0.5
+		modifier = {
+			factor = 10
+			has_war = yes
+		}
+	}
+	suppression_generic = {
+		reinforce_prio = 0
+		custom_icon = 13
+		upgrade_prio = {
+			base = 2
+		}
+		target_template = {
+			support = {
+				military_police = 1
+			}
+			regiments = {
+				cavalry = 9
+			}
+		}
+	}
+}
+infantry_generic = {
+	role = infantry
+	upgrade_prio = {
+		base = 5
+	}
+	infantry_early = {
+		upgrade_prio = {
+			base = 1
+			modifier = {
+				factor = 2
+			}
+		}
+		target_template = {
+			support = {
+				engineer = 1
+				recon = 1
+				artillery = 1
+			}
+			regimental_support = {
+				anti_tank_battery = 1
+				fire_support = 1
+			}
+			regiments = {
+				infantry = 9
+				artillery_brigade = 1
+			}
+		}
+		replace_at_match = 1.5
+		replace_with = infantry_improved
+		target_min_match = 0.9
+	}
+	infantry_mid = {
+		upgrade_prio = {
+			base = 1
+			modifier = {
+				factor = 3
+				date > 1940.1.1
+			}
+		}
+		target_template = {
+			support = {
+				engineer = 1
+				recon = 1
+				artillery = 1
+				logistics_company = 1
+			}
+			regimental_support = {
+				anti_air_battery = 1
+				anti_tank_battery = 1
+				fire_support = 1
+			}
+			regiments = {
+				infantry = 9
+				artillery_brigade = 2
+			}
+		}
+	}
+}
+mountaineers_generic = {
+	role = mountaineers
+	upgrade_prio = {
+		base = 2
+		modifier = {
+			factor = 0
+			NOT = {
+				has_tech = tech_mountaineers
+			}
+		}
+	}
+	mountaineers_default = {
+		upgrade_prio = {
+			base = 1
+			modifier = {
+				factor = 1
+			}
+		}
+		target_template = {
+			support = {
+				engineer = 1
+				artillery = 1
+				logistics_company = 1
+			}
+			regimental_support = {
+				anti_air_battery = 1
+				anti_tank_battery = 1
+			}
+			regiments = {
+				mountaineers = 9
+			}
+		}
+	}
+}
+marines_generic = {
+	role = marines
+	upgrade_prio = {
+		base = 2
+		modifier = {
+			factor = 0
+			NOT = {
+				has_tech = marines
+			}
+		}
+	}
+	marine_default = {
+		upgrade_prio = {
+			base = 1
+			modifier = {
+				factor = 1
+			}
+		}
+		target_template = {
+			support = {
+				engineer = 1
+				logistics_company = 1
+				artillery = 1
+			}
+			regimental_support = {
+				anti_air_battery = 1
+				anti_tank_battery = 1
+			}
+			regiments = {
+				marine = 9
+			}
+		}
+	}
+	marine_armored = {
+		upgrade_prio = {
+			base = 3
+			modifier = {
+				factor = 0
+				OR = {
+					NOT = {
+						has_tech = amphibious_mechanized_infantry
+					}
+					NOT = {
+						OR = {
+							has_tech = amphibious_tank
+							has_tech = amphibious_tank_chassis
+						}
+					}
+				}
+			}
+			modifier = {
+				is_major = no
+				factor = 0
+			}
+		}
+		target_template = {
+			support = {
+				recon = 1
+				engineer = 1
+				artillery = 1
+				logistics_company = 1
+			}
+			regimental_support = {
+				anti_air_battery = 1
+				anti_tank_battery = 1
+			}
+			regiments = {
+				amphibious_armor = 3
+				amphibious_mechanized = 6
+			}
+		}
+	}
+}
+paratrooper_generic = {
+	role = paratroopers
+	upgrade_prio = {
+		base = 2
+		modifier = {
+			factor = 0
+			NOT = {
+				has_tech = paratroopers
+			}
+		}
+	}
+	paratrooper_default = {
+		upgrade_prio = {
+			base = 1
+			modifier = {
+				factor = 1
+			}
+		}
+		target_template = {
+			support = {
+				engineer = 1
+				recon = 1
+			}
+			regimental_support = {
+				field_guns = 2
+			}
+			regiments = {
+				paratrooper = 9
+			}
+		}
+	}
+}
+rangers_generic = {
+	role = rangers_role
+	upgrade_prio = {
+		base = 2
+		modifier = {
+			factor = 0
+			NOT = {
+				has_tech = rangers_tech
+			}
+		}
+	}
+	rangers_default = {
+		upgrade_prio = {
+			base = 1
+			modifier = {
+				factor = 1
+			}
+		}
+		target_template = {
+			support = {
+				engineer = 1
+				rangers_support = 1
+				logistics_company = 1
+				artillery = 1
+			}
+			regimental_support = {
+				anti_air_battery = 1
+				anti_tank_battery = 1
+			}
+			regiments = {
+				ranger_battalion = 9
+			}
+		}
+	}
+}
+landcruiser_generic = {
+	role = mega_heavy_breakthrough_role
+	upgrade_prio = {
+		base = 2
+		modifier = {
+			factor = 0
+			NOT = {
+				is_special_project_completed = sp:sp_land_land_cruiser
+			}
+		}
+	}
+	landcruiser_default = {
+		upgrade_prio = {
+			base = 1
+			modifier = {
+				factor = 1
+			}
+		}
+		target_template = {
+			support = {
+				engineer = 1
+				land_cruiser = 1
+				anti_air = 1
+			}
+			regiments = {
+				medium_armor = 2
+				heavy_armor = 1
+				motorized = 6
+			}
+		}
+	}
+}
+super_heavy_generic = {
+	role = super_heavy_breakthrough_role
+	upgrade_prio = {
+		base = 0
+		modifier = {
+			add = 1
+			is_major = yes
+			num_of_military_factories > 150
+			date > 1943.6.1
+			NOT = {
+				has_tech = main_battle_tank_chassis
+			}
+			NOT = {
+				has_government = democratic
+			}
+		}
+		modifier = {
+			factor = 0
+			is_special_project_completed = sp:sp_land_land_cruiser
+		}
+	}
+	super_heavy_default = {
+		upgrade_prio = {
+			base = 1
+			modifier = {
+				factor = 1
+			}
+		}
+		target_template = {
+			support = {
+				engineer = 1
+				anti_air = 1
+				super_heavy_armor = 1
+			}
+			regiments = {
+				medium_armor = 2
+				motorized = 6
+			}
+		}
+	}
+}
+hq_generic = {
+	role = hq_role
+	upgrade_prio = {
+		base = 0
+	}
+	hq_default = {
+		upgrade_prio = {
+			base = 0
+		}
+		target_template = {
+			support = {
+				hq_support_company = 1
+			}
+			regiments = {
+				infantry = 4
+			}
+		}
+	}
+}

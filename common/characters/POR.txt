@@ -1,0 +1,119 @@
+characters = {
+	POR_humberto_delgado = {
+		name = POR_humberto_delgado
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_europe_1"
+			}
+		}
+	}
+	POR_humberto_carmona = {
+		name = POR_humberto_carmona
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_europe_3"
+			}
+		}
+	}
+	POR_antonio_oscar_carmona = {
+		name = POR_antonio_oscar_carmona
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_europe_6"
+			}
+		}
+	}
+	POR_americo_tomas = {
+		name = POR_americo_tomas
+		portraits = {
+			army = {
+				small = "GFX_idea_POR_americo_thomaz"
+			}
+		}
+	}
+	POR_alvaro_cunhal = {
+		name = POR_alvaro_cunhal
+		portraits = {
+			army = {
+				small = "GFX_idea_POR_alvaro_cunhal"
+			}
+		}
+	}
+	POR_alberto_monsaraz = {
+		name = POR_alberto_monsaraz
+		portraits = {
+			army = {
+				small = "GFX_idea_POR_alberto_monsaraz"
+			}
+		}
+	}
+	POR_maria_lamas = {
+		name = POR_maria_lamas
+		portraits = {
+			army = {
+				small = "GFX_idea_POR_maria_lamas"
+			}
+		}
+		gender = female
+	}
+	POR_augusto_de_vasconcelos = {
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "La Resistance"
+				}
+			}
+			name = POR_augusto_de_vasconcelos
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_political_advisor_europe_1"
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				has_dlc = "La Resistance"
+			}
+			name = POR_augusto_de_vasconcelos
+			portraits = {
+				army = {
+					small = "GFX_idea_por_augusto_de_vasconcelos"
+				}
+			}
+		}
+	}
+	POR_alfredo_da_silva = {
+		name = POR_alfredo_da_silva
+		portraits = {
+			army = {
+				small = "GFX_idea_POR_alfredo_da_silva"
+			}
+		}
+	}
+	POR_jose_hipolito_raposo = {
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "La Resistance"
+				}
+			}
+			name = POR_jose_hipolito_raposo
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_fascist_demagogue_western_european_2d"
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				has_dlc = "La Resistance"
+			}
+			name = POR_jose_hipolito_raposo
+			portraits = {
+				army = {
+					small = "GFX_idea_por_jose_hipolito_raposo"
+				}
+			}
+		}
+	}
+}

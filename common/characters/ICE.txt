@@ -1,0 +1,26 @@
+characters = {
+	ICE_einar_olgeirsson = {
+		name = ICE_einar_olgeirsson
+		portraits = {
+			civilian = {
+				small = GFX_portrait_ICE_einar_olgeirsson_small
+			}
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = ICE_einar_olgeirsson
+			allowed = { }
+			available = {
+				OR = {
+					has_government = communism
+				}
+			}
+			visible = { }
+			traits = { editor }
+			ai_will_do = {
+				base = 1.0
+			}
+		}
+	}
+}

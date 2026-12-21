@@ -13,7 +13,7 @@ bookmarks = {
 
     ARL = {
       history = 1900_between_two_giants_ARL
-      ideology = monarchism
+      ideology = fascism
       focuses = {
 
       }

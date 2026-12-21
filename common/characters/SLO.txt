@@ -1,0 +1,26 @@
+characters = {
+	SLO_emil_lendvay = {
+		name = "Emil Lendvay"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_europe_6"
+			}
+		}
+	}
+	SLO_gustav_malar = {
+		name = "Gustav Malar"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_europe_3"
+			}
+		}
+	}
+	SLO_anton_pulanick = {
+		name = "Anton Pulanick"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_europe_2"
+			}
+		}
+	}
+}

@@ -1,0 +1,6 @@
+is_post_ww2_era = {
+	OR = {
+		has_global_flag = germany_lost_the_war
+		date > 1946.1.1
+	}
+}

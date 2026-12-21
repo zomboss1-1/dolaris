@@ -1,6 +1,6 @@
 ai_anarchist = {
 	enable = {
-		has_government = anarchism
+		has_government = communism
 	}
 	annex_randomness = 0
 	liberate_randomness = 0

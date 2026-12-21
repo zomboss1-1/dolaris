@@ -1,0 +1,127 @@
+characters = {
+	IRQ_abd_almalik_ibn_hisham = {
+		name = IRQ_abd_almalik_ibn_hisham
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Abd_al-Malik_ibn_Hisham
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "1949.1.1.12"
+			id = -1
+		}
+	}
+	PAL_amin_al_husseini = {
+		name = PAL_amin_al_husseini
+		portraits = {
+			civilian = {
+				large = GFX_portrait_PAL_amin_al_husseini
+				small = GFX_portrait_PAL_amin_al_husseini_small
+			}
+		}
+	}
+	IRQ_ali_mahmud_al_shaykh = {
+		instance = {
+			allowed = {
+				has_dlc = "Graveyard of Empires"
+			}
+			name = IRQ_ali_mahmud_al_shaykh
+			portraits = {
+				army = {
+					small = GFX_portrait_IRQ_ali_mahmud_al_shaykh_small
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Graveyard of Empires"
+				}
+			}
+			name = IRQ_ali_mahmud_al_shaykh
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_navy_arab_1"
+				}
+			}
+		}
+	}
+	IRQ_ali_abn_hussein = {
+		name = IRQ_ali_abn_hussein
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_political_advisor_arab_2"
+			}
+		}
+	}
+	IRQ_iskandar_al-shami = {
+		name = IRQ_iskandar_al-shami
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_navy_arab_1"
+			}
+		}
+	}
+	IRQ_ali_ben_jawad = {
+		name = IRQ_ali_ben_jawad
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_arab_1"
+			}
+		}
+	}
+	IRQ_abdullah = {
+		name = IRQ_abdullah
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_arab_2"
+			}
+		}
+	}
+	IRQ_abdullah_al-tell = {
+		name = IRQ_abdullah_al-tell
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_arab_3"
+			}
+		}
+	}
+	IRQ_amir_al_illah = {
+		instance = {
+			allowed = {
+				has_dlc = "Graveyard of Empires"
+			}
+			name = IRQ_amir_al_illah
+			portraits = {
+				army = {
+					small = GFX_portrait_IRQ_amir_al_illah_small
+				}
+			}
+			advisor = {
+				slot = air_chief
+				idea_token = IRQ_amir_al_illah
+				cost = 100
+				traits = { air_chief_all_weather_2 }
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Graveyard of Empires"
+				}
+			}
+			name = IRQ_amir_al_illah
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_political_advisor_arab_3"
+				}
+			}
+			advisor = {
+				slot = political_advisor
+				idea_token = IRQ_amir_al_illah
+				traits = { prince_of_terror }
+			}
+		}
+	}
+}

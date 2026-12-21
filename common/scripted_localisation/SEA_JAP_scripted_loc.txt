@@ -1,0 +1,337 @@
+defined_text = {
+	name = GetImperialInfluenceRulerName
+}
+defined_text = {
+	name = GetImperialInfluenceTypeName
+	text = {
+		trigger = {
+			has_government = communism
+		}
+		localization_key = JAP_imperial_influence_title_text_communist
+	}
+	text = {
+		localization_key = JAP_imperial_influence_title_text_monarchist
+	}
+}
+defined_text = {
+	name = GetImperialInfluenceFactionsName
+	text = {
+		trigger = {
+			has_government = communism
+		}
+		localization_key = JAP_imperial_influence_factions_names_text_communist
+	}
+	text = {
+		localization_key = JAP_imperial_influence_factions_names_text_monarchist
+	}
+}
+defined_text = {
+	name = GetImperialInfluenceRulerTitle
+	text = {
+		trigger = {
+			has_government = communism
+		}
+		localization_key = JAP_chairman_title_text
+	}
+	text = {
+		trigger = {
+			has_country_flag = JAP_yasuhito_is_a_sessho_flag
+			NOT = {
+				has_government = communism
+			}
+		}
+		localization_key = JAP_sessho_title_text
+	}
+	text = {
+		localization_key = JAP_emperor_title_text
+	}
+}
+defined_text = {
+	name = GetImperialInfluenceGenderHeShe
+	text = {
+		localization_key = JAP_male_leader_text
+	}
+}
+defined_text = {
+	name = GetImperialInfluenceGenderHisHers
+	text = {
+		localization_key = JAP_male_leader_2_text
+	}
+}
+defined_text = {
+	name = GetImperialInfluenceGenderHimHer
+	text = {
+		localization_key = JAP_male_leader_3_text
+	}
+}
+defined_text = {
+	name = GetArmyFactionTier
+}
+defined_text = {
+	name = GetNavalFactionTier
+}
+defined_text = {
+	name = GetZaibatsuFactionTier
+}
+defined_text = {
+	name = GetGovernmentFactionTier
+}
+defined_text = {
+	name = GetArmyFactionDesc
+}
+defined_text = {
+	name = GetNavalFactionDesc
+}
+defined_text = {
+	name = GetZaibatsuFactionDesc
+}
+defined_text = {
+	name = GetGovernmentFactionDesc
+}
+defined_text = {
+	name = GetNameImperialInfluenceDemandOptions
+	text = {
+		random_list = {
+			10 = {
+				localization_key = SEA_imperial_influence_demand_event_option_1
+			}
+			10 = {
+				localization_key = SEA_imperial_influence_demand_event_option_2
+			}
+			10 = {
+				localization_key = SEA_imperial_influence_demand_event_option_3
+			}
+			5 = {
+				localization_key = SEA_imperial_influence_demand_event_option_4
+			}
+			5 = {
+				localization_key = SEA_imperial_influence_demand_event_option_5
+			}
+			5 = {
+				localization_key = SEA_imperial_influence_demand_event_option_6
+			}
+			10 = {
+				localization_key = SEA_imperial_influence_demand_event_option_7
+			}
+			10 = {
+				localization_key = SEA_imperial_influence_demand_event_option_8
+			}
+			10 = {
+				localization_key = SEA_imperial_influence_demand_event_option_9
+			}
+			10 = {
+				localization_key = SEA_imperial_influence_demand_event_option_10
+			}
+		}
+	}
+}
+defined_text = {
+	name = GetNameImperialInfluenceFailureOptions
+	text = {
+		random_list = {
+			10 = {
+				localization_key = SEA_imperial_influence_failure_event_option_1
+			}
+			10 = {
+				localization_key = SEA_imperial_influence_failure_event_option_2
+			}
+			10 = {
+				localization_key = SEA_imperial_influence_failure_event_option_3
+			}
+			5 = {
+				localization_key = SEA_imperial_influence_failure_event_option_4
+			}
+			5 = {
+				localization_key = SEA_imperial_influence_failure_event_option_5
+			}
+			10 = {
+				localization_key = SEA_imperial_influence_failure_event_option_6
+			}
+			10 = {
+				localization_key = SEA_imperial_influence_failure_event_option_7
+			}
+			10 = {
+				localization_key = SEA_imperial_influence_failure_event_option_8
+			}
+			10 = {
+				localization_key = SEA_imperial_influence_failure_event_option_9
+			}
+			10 = {
+				localization_key = SEA_imperial_influence_failure_event_option_10
+			}
+		}
+	}
+}
+defined_text = {
+	name = GetJapaneseArmorDoctrineDesc
+}
+defined_text = {
+	name = GetJapaneseArmorDoctrineBlankSpace
+}
+defined_text = {
+	name = GetSeparateAirforcesDesc
+	text = {
+		localization_key = generic_null
+	}
+}
+defined_text = {
+	name = GetLighweightFightersDesc
+	text = {
+		localization_key = generic_null
+	}
+}
+defined_text = {
+	name = GetFirstStrikePrincipleTarget1
+	text = {
+		trigger = {
+			has_idea = JAP_first_strike_principle_1
+		}
+		localization_key = idea_desc|JAP_first_strike_principle_1
+	}
+	text = {
+		localization_key = generic_null
+	}
+}
+defined_text = {
+	name = GetFirstStrikePrincipleTarget2
+	text = {
+		trigger = {
+			has_idea = JAP_first_strike_principle_2
+		}
+		localization_key = idea_desc|JAP_first_strike_principle_2
+	}
+	text = {
+		localization_key = generic_null
+	}
+}
+defined_text = {
+	name = GetFirstStrikePrincipleTarget3
+	text = {
+		trigger = {
+			has_idea = JAP_first_strike_principle_3
+		}
+		localization_key = idea_desc|JAP_first_strike_principle_3
+	}
+	text = {
+		localization_key = generic_null
+	}
+}
+defined_text = {
+	name = GetKantaiKessenTarget1
+	text = {
+		trigger = {
+			has_idea = JAP_kantai_kessen_1
+		}
+		localization_key = idea_desc|JAP_kantai_kessen_1
+	}
+	text = {
+		localization_key = generic_null
+	}
+}
+defined_text = {
+	name = GetKantaiKessenTarget2
+	text = {
+		trigger = {
+			has_idea = JAP_kantai_kessen_2
+		}
+		localization_key = idea_desc|JAP_kantai_kessen_2
+	}
+	text = {
+		localization_key = generic_null
+	}
+}
+defined_text = {
+	name = GetKantaiKessenTarget3
+	text = {
+		trigger = {
+			has_idea = JAP_kantai_kessen_3
+		}
+		localization_key = idea_desc|JAP_kantai_kessen_3
+	}
+	text = {
+		localization_key = generic_null
+	}
+}
+defined_text = {
+	name = JAP_sea_the_showa_restoration_key
+	text = {
+		trigger = {
+			has_country_flag = JAP_yasuhito_is_the_current_regent_or_emperor_flag
+		}
+		localization_key = JAP_sea_the_showa_restoration_key_emperor_genka
+	}
+	text = {
+		localization_key = JAP_sea_the_showa_restoration_key_emperor_showa
+	}
+}
+defined_text = {
+	name = JAP_sea_the_showa_restoration_desc_key
+	text = {
+		trigger = {
+			has_country_flag = JAP_yasuhito_is_the_current_regent_or_emperor_flag
+		}
+		localization_key = JAP_sea_the_showa_restoration_emperor_genka_desc
+	}
+	text = {
+		localization_key = JAP_sea_the_showa_restoration_emperor_showa_desc
+	}
+}
+defined_text = {
+	name = JAPGetConvoyProductionCostBonusText
+	text = {
+		localization_key = generic_null
+	}
+}
+defined_text = {
+	name = JAP_draft_the_showa_constitution_key
+	text = {
+		trigger = {
+			has_country_flag = JAP_will_replace_hirohito_with_nobuhito_flag
+		}
+		localization_key = JAP_draft_the_showa_constitution_key_emperor_eian
+	}
+	text = {
+		localization_key = JAP_draft_the_showa_constitution_key_emperor_showa
+	}
+}
+defined_text = {
+	name = JAP_draft_the_showa_constitution_desc_key
+	text = {
+		trigger = {
+			has_country_flag = JAP_will_replace_hirohito_with_nobuhito_flag
+		}
+		localization_key = JAP_draft_the_showa_constitution_desc_key_emperor_eian
+	}
+	text = {
+		localization_key = JAP_draft_the_showa_constitution_desc_key_emperor_showa
+	}
+}
+defined_text = {
+	name = JAP_the_imperial_defense_plan_key
+	text = {
+		trigger = {
+			NOT = {
+				has_government = communism
+			}
+		}
+		localization_key = JAP_the_imperial_defense_plan_imperial
+	}
+	text = {
+		localization_key = JAP_the_imperial_defense_plan_national
+	}
+}
+defined_text = {
+	name = JAP_midget_submarine_pearl_harbor_key
+	text = {
+		trigger = {
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+		}
+		localization_key = JAP_sp_naval_midget_submarine_pearl_harbor_hint
+	}
+	text = {
+		localization_key = empty_key
+	}
+}

@@ -186,7 +186,7 @@ country_event = {
 	option = {
 		name = ATL.7.a
 		swap_ideas = {
-			remove_idea = ARL_factory_sabatoge
+			remove_idea = ATL_factory_sabatoge
 			add_idea = ATL_mass_violence
 		}
 		hidden_effect = {

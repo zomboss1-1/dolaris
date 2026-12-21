@@ -1,0 +1,23 @@
+characters = {
+	NIC_anastasio_somoza_garcía = {
+		name = "Anastasio Somoza García"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_nicaragua_portrait_anastasio_somoza_garcia"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	NIC_augusto_caraval_antonio = {
+		name = "Augusto Caraval Antonio"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_south_america_4"
+			}
+		}
+	}
+}

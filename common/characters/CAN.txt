@@ -1,0 +1,40 @@
+characters = {
+	CAN_adrien_arcand = {
+		name = CAN_adrien_arcand
+		portraits = {
+			civilian = {
+				large = "GFX_CAN_adrien_arcand"
+			}
+		}
+		country_leader = {
+			ideology = nazism
+			expire = "1965.1.1.1"
+			traits = { CAN_canadian_fuhrer }
+			id = -1
+		}
+	}
+	CAN_andrew_mcnaughton = {
+		name = CAN_andrew_mcnaughton
+		portraits = {
+			army = {
+				small = "GFX_idea_CAN_andrew_mcnaughton"
+			}
+		}
+	}
+	CAN_alasdair_murray = {
+		name = CAN_alasdair_murray
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_navy_europe_1"
+			}
+		}
+	}
+	CAN_ian_a_mackenzie = {
+		name = CAN_ian_a_mackenzie
+		portraits = {
+			army = {
+				small = "GFX_idea_CAN_ian_a_mackenzie"
+			}
+		}
+	}
+}

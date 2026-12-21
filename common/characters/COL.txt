@@ -1,0 +1,58 @@
+characters = {
+	COL_alfonso_lópez_pumarejo = {
+		name = "Alfonso López Pumarejo"
+		portraits = {
+			civilian = {
+				large = "GFX_Portrait_columbia_alfonso_lopez"
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	COL_eduardo_santos = {
+		name = "Eduardo Santo"
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Eduardo_Santo
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	COL_isidoro_sotomayor = {
+		name = "Isidoro Sotomayor"
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Isidoro_Sotomayor
+			}
+		}
+		country_leader = {
+			ideology = falangism
+			traits = { tenacious_negotiator }
+			expire = "1953.1.1.12"
+			id = -1
+		}
+	}
+	COL_eduardo_poirier_escobar = {
+		name = "Eduardo Poirier Escobar"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_south_america_1"
+			}
+		}
+	}
+	COL_enrico_diaz_carias = {
+		name = "Enrico Díaz Carias"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_navy_south_america_2"
+			}
+		}
+	}
+}

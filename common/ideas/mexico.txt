@@ -1,0 +1,45 @@
+ideas = {
+	country = {
+		MEX_callistas = {
+			picture = mex_callistas
+			allowed = {
+				always = no
+			}
+			removal_cost = -1
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				production_speed_buildings_factor = -0.1
+				political_power_factor = -0.2
+			}
+		}
+		MEX_synarchist_influence = {
+			picture = generic_fascism_drift_bonus
+			allowed = {
+				always = no
+			}
+			removal_cost = -1
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				stability_factor = -0.05
+				fascism_drift = 0.10
+			}
+		}
+		MEX_bolivarian_agitation = {
+			picture = generic_communism_drift_bonus
+			allowed = {
+				always = no
+			}
+			removal_cost = -1
+			allowed_civil_war = {
+				always = no
+			}
+			modifier = {
+				communism_drift = 0.2
+			}
+		}
+	}
+}

@@ -1,0 +1,18 @@
+characters = {
+	TAN_alaverdov = {
+		name = "Alaverdov"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_asia_4"
+			}
+		}
+	}
+	TAN_i_p_rugalinskij = {
+		name = "I.P. Rugalinskij"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_asia_1"
+			}
+		}
+	}
+}

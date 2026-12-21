@@ -2,10 +2,10 @@
 joining_rule_monarchist_omly = {
   type = joining_rules
   visible = {
-    has_government = monarchism
+    has_government = fascism
   }
   trigger = {
-    has_government = monarchism
+    has_government = fascism
   }
   can_remove = {
     always = no

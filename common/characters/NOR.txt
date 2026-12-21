@@ -1,0 +1,46 @@
+characters = {
+	NOR_elias_corneliussen = {
+		name = "Elias Corneliussen"
+		portraits = {
+			army = {
+				large = GFX_portrait_NOR_elias_corneliussen
+				small = GFX_portrait_NOR_elias_corneliussen_small
+			}
+		}
+		navy_leader = {
+			traits = { navy_career_officer inshore_fighter }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 2
+			legacy_id = -1
+		}
+	}
+	NOR_edgar_otto = {
+		name = "Edgar Otto"
+		portraits = {
+			army = {
+				large = GFX_portrait_edgar_otto
+				small = GFX_portrait_edgar_otto_small
+			}
+		}
+		navy_leader = {
+			traits = { inshore_fighter }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+			legacy_id = -1
+		}
+	}
+	NOR_ole_reistad = {
+		name = "Ole Reistad"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_europe_3"
+			}
+		}
+	}
+}

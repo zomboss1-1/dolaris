@@ -1,5 +1,5 @@
 equipments = {
-	infantry_weapons = {
+	infantry_equipment = {
 		priority = 1
 		is_archetype = yes
 		is_buildable = no
@@ -40,14 +40,14 @@ equipments = {
 
 	early_infantry_arms = {
 		year = 1890
-		archetype = infantry_weapons
+		archetype = infantry_equipment
 		priority = 1
 		visual_level = 1
 	}
 
 	basic_infantry_arms = {
 		year = 1900
-		archetype = infantry_weapons
+		archetype = infantry_equipment
 		priority = 2
 		visual_level = 1
 
@@ -70,7 +70,7 @@ equipments = {
 
 	infantry_arms = {
 		year = 1905
-		archetype = infantry_weapons
+		archetype = infantry_equipment
 		priority = 3
 		visual_level = 1
 
@@ -95,7 +95,7 @@ equipments = {
 
 	improved_infantry_arms_I = {
 		year = 1907
-		archetype = infantry_arms
+		archetype = infantry_equipment
 		priority = 4
 		visual_level = 1
 
@@ -122,7 +122,7 @@ equipments = {
 	}
 	improved_infantry_arms_II = {
 		year = 1911
-		archetype = infantry_arms
+		archetype = infantry_equipment
 		priority = 5
 		visual_level = 1
 
@@ -149,7 +149,7 @@ equipments = {
 	}
 	improved_infantry_arms_III = {
 		year = 1915
-		archetype = infantry_arms
+		archetype = infantry_equipment
 		priority = 6
 		visual_level = 1
 
@@ -176,7 +176,7 @@ equipments = {
 	}
 	modern_infantry_arms = {
 		year = 1920
-		archetype = infantry_arms
+		archetype = infantry_equipment
 		priority = 7
 		visual_level = 1
 

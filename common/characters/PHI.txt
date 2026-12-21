@@ -1,0 +1,114 @@
+characters = {
+	PHI_emilio_aguinaldo = {
+		instance = {
+			allowed = {
+				has_dlc = "No Compromise, No Surrender"
+			}
+			name = PHI_emilio_aguinaldo
+			portraits = {
+				civilian = {
+					large = GFX_portrait_PHI_emilio_aguinaldo
+					small = GFX_portrait_PHI_emilio_aguinaldo_small
+				}
+			}
+			country_leader = {
+				ideology = despotism
+				expire = "1965.1.1.1"
+				traits = { PHI_revolutionary_president }
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "No Compromise, No Surrender"
+				}
+			}
+			advisor = {
+				slot = political_advisor
+				idea_token = PHI_emilio_aguinaldo
+				traits = { popular_figurehead }
+			}
+			name = PHI_emilio_aguinaldo
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_political_advisor_asia_3"
+				}
+			}
+		}
+	}
+	PHI_hermano_jacinto = {
+		name = PHI_hermano_jacinto
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Hermano_Jacinto
+			}
+		}
+		country_leader = {
+			ideology = oligarchism
+			traits = { fortification_engineer }
+			expire = "1954.1.1.12"
+			id = -1
+		}
+	}
+	PHI_heraclio_alano = {
+		advisor = {
+			slot = high_command
+			idea_token = PHI_heraclio_alano
+			ledger = army
+			allowed = {
+				original_tag = phi
+			}
+			traits = { army_armored_2 }
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		name = PHI_heraclio_alano
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_asia_1"
+			}
+		}
+	}
+	PHI_edwin_andrews = {
+		advisor = {
+			slot = air_chief
+			idea_token = PHI_edwin_andrews
+			allowed = {
+				original_tag = phi
+			}
+			traits = { air_chief_reform_2 }
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		name = PHI_edwin_andrews
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_asia_3"
+			}
+		}
+	}
+	PHI_eustacio_orobia = {
+		advisor = {
+			slot = navy_chief
+			idea_token = PHI_eustacio_orobia
+			allowed = {
+				original_tag = phi
+			}
+			traits = { navy_chief_commerce_raiding_2 }
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		name = PHI_eustacio_orobia
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_navy_asia_3"
+			}
+		}
+	}
+}

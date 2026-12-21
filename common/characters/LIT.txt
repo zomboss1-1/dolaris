@@ -1,0 +1,151 @@
+characters = {
+	LIT_antanas_smetona = {
+		name = LIT_antanas_smetona
+		portraits = {
+			civilian = {
+				large = "GFX_Portrait_lithuania_antanas_smetona"
+			}
+		}
+		country_leader = {
+			ideology = oligarchism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	LIT_antanas_snieckus = {
+		name = LIT_antanas_snieckus
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_LIT_antanas_snieskus"
+			}
+			army = {
+				small = "GFX_idea_LIT_antanas_snieskus"
+			}
+		}
+		country_leader = {
+			ideology = stalinism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	LIT_augustinas_voldemaras = {
+		instance = {
+			allowed = {
+				has_dlc = "No Step Back"
+			}
+			name = LIT_augustinas_voldemaras
+			portraits = {
+				army = {
+					small = "GFX_idea_LIT_augustinas_voldemaras"
+				}
+				civilian = {
+					large = "GFX_portrait_LIT_augustinas_voldemaras"
+				}
+			}
+			country_leader = {
+				ideology = fascism_ideology
+				expire = "1965.1.1.1"
+				id = -1
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "No Step Back"
+				}
+			}
+			name = LIT_augustinas_voldemaras
+			portraits = {
+				army = {
+					small = "GFX_idea_LIT_augustinas_voldemaras"
+				}
+				civilian = {
+					large = "GFX_portrait_LIT_augustinas_voldemaras"
+				}
+			}
+			country_leader = {
+				ideology = fascism_ideology
+				expire = "1965.1.1.1"
+				id = -1
+			}
+		}
+	}
+	LIT_edvardas_adamkavicius = {
+		name = LIT_edvardas_adamkavicius
+		portraits = {
+			army = {
+				small = "GFX_idea_LIT_edvardas_adamkavicius"
+				large = "GFX_portrait_LIT_edvardas_adamkavicius"
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer BALTIC_anti_bolshevik }
+			skill = 1
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+			visible = {
+				has_dlc = "No Step Back"
+			}
+		}
+	}
+	LIT_antanas_kaskelis = {
+		name = LIT_antanas_kaskelis
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_navy_europe_3"
+			}
+		}
+	}
+	LIT_antanas_gustaitis = {
+		name = LIT_antanas_gustaitis
+		portraits = {
+			army = {
+				small = GFX_portrait_LIT_antanas_gustaitis_small
+				large = "GFX_portrait_LIT_Antanas_Gustaitis"
+			}
+		}
+	}
+	LIT_albinas_cepas = {
+		name = LIT_albinas_cepas
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_europe_3"
+			}
+		}
+	}
+	LIT_adolfas_ramanauskas = {
+		name = LIT_adolfas_ramanauskas
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_europe_5"
+			}
+		}
+	}
+	LIT_antanas_venclova = {
+		name = LIT_antanas_venclova
+		portraits = {
+			army = {
+				small = "GFX_idea_LIT_antanas_venclova"
+			}
+		}
+	}
+	LIT_ernestas_galvanauskas = {
+		name = LIT_ernestas_galvanauskas
+		portraits = {
+			army = {
+				small = "GFX_idea_LIT_ernestas_galvanauskas"
+			}
+		}
+	}
+	LIT_aleksandras_stulginskis = {
+		name = LIT_aleksandras_stulginskis
+		portraits = {
+			army = {
+				small = "GFX_idea_LIT_aleksandras_stulginskis"
+			}
+		}
+	}
+}

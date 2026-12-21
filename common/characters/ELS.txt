@@ -1,0 +1,58 @@
+characters = {
+	ELS_hector_escobar_serrano = {
+		name = "Hector Escobar Serraño"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_south_america_5"
+			}
+		}
+	}
+	ELS_humbert_aberle = {
+		name = "Humbert Aberle"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_south_america_3"
+			}
+		}
+	}
+	ELS_horacio_carnejo_ibanez = {
+		name = "Horacio Carnejo Ibanéz"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_navy_south_america_1"
+			}
+		}
+	}
+	ELS_osmin_aguirre_y_salinas = {
+		name = "Osmín Aguirre y Salinas"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_south_america_1"
+			}
+		}
+	}
+	ELS_augustin_farabundo_marti = {
+		name = "Augustín Farabundo Martí"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_navy_south_america_1"
+			}
+		}
+	}
+	ELS_humberto_costa = {
+		name = "Humberto Costa"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_south_america_2"
+			}
+		}
+	}
+	ELS_oscar_a_bolanos = {
+		name = "Oscar A. Bolaños"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_political_advisor_south_america_2"
+			}
+		}
+	}
+}

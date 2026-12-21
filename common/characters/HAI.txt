@@ -1,0 +1,50 @@
+characters = {
+	HAI_emilie_lescot = {
+		name = "Emilie Lescot"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_african_4"
+			}
+		}
+	}
+	HAI_andre_sainte_frederic = {
+		name = "André Sainté Frederic"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_navy_african_1"
+			}
+		}
+	}
+	HAI_andre_dumont = {
+		name = "Andre Dumont"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_african_3"
+			}
+		}
+	}
+	HAI_antoine_levelt = {
+		name = "Antoine Levelt"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_african_1"
+			}
+		}
+	}
+	HAI_ernst_severe = {
+		name = "Ernst Severe"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_african_2"
+			}
+		}
+	}
+	HAI_g_edouard_roy = {
+		name = "G.Edouard Roy"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_african_1"
+			}
+		}
+	}
+}

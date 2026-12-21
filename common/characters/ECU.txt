@@ -1,0 +1,45 @@
+characters = {
+	ECU_andrés_guilarte = {
+		name = "Andrés Guilarte"
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Andres_Guilarte
+			}
+		}
+		country_leader = {
+			ideology = nazism
+			traits = { eager_collaborator war_industrialist }
+			expire = "1955.1.1.12"
+			id = -1
+		}
+	}
+	ECU_aurelio_mosquera = {
+		name = "Aurelio Mosquera"
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Aurelio_Mosquera
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	ECU_uriarte_fanquil_del_ponte = {
+		name = "Uriarte Fanquil del Ponte"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_south_america_3"
+			}
+		}
+	}
+	ECU_hugo_endara_penaherrera = {
+		name = "Hugo Endara Peñaherrera"
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_political_advisor_south_america_1"
+			}
+		}
+	}
+}

@@ -1,0 +1,98 @@
+defined_text = {
+	name = SWE_GetReminder
+}
+defined_text = {
+	name = SWE_vasa_ii_loc
+}
+defined_text = {
+	name = AAT_Sweden_3_b_loc
+	text = {
+		trigger = {
+			NOT = {
+				has_country_leader = {
+					ruling_only = yes
+					character = SWE_axel_pehrssonbramstorp
+				}
+			}
+		}
+		localization_key = AAT_Sweden.3.axel_is_not_leader
+	}
+	text = {
+		trigger = {
+			has_country_leader = {
+				ruling_only = yes
+				character = SWE_axel_pehrssonbramstorp
+			}
+		}
+		localization_key = AAT_Sweden.3.axel_is_leader
+	}
+}
+defined_text = {
+	name = AAT_Sweden_3_c_loc
+	text = {
+		trigger = {
+			always = yes
+		}
+		localization_key = AAT_Sweden.3.bagge_is_not_leader
+	}
+}
+defined_text = {
+	name = GetLoc_remind_me_about_rearmanent
+}
+defined_text = {
+	name = SWE_train_the_sheltered_cost
+}
+defined_text = {
+	name = SWE_folkhemmet_status_text
+}
+defined_text = {
+	name = SWE_rearmament_status_text_army
+}
+defined_text = {
+	name = SWE_rearmament_status_text_air
+}
+defined_text = {
+	name = SWE_rearmament_status_text_navy
+}
+defined_text = {
+	name = AAT_Sweden_royal_institute_name
+}
+defined_text = {
+	name = AAT_crusade_against_sov
+}
+defined_text = {
+	name = SWE_FinnishVolunteerFocusLoc
+	text = {
+		localization_key = SWE_swedes_not_sweden_to_finlands_aid_pre_fin_war
+	}
+}
+defined_text = {
+	name = SWE_civilian_tire_loc
+	text = {
+		localization_key = SWE_seize_civilian_tires_revoke
+	}
+}
+defined_text = {
+	name = SWE_gengas_loc
+	text = {
+		localization_key = SWE_gengas_revoke
+	}
+}
+defined_text = {
+	name = SWE_gengas_loc
+	text = {
+		localization_key = SWE_gengas_revoke
+	}
+}
+defined_text = {
+	name = SWE_food_stamps_loc
+	text = {
+		localization_key = SWE_food_stamps_revoke
+	}
+}
+defined_text = {
+	name = SWE_air_raid_shelters_loc
+	text = {
+		localization_key = SWE_air_raid_shelters_revoke
+	}
+}

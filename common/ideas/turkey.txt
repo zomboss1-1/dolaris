@@ -1,0 +1,14 @@
+ideas = {
+	country = {
+		conscription_exemptions_granted = {
+			allowed = {
+				always = no
+			}
+			picture = generic_army_problems
+			removal_cost = -1
+			modifier = {
+				conscription_factor = -0.85
+			}
+		}
+	}
+}

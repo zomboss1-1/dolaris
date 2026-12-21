@@ -1,0 +1,5 @@
+indonesia_increase_escalation_1_effect = {
+	hidden_effect = { }
+	hidden_effect = { }
+	custom_effect_tooltip = INS_increase_escalation_1_tt
+}

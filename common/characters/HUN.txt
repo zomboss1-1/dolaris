@@ -1,0 +1,164 @@
+characters = {
+	HUN_otto_von_habsburg = {
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Gotterdammerung"
+				}
+			}
+			name = HUN_otto_von_habsburg
+			portraits = {
+				civilian = {
+					large = "GFX_Portrait_hungary_otto_von_hapsburg"
+				}
+			}
+			country_leader = {
+				ideology = despotism
+				traits = { HUN_the_habsburg_prince }
+				expire = "1965.1.1.1"
+				id = -1
+			}
+		}
+		instance = {
+			allowed = {
+				has_dlc = "Gotterdammerung"
+			}
+			name = HUN_otto_von_habsburg
+			portraits = {
+				civilian = {
+					large = "GFX_Portrait_hungary_otto_von_hapsburg"
+					small = GFX_portrait_HUN_otto_von_habsburg_small
+				}
+				army = {
+					large = GFX_portrait_HUN_otto_von_habsburg_military
+					small = GFX_portrait_HUN_otto_von_habsburg_military_small
+				}
+			}
+			country_leader = {
+				ideology = despotism
+				traits = { HUN_the_habsburg_prince }
+				expire = "1965.1.1.1"
+				id = -1
+			}
+		}
+	}
+	HUN_joseph_august_von_habsburg = {
+		name = HUN_joseph_august_von_habsburg
+		portraits = {
+			civilian = {
+				large = GFX_portrait_HUN_joseph_august_von_habsburg
+				small = GFX_portrait_HUN_joseph_august_von_habsburg_small
+			}
+		}
+	}
+	HUN_arpad_szakasits = {
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Gotterdammerung"
+				}
+			}
+			name = HUN_arpad_szakasits
+			portraits = {
+				civilian = {
+					large = "GFX_portrait_HUN_arpad_szakasits"
+					small = "GFX_portrait_HUN_arpad_szakasits_small"
+				}
+			}
+			country_leader = {
+				ideology = socialism
+				expire = "1965.1.1.1"
+				id = -1
+			}
+		}
+		instance = {
+			allowed = {
+				has_dlc = "Gotterdammerung"
+			}
+			name = HUN_arpad_szakasits
+			portraits = {
+				civilian = {
+					large = GFX_portrait_HUN_arpad_szakasits
+					small = GFX_portrait_HUN_arpad_szakasits_small
+				}
+			}
+			country_leader = {
+				ideology = socialism
+				traits = { HUN_socialist_bulwark }
+				expire = "1965.1.1.1"
+				id = -1
+			}
+		}
+	}
+	HUN_istvan_szechenyi = {
+		name = HUN_istvan_szechenyi
+		portraits = {
+			civilian = {
+				large = "GFX_Portrait_hungary_istvan_szechenyi"
+			}
+		}
+		country_leader = {
+			ideology = falangism
+			expire = "1948.1.1.12"
+			id = -1
+		}
+	}
+	HUN_ivan_hindy = {
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Gotterdammerung"
+				}
+			}
+			name = HUN_ivan_hindy
+			portraits = {
+				army = {
+					large = "GFX_Portrait_hungary_ivan_hindy"
+					small = "GFX_idea_HUN_ivan_hindy"
+				}
+			}
+			corps_commander = {
+				traits = { trickster }
+				skill = 4
+				attack_skill = 3
+				defense_skill = 4
+				planning_skill = 2
+				logistics_skill = 4
+				legacy_id = -1
+			}
+		}
+		instance = {
+			allowed = {
+				has_dlc = "Gotterdammerung"
+			}
+			name = HUN_ivan_hindy
+			portraits = {
+				army = {
+					large = "GFX_Portrait_hungary_ivan_hindy"
+					small = "GFX_idea_HUN_ivan_hindy"
+				}
+			}
+			corps_commander = {
+				traits = { trickster }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 1
+				planning_skill = 2
+				logistics_skill = 2
+				legacy_id = -1
+			}
+		}
+	}
+	HUN_vasyl_vyshyvanyi = {
+		name = HUN_vasyl_vyshyvanyi
+		portraits = {
+			army = {
+				large = GFX_portrait_UKR_vasyl_vyshyvany
+				small = GFX_portrait_UKR_vasyl_vyshyvany_small
+			}
+			civilian = {
+				large = GFX_portrait_UKR_vasyl_vyshyvany
+			}
+		}
+	}
+}

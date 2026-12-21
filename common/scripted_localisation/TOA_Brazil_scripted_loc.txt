@@ -1,0 +1,15 @@
+defined_text = {
+	name = BRA_federal_development_key
+	text = {
+		localization_key = BRA_federal_development_key
+	}
+}
+defined_text = {
+	name = BRA_kgbrazil_key
+	text = {
+		localization_key = BRA_kgbrazil_no_lar
+	}
+}
+defined_text = {
+	name = BRA_kgbrazil_desc_key
+}

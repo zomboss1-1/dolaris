@@ -1,0 +1,529 @@
+characters = {
+	SPR_alejandro_lerroux = {
+		name = SPR_alejandro_lerroux
+		portraits = {
+			civilian = {
+				large = GFX_portrait_SPR_alejandro_lerroux
+			}
+		}
+		country_leader = {
+			ideology = centrism
+			expire = "1965.1.1.1"
+			id = 1100
+		}
+	}
+	SPR_anarchist_commune = {
+		name = SPR_anarchist_commune
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_SPR_anarchist_commune"
+			}
+		}
+		country_leader = {
+			ideology = anarchism
+			traits = { our_right_to_survive }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	SPA_emilio_herrera = {
+		name = SPA_emilio_herrera
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_europe_3"
+			}
+		}
+	}
+	SPR_antonio_cordon_garcia = {
+		name = SPR_antonio_cordon_garcia
+		portraits = {
+			army = {
+				large = "GFX_portrait_SPR_antonio_cordon_garcia"
+				small = GFX_portrait_SPR_antonio_cordon_garcia_small
+			}
+		}
+		corps_commander = {
+			traits = { infantry_leader }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 1
+			legacy_id = 1106
+		}
+	}
+	SPA_emilio_mola = {
+		instance = {
+			allowed = {
+				has_dlc = "La Resistance"
+			}
+			name = SPA_emilio_mola
+			portraits = {
+				army = {
+					large = "GFX_portrait_SPA_emilio_mola"
+					small = GFX_portrait_SPA_emilio_mola_small
+				}
+			}
+			field_marshal = {
+				traits = { trait_cautious trait_SPA_nationalist_sympathies thorough_planner organisational_leader }
+				skill = 3
+				attack_skill = 2
+				defense_skill = 2
+				planning_skill = 4
+				logistics_skill = 2
+				legacy_id = 1111
+				visible = {
+					OR = {
+						NOT = {
+							has_global_flag = spanish_civil_war
+						}
+						AND = {
+							tag = SPA
+							has_global_flag = spanish_civil_war
+						}
+					}
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "La Resistance"
+				}
+			}
+			name = SPA_emilio_mola_vidal
+			portraits = {
+				army = {
+					large = "GFX_portrait_SPA_emilio_mola"
+					small = "GFX_idea_generic_army_europe_5"
+				}
+			}
+		}
+	}
+	SPA_emilio_esteban_infantes = {
+		name = SPA_emilio_esteban_infantes
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_europe_5"
+			}
+		}
+	}
+	SPA_agustin_munoz_grandes = {
+		instance = {
+			allowed = {
+				has_dlc = "La Resistance"
+			}
+			name = SPA_agustin_munoz_grandes
+			portraits = {
+				army = {
+					small = "GFX_idea_SPA_agustin_munoz_grandes"
+					large = "GFX_portrait_SPA_augustin_muynoz_grandes"
+				}
+			}
+			corps_commander = {
+				traits = { infantry_officer trait_SPA_nationalist_sympathies }
+				skill = 3
+				attack_skill = 2
+				defense_skill = 3
+				planning_skill = 3
+				logistics_skill = 2
+				legacy_id = 1113
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "La Resistance"
+				}
+			}
+			name = SPA_agustin_munoz_grandes
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_army_europe_3"
+				}
+			}
+		}
+	}
+	SPA_karl_pius_von_habsburg = {
+		name = SPA_karl_pius_von_habsburg
+		portraits = {
+			civilian = {
+				large = GFX_portrait_SPR_karl_pius_von_habsburg
+			}
+		}
+	}
+	SPA_heli_rolando_de_tella = {
+		name = SPA_heli_rolando_de_tella
+		portraits = {
+			army = {
+				small = "GFX_idea_SPA_heli_rolando_de_tella"
+			}
+		}
+	}
+	SPA_enrique_canovas_lacruz = {
+		name = SPA_enrique_canovas_lacruz
+		portraits = {
+			army = {
+				small = "GFX_idea_SPA_enrique_canovas_lacruz"
+			}
+		}
+	}
+	SPR_andres_saborit_colomer = {
+		name = SPR_andres_saborit_colomer
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_navy_europe_1"
+			}
+		}
+	}
+	SPR_andres_nin = {
+		name = SPR_andres_nin
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_political_advisor_europe_3"
+			}
+		}
+	}
+	SPR_council_of_theorists = {
+		name = SPR_council_of_theorists
+		portraits = {
+			army = {
+				small = "GFX_idea_SPR_anarchist_council"
+			}
+		}
+	}
+	SPR_etelvino_vega = {
+		name = SPR_etelvino_vega
+		portraits = {
+			army = {
+				small = "GFX_idea_SPR_etelvino_vega"
+			}
+		}
+	}
+	SPR_indalecio_prieto_tuero = {
+		name = SPR_indalecio_prieto_tuero
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_navy_europe_2"
+			}
+		}
+	}
+	SPA_angel_salas_larrazabal = {
+		name = SPA_angel_salas_larrazabal
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_europe_1"
+			}
+		}
+	}
+	SPR_defensive_military_council = {
+		name = SPR_defensive_military_council
+		portraits = {
+			army = {
+				small = "GFX_idea_SPR_anarchist_council"
+			}
+		}
+	}
+	SPR_offensive_military_council = {
+		name = SPR_offensive_military_council
+		portraits = {
+			army = {
+				small = "GFX_idea_SPR_anarchist_council"
+			}
+		}
+	}
+	SPR_organizational_military_council = {
+		name = SPR_organizational_military_council
+		portraits = {
+			army = {
+				small = "GFX_idea_SPR_anarchist_council"
+			}
+		}
+	}
+	SPA_alfredo_kindelan_duany = {
+		name = SPA_alfredo_kindelan_duany
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_europe_1"
+			}
+		}
+	}
+	SPR_ignacio_hidalgo_de_cisneros = {
+		instance = {
+			allowed = {
+				has_dlc = "La Resistance"
+			}
+			name = SPR_ignacio_hidalgo_de_cisneros
+			portraits = {
+				army = {
+					small = "GFX_idea_SPR_ignacio_hidalgo_de_cisneros"
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "La Resistance"
+				}
+			}
+			name = SPR_ignacio_hidalgo_cisneros
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_air_europe_1"
+				}
+			}
+		}
+	}
+	SPR_andres_garcia_la_calle = {
+		instance = {
+			allowed = {
+				has_dlc = "La Resistance"
+			}
+			name = SPR_andres_garcia_la_calle
+			portraits = {
+				army = {
+					small = "GFX_idea_SPR_andres_garcia_la_calle"
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "La Resistance"
+				}
+			}
+			name = SPR_andres_garcia_calle
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_air_europe_3"
+				}
+			}
+		}
+	}
+	SPR_alberto_bayo = {
+		name = SPR_alberto_bayo
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_air_europe_3"
+			}
+		}
+	}
+	SPR_air_safety_aviation_council = {
+		name = SPR_air_safety_aviation_council
+		portraits = {
+			army = {
+				small = "GFX_idea_SPR_anarchist_council"
+			}
+		}
+	}
+	SPR_all_weather_aviation_council = {
+		name = SPR_all_weather_aviation_council
+		portraits = {
+			army = {
+				small = "GFX_idea_SPR_anarchist_council"
+			}
+		}
+	}
+	SPR_commerce_raiding_naval_council = {
+		name = SPR_commerce_raiding_naval_council
+		portraits = {
+			army = {
+				small = "GFX_idea_SPR_anarchist_council"
+			}
+		}
+	}
+	SPR_reform_naval_council = {
+		name = SPR_reform_naval_council
+		portraits = {
+			army = {
+				small = "GFX_idea_SPR_anarchist_council"
+			}
+		}
+	}
+	SPR_antonio_ortega_gutierrez = {
+		name = SPR_antonio_ortega_gutierrez
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_europe_2"
+			}
+		}
+	}
+	SPR_antonio_azarola_y_gresillon = {
+		instance = {
+			allowed = {
+				has_dlc = "La Resistance"
+			}
+			name = SPR_antonio_azarola_y_gresillon
+			portraits = {
+				army = {
+					small = "GFX_idea_SPR_antonio_azarola_y_gresillon"
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "La Resistance"
+				}
+			}
+			name = SPR_antonio_azarola_gresillon
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_navy_europe_2"
+				}
+			}
+		}
+	}
+	SPR_antonio_escobar_huerta = {
+		name = SPR_antonio_escobar_huerta
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_army_europe_5"
+			}
+		}
+	}
+	SPR_infantry_military_council = {
+		name = SPR_infantry_military_council
+		portraits = {
+			army = {
+				small = "GFX_idea_SPR_anarchist_council"
+			}
+		}
+	}
+	SPR_army_regrouping_military_council = {
+		name = SPR_army_regrouping_military_council
+		portraits = {
+			army = {
+				small = "GFX_idea_SPR_anarchist_council"
+			}
+		}
+	}
+	SPR_concealment_military_council = {
+		name = SPR_concealment_military_council
+		portraits = {
+			army = {
+				small = "GFX_idea_SPR_anarchist_council"
+			}
+		}
+	}
+	SPR_naval_strike_aviation_council = {
+		name = SPR_naval_strike_aviation_council
+		portraits = {
+			army = {
+				small = "GFX_idea_SPR_anarchist_council"
+			}
+		}
+	}
+	SPR_close_air_support_aviation_council = {
+		name = SPR_close_air_support_aviation_council
+		portraits = {
+			army = {
+				small = "GFX_idea_SPR_anarchist_council"
+			}
+		}
+	}
+	SPR_logistics_naval_council = {
+		name = SPR_logistics_naval_council
+		portraits = {
+			army = {
+				small = "GFX_idea_SPR_anarchist_council"
+			}
+		}
+	}
+	SPR_anti_submarine_naval_council = {
+		name = SPR_anti_submarine_naval_council
+		portraits = {
+			army = {
+				small = "GFX_idea_SPR_anarchist_council"
+			}
+		}
+	}
+	SPR_augusto_barcia_trelles = {
+		instance = {
+			allowed = {
+				has_dlc = "La Resistance"
+			}
+			name = SPR_augusto_barcia_trelles
+			portraits = {
+				army = {
+					small = "GFX_idea_SPR_augusto_barcia_trelles"
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "La Resistance"
+				}
+			}
+			name = SPR_augusto_barcia_trelles
+			portraits = {
+				army = {
+					small = "GFX_idea_generic_army_europe_1"
+				}
+			}
+		}
+	}
+	SPR_dolores_ibarruri = {
+		instance = {
+			allowed = {
+				has_dlc = "La Resistance"
+			}
+			name = SPR_dolores_ibarruri
+			portraits = {
+				army = {
+					small = "GFX_idea_dolores_ibarruri"
+				}
+			}
+			gender = female
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "La Resistance"
+				}
+			}
+			name = SPR_dolores_ibarruri
+			portraits = {
+				army = {
+					small = "GFX_idea_dolores_ibarruri"
+				}
+			}
+			gender = female
+		}
+	}
+	SPR_federica_montseny = {
+		name = SPR_federica_montseny
+		portraits = {
+			army = {
+				small = "GFX_idea_SPR_federica_montseny"
+			}
+		}
+		gender = female
+	}
+	SPR_antonia_adroher_i_pascual = {
+		name = SPR_antonia_adroher_i_pascual
+		portraits = {
+			army = {
+				small = "GFX_idea_SPR_antonia_adroher_i_pascual"
+			}
+		}
+		gender = female
+	}
+	SPR_alexander_orlov = {
+		name = SPR_alexander_orlov
+		portraits = {
+			army = {
+				small = "GFX_idea_SPR_alexander_orlov"
+			}
+		}
+	}
+	SPR_indalecio_prieto = {
+		name = SPR_indalecio_prieto
+		portraits = {
+			army = {
+				small = "GFX_idea_SPR_indalecio_prieto"
+			}
+		}
+	}
+}

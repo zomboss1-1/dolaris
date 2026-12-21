@@ -1,0 +1,136 @@
+characters = {
+	BEL_hubert_pierlot = {
+		instance = {
+			allowed = {
+				has_dlc = "Gotterdammerung"
+			}
+			name = BEL_hubert_pierlot
+			portraits = {
+				civilian = {
+					large = GFX_portrait_BEL_hubert_pierlot
+					small = GFX_portrait_BEL_hubert_pierlot_small
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Gotterdammerung"
+				}
+			}
+			name = BEL_hubert_pierlot
+			portraits = {
+				civilian = {
+					large = GFX_portrait_BEL_hubert_pierlot
+				}
+			}
+			country_leader = {
+				ideology = conservatism
+				expire = 1965.1.1.1
+				id = -1
+			}
+		}
+	}
+	BEL_paul_henri_spaak = {
+		instance = {
+			allowed = {
+				has_dlc = "Gotterdammerung"
+			}
+			name = BEL_paul_henri_spaak
+			portraits = {
+				civilian = {
+					large = GFX_portrait_BEL_paul_henri_spaak
+					small = GFX_portrait_BEL_paul_henri_spaak_small
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Gotterdammerung"
+				}
+			}
+			name = BEL_paul_henri_spaak
+			portraits = {
+				army = {
+					small = GFX_idea_generic_political_advisor_europe_1
+				}
+			}
+		}
+	}
+	BEL_oscar_michiels = {
+		instance = {
+			allowed = {
+				has_dlc = "Gotterdammerung"
+			}
+			name = BEL_oscar_michiels
+			portraits = {
+				army = {
+					large = GFX_portrait_BEL_oscar_michiels
+					small = GFX_portrait_BEL_oscar_michiels_small
+				}
+			}
+			corps_commander = {
+				visible = {
+					NOT = {
+						has_government = fascism
+					}
+				}
+				traits = { career_officer organizer }
+				skill = 3
+				attack_skill = 2
+				defense_skill = 4
+				planning_skill = 2
+				logistics_skill = 2
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Gotterdammerung"
+				}
+			}
+			name = BEL_oscar_michiels
+			portraits = {
+				army = {
+					small = GFX_idea_generic_army_europe_5
+				}
+			}
+		}
+	}
+	BEL_yvan_gerard = {
+		instance = {
+			allowed = {
+				has_dlc = "Gotterdammerung"
+			}
+			name = BEL_yvan_gerard
+			portraits = {
+				army = {
+					large = GFX_portrait_BEL_yvan_gerard
+					small = GFX_portrait_BEL_yvan_gerard_small
+				}
+			}
+			corps_commander = {
+				traits = { }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 1
+				planning_skill = 1
+				logistics_skill = 1
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Gotterdammerung"
+				}
+			}
+			name = BEL_yvan_gerard
+			portraits = {
+				army = {
+					small = GFX_idea_generic_navy_europe_2
+				}
+			}
+		}
+	}
+}

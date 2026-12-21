@@ -17,10 +17,10 @@ set_technology = {
 recruit_character = TIB_zel_tsulman
 
 set_popularities = {
-  monarchism = 30
+  fascism = 30
   democratic = 20
   neutrality = 40
-  anarchism = 10
+  communism = 10
 }
 
 set_politics = {

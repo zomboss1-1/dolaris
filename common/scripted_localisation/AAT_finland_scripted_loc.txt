@@ -1,0 +1,169 @@
+defined_text = {
+	name = GetMolotovCocktailsTooltip
+	text = {
+		localization_key = generic_null
+	}
+}
+defined_text = {
+	name = GetCasOrFighterDesignsTooltip
+	text = {
+		localization_key = generic_null
+	}
+}
+defined_text = {
+	name = GetNavalAirforceTooltip
+	text = {
+		localization_key = generic_null
+	}
+}
+defined_text = {
+	name = GetConvoyTooltip
+	text = {
+		localization_key = generic_null
+	}
+}
+defined_text = {
+	name = GetConversionTooltip
+	text = {
+		localization_key = generic_null
+	}
+}
+defined_text = {
+	name = GetAppropriateDlcConversionTooltip
+	text = {
+		trigger = {
+			has_dlc = "Man the Guns"
+		}
+		localization_key = FIN_conversion_of_civilian_vessels_dynamic_modifier_tt
+	}
+	text = {
+		trigger = {
+			NOT = {
+				has_dlc = "Man the Guns"
+			}
+		}
+		localization_key = FIN_conversion_of_civilian_vessels_dynamic_modifier_no_mtg_tt
+	}
+}
+defined_text = {
+	name = GetDestroyerNamesBasedOnTag
+}
+defined_text = {
+	name = GetLeaderBopIcon
+	text = {
+		trigger = {
+			has_country_leader = {
+				ruling_only = yes
+				character = FIN_aimo_aaltonen
+			}
+		}
+		localization_key = aaltonen
+	}
+}
+defined_text = {
+	name = GetFinnishWinterWarOrNot
+	text = {
+		localization_key = FIN_normal_war
+	}
+}
+defined_text = {
+	name = GetFinnishChildrenDestination
+	text = {
+		localization_key = FIN_children_destination_other
+	}
+}
+defined_text = {
+	name = GetCoastalGarrisonsDecTooltipFromNavyBranch
+	text = {
+		localization_key = FIN_coastal_garrisons_locked
+	}
+}
+defined_text = {
+	name = GetCoastalGarrisonsDecTooltipFromPoliticalBranch
+	text = {
+		localization_key = FIN_coastal_garrisons_locked
+	}
+}
+defined_text = {
+	name = GetMiningTheSeasDecTooltipFromNavyBranch
+	text = {
+		localization_key = FIN_mining_the_sea_locked
+	}
+}
+defined_text = {
+	name = GetMiningTheSeasDecTooltipFromPoliticalBranch
+	text = {
+		localization_key = FIN_mining_the_sea_locked
+	}
+}
+defined_text = {
+	name = GetDiplomacyDescriptionNiceNotNice
+	text = {
+		trigger = {
+			ROOT = {
+				has_government = fascism
+			}
+		}
+		localization_key = FIN_not_nice_desc
+	}
+	text = {
+		localization_key = FIN_nice_desc
+	}
+}
+defined_text = {
+	name = GetPoliticsDescriptionOldManPete
+	text = {
+		localization_key = FIN_reelection_other_leader
+	}
+}
+defined_text = {
+	name = GetPoliticsDescriptionKallioWinterWar
+	text = {
+		localization_key = FIN_politics_no_kallio_winter_war
+	}
+}
+defined_text = {
+	name = GetAppropriateFinnishFactionInviteTooltip
+	text = {
+		trigger = {
+			is_in_faction = yes
+			OR = {
+				is_faction_leader = yes
+			}
+		}
+		localization_key = FIN_faction_name
+	}
+	text = {
+		localization_key = FIN_no_faction
+	}
+}
+defined_text = {
+	name = GetBalticOrNordic
+	text = {
+		localization_key = AAT_finland_diplomacy_baltic
+	}
+}
+defined_text = {
+	name = GetSovietFactionForFinland
+	text = {
+		localization_key = Comintern
+	}
+}
+defined_text = {
+	name = GetFascistFactionForFinland
+	text = {
+		localization_key = Axis
+	}
+}
+defined_text = {
+	name = GetAlliesFactionForFinland
+	text = {
+		localization_key = Allies
+	}
+}
+defined_text = {
+	name = GetFinnishCommittmentInKareliaOrNot
+	text = {
+		localization_key = generic_null
+	}
+}
