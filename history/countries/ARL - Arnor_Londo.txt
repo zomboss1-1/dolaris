@@ -11,6 +11,8 @@ add_ideas = {
   ARL_the_golden_army
   ARL_the_golden_navy
   ARL_a_fledgling_airforce
+  disarmed_nation
+  civilian_economy
 }
 
 set_technology = {

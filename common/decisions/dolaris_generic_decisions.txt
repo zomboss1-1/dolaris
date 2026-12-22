@@ -4,10 +4,18 @@ DOL_generic_industry_cat = {
 		state_target = yes
 		on_map_mode = map_and_decisions_view
 		available = {
-			has_completed_focus = gen_expand_navy_yards
+			
 		}
 		visible = {
 			any_owned_state = {
+				is_coastal = yes
+				dockyard > 0
+			}
+			has_completed_focus = gen_expand_navy_yards
+		}
+		target_trigger = {
+			FROM = {
+				is_owned_and_controlled_by = ROOT
 				is_coastal = yes
 				dockyard > 0
 			}

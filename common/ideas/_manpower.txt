@@ -13,13 +13,16 @@ ideas = {
 			cancel_if_invalid = no
 			on_add = { }
 			allowed_to_remove = {
-				OR = {
-					always = yes
-					ARL = {
-						NOT = {
-							has_idea = ARL_treaty_of_atland
-						}
+				if = {
+					limit = {
+						tag = ARL
 					}
+					NOT = {
+						has_idea = ARL_treaty_of_atland
+					}
+				}
+				else = {
+					always = yes
 				}
 			}
 		}

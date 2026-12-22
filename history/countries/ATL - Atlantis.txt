@@ -6,8 +6,10 @@ set_war_support = 0.25
 
 add_ideas = {
   ATL_treaty_of_atland
-  ATL_intense_corruption
+  ATL_ozymandias
+  ATL_panem_et_circenses
   ATL_suppression_of_thought
+  low_economic_mobilisation
 }
 
 set_autonomy = {
