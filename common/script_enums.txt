@@ -152,6 +152,9 @@ script_enum_equipment_category = {
 	support_weapons
 	infantry_kits
 	flame_weapons
+	army_tech
+	navy_tech
+	air_tech
 }
 
 script_enum_equipment_bonus_type = {

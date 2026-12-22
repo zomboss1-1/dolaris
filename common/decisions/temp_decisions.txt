@@ -1,7 +1,7 @@
 # ALL DECISIONS IN THIS FILE WILL BE REPLACED LATER ON
 # THE MAJORITY OF THIS WILL BE THINGS LIKE STARTING A CIVIL WAR
 
-war_cat = {
+#war_cat = {
 # 	BEL_civil_war = {
 #     allowed = {
 #       always = no

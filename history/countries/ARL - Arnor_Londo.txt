@@ -6,8 +6,11 @@ set_war_support = 0.25
 
 add_ideas = {
   ARL_treaty_of_atland
-  ARL_divided_nation
+  ARL_divided_politics
   ARL_birthplace_of_goldism
+  ARL_the_golden_army
+  ARL_the_golden_navy
+  ARL_a_fledgling_airforce
 }
 
 set_technology = {

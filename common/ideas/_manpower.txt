@@ -12,6 +12,16 @@ ideas = {
 			}
 			cancel_if_invalid = no
 			on_add = { }
+			allowed_to_remove = {
+				OR = {
+					always = yes
+					ARL = {
+						NOT = {
+							has_idea = ARL_treaty_of_atland
+						}
+					}
+				}
+			}
 		}
 		volunteer_only = {
 			cost = 150

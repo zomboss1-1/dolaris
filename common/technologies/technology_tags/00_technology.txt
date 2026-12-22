@@ -9,6 +9,7 @@ technology_categories = {
 	naval_doctrine
 
 	# ARMY WEAPONS
+	army_tech
 	infantry_weapons
 	infantry_kits
 	support_weapons
@@ -25,6 +26,7 @@ technology_categories = {
 	armor_tech
 
 	# NAVAL TECH
+	navy_tech
 	submarine_tech
 
 	# ENGINEERING TECH
@@ -35,6 +37,9 @@ technology_categories = {
 	# INDUSTRY TECH
 	industry_tech
 	excavation_tech
+
+	# AIR TECH
+	air_tech
 }
 
 # If you update the folder order (=logical order), consider updating the .gui ordering (=visual order) to maintain consistency

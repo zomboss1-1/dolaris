@@ -1,2 +1,4 @@
 ﻿l_english:0
  unlocks_referendum_decision_tt:0 "Unlocks a decision to hold a referndum!"
+ shipyard_expansion_decisions_tt:0 "§YUnlocks decisions to expand existing dockyards!§"
+ no_training_editing_divs_tt:0 "§RThis country cannot train, modify, or unlock division templates§"

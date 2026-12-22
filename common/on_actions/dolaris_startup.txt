@@ -7,6 +7,9 @@ on_actions = {
 					days = 15
 				}
 			}
+			ARL = {
+				country_lock_all_division_template = yes
+			}
 		}
 	}
 }

@@ -44,3 +44,7 @@
  mobiile_flamethrower_desc:0 " "
  improved_flamethrower:0 "Improved Flamethrower"
  improved_flamethrower_desc:0 " "
+ army_tech:0 "Army Technology"
+ navy_tech:0 "Navy Technology"
+ army_tech_research:0 "All Army Technology"
+ navy_tech_research:0 "All Navy Technology"
