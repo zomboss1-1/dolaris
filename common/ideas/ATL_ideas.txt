@@ -33,6 +33,24 @@ ideas = {
         political_power_factor = -0.05
       }
     }
+    ATL_exercitus_atlantianus = {
+      #picture = 
+      modifier = {
+        
+      }
+    }
+    ATL_atlantis_rules_the_waves = {
+      #picture = 
+      modifier = {
+
+      }
+    }
+    ATL_civilian_airfleet = {
+      #picture = 
+      modifier = {
+
+      }
+    }
     ATL_economic_slip = {
       #picture = 
       modifier = {
