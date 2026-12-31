@@ -42,13 +42,22 @@ ideas = {
     ATL_atlantis_rules_the_waves = {
       #picture = 
       modifier = {
-
+        
       }
     }
     ATL_civilian_airfleet = {
       #picture = 
       modifier = {
-
+        experience_gain_air_factor = -0.75
+        air_accidents_factor = 0.50
+        air_ace_generation_chance_factor = -0.50
+        air_attack_factor = -0.15
+        air_defence_factor = -0.15
+      }
+      equipment_bonus = {
+        air_tech = {
+          build_cost_ic = 0.75
+        }
       }
     }
     ATL_economic_slip = {
@@ -86,6 +95,48 @@ ideas = {
       }
     }
     ATL_mass_arrests = {
+      #picture = 
+      modifier = {
+        
+      }
+    }
+    ATL_level_0_health = {
+      #picture = 
+      modifier = {
+
+      }
+    }
+    ATL_level_1_health = {
+      #picture = 
+      modifier = {
+        
+      }
+    }
+    ATL_level_2_health = {
+      #picture = 
+      modifier = {
+        
+      }
+    }
+    ATL_level_3_health = {
+      #picture = 
+      modifier = {
+        
+      }
+    }
+    ATL_level_4_health = {
+      #picture = 
+      modifier = {
+        
+      }
+    }
+    ATL_level_5_health = {
+      #picture = 
+      modifier = {
+        
+      }
+    }
+    ATL_level_6_health = {
       #picture = 
       modifier = {
         

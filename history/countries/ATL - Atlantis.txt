@@ -10,12 +10,17 @@ add_ideas = {
   ATL_panem_et_circenses
   ATL_suppression_of_thought
   low_economic_mobilisation
+  ATL_level_2_health
 }
 
 set_autonomy = {
   target = GLO
   autonomy_state = autonomy_integrated_puppet
 }
+
+set_variable = { ATL_military_spending_reserves = 500 }
+set_variable = { ATL_military_spending_debt = 500 }
+set_variable = { ATL_military_spending_health = 2 }
 
 set_technology = {
 	early_infantry_arms = 1

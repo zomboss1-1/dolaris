@@ -1,0 +1,59 @@
+defined_text = {
+	name = ATL_military_spending_health
+	text = {
+		trigger = {
+			check_variable = {
+				ATL_military_spending_health = 0
+			}
+		}
+		localization_key = ATL_military_economy_health_healthy
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				ATL_military_spending_health = 1
+			}
+		}
+		localization_key = ATL_military_economy_health_declining
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				ATL_military_spending_health = 2
+			}
+		}
+		localization_key = ATL_military_economy_health_unstable
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				ATL_military_spending_health = 3
+			}
+		}
+		localization_key = ATL_military_economy_health_damaged
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				ATL_military_spending_health = 4
+			}
+		}
+		localization_key = ATL_military_economy_health_crashing
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				ATL_military_spending_health = 5
+			}
+		}
+		localization_key = ATL_military_economy_health_collapsing
+	}
+	text = {
+		trigger = {
+			check_variable = {
+				ATL_military_spending_health = 6
+			}
+		}
+		localization_key = ATL_military_economy_health_destroyed
+	}
+}

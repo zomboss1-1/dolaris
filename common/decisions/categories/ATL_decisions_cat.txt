@@ -1,0 +1,11 @@
+ATL_spending_cat = {
+	priority = 100
+	allowed = {
+		original_tag = ATL
+	}
+	visible = {
+		always = yes
+	}
+	visible_when_empty = yes
+	scripted_gui = ATL_military_spending_gui
+}

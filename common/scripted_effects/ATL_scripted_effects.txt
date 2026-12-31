@@ -1,0 +1,372 @@
+ATL_check_current_health = {
+	if = {
+		limit = {
+			check_variable = {
+				ATL_military_spending_debt < 1
+			}
+			NOT = {
+				check_variable = {
+					ATL_military_spending_health = 0
+				}
+				check_variable = {
+					ATL_military_spending_health = 6
+				}
+			}
+		}
+		set_variable = { ATL_military_spending_health = 0 }
+		if = {
+			limit = {
+				has_idea = ATL_level_1_health
+				check_variable = {
+					ATL_military_spending_debt < 1
+				}
+			}
+			swap_ideas = {
+				add_idea = ATL_level_0_health
+				remove_idea = ATL_level_1_health
+			}
+		}
+		else_if = {
+			limit = {
+				has_idea = ATL_level_2_health
+				check_variable = {
+					ATL_military_spending_debt < 1
+				}
+			}
+			swap_ideas = {
+				add_idea = ATL_level_0_health
+				remove_idea = ATL_level_2_health
+			}
+		}
+		else_if = {
+			limit = {
+				has_idea = ATL_level_6_health
+			}
+			custom_effect_tooltip = ATL_cannot_reduce_health_level_during_collapse_tt
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				ATL_military_spending_debt > 0
+			}
+			NOT = {
+				OR = {
+					check_variable = {
+						ATL_military_spending_health = 1
+					}
+					check_variable = {
+						ATL_military_spending_health = 6
+					}
+				}
+			}
+		}
+		set_variable = { ATL_military_spending_health = 1 }
+		if = {
+			limit = {
+				has_idea = ATL_level_0_health
+				check_variable = {
+					ATL_military_spending_debt > 0
+				}
+			}
+			swap_ideas = {
+				add_idea = ATL_level_1_health
+				remove_idea = ATL_level_0_health
+			}
+		}
+		else_if = {
+			limit = {
+				has_idea = ATL_level_2_health
+				check_variable = {
+					ATL_military_spending_debt < 2500
+				}
+			}
+			swap_ideas = {
+				add_idea = ATL_level_1_health
+				remove_idea = ATL_level_2_health
+			}
+		}
+		else_if = {
+			limit = {
+				has_idea = ATL_level_3_health
+				check_variable = {
+					ATL_military_spending_deby < 2500
+				}
+			}
+			swap_ideas = {
+				add_idea = ATL_level_1_health
+				remove_idea = ATL_level_3_health
+			}
+		}
+		else_if = {
+			limit = {
+				has_idea = ATL_level_6_health
+			}
+			custom_effect_tooltip = ATL_cannot_reduce_health_level_during_collapse_tt
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				ATL_military_spending_debt > 499
+			}
+			NOT = {
+				OR = {
+					check_variable = {
+						ATL_military_spending_health = 2
+					}
+					check_variable = {
+						ATL_military_spending_health = 6
+					}
+				}
+			}
+		}
+		set_variable = { ATL_military_spending_health = 2 }
+		if = {
+			limit = {
+				has_idea = ATL_level_0_health
+				check_variable = {
+					ATL_military_spending > 500
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				has_idea = ATL_level_1_health
+				check_variable = {
+					ATL_military_spending_debt > 499
+				}
+			}
+			swap_ideas = {
+				remove_idea = ATL_level_1_health
+				add_idea = ATL_level_2_health
+			}
+		}
+		else_if = {
+			limit = {
+				has_idea = ATL_level_3_health
+				check_variable = {
+					ATL_military_spending_debt < 2500
+				}
+			}
+			swap_ideas = {
+				remove_idea = ATL_level_3_health
+				add_idea = ATL_level_2_health
+			}
+		}
+		else_if = {
+			limit = {
+				has_idea = ATL_level_4_health
+				check_variable = {
+					ATL_military_spending_debt < 2500
+				}
+			}
+			swap_ideas = {
+				remove_idea = ATL_level_4_health
+				add_idea = ATL_level_2_health
+			}
+		}
+		else_if = {
+			limit = {
+				has_idea = ATL_level_6_health
+			}
+			custom_effect_tooltip = ATL_cannot_reduce_health_level_during_collapse_tt
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				ATL_military_spending_debt > 999
+			}
+			NOT = {
+				OR = {
+					check_variable = {
+						ATL_military_spending_health = 3
+					}
+					check_variable = {
+						ATL_military_spending_health = 6
+					}
+				}
+			}
+		}
+		set_variable = { ATL_military_spending_health = 3 }
+		if = {
+			limit = {
+				has_idea = ATL_level_1_health
+				check_variable = {
+					ATL_military_spending_debt > 999
+				}
+			}
+			swap_ideas = {
+				remove_idea = ATL_level_1_health
+				add_idea = ATL_level_3_health
+			}
+		}
+		else_if = {
+			limit = {
+				has_idea = ATL_level_2_health
+				check_variable = {
+					ATL_military_spending_debt > 999
+				}
+			}
+			swap_ideas = {
+				remove_idea = ATL_level_2_health
+				add_idea = ATL_level_3_health
+			}
+		}
+		else_if = {
+			limit = {
+				has_idea = ATL_level_4_health
+				check_variable = {
+					ATL_military_spending_debt < 2500
+				}
+			}
+			swap_ideas = {
+				remove_idea = ATL_level_4_health
+				add_idea = ATL_level_3_health
+			}
+		}
+		else_if = {
+			limit = {
+				has_idea = ATL_level_5_health
+				check_variable = {
+					ATL_military_spending_debt < 2500
+				}
+			}
+			swap_ideas = {
+				remove_idea = ATL_level_5_health
+				add_idea = ATL_level_3_health
+			}
+		}
+		else_if = {
+			limit = {
+				has_idea = ATL_level_6_health
+			}
+			custom_effect_tooltip = ATL_cannot_reduce_health_level_during_collapse_tt
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				ATL_military_spending_debt > 1499
+			}
+			NOT = {
+				OR = {
+					check_variable = {
+						ATL_military_spending_health = 4
+					}
+					check_variable = {
+						ATL_military_spending_health = 6
+					}
+				}
+			}
+		}
+		set_variable = { ATL_military_spending_health = 4 }
+		if = {
+			limit = {
+				has_idea = ATL_level_2_health
+				check_variable = {
+					ATL_military_spending_debt > 1499
+				}
+			}
+			swap_ideas = {
+				remove_idea = ATL_level_2_health
+				add_idea = ATL_level_4_health
+			}
+		}
+		else_if = {
+			limit = {
+				has_idea = ATL_level_3_health
+				check_variable = {
+					ATL_military_spending_debt > 1499
+				}
+			}
+			swap_ideas = {
+				remove_idea = ATL_level_3_health
+				add_idea = ATL_level_4_health
+			}
+		}
+		else_if = {
+			limit = {
+				has_idea = ATL_level_5_health
+				check_variable = {
+					ATL_military_spending_debt < 2500
+				}
+			}
+			swap_ideas = {
+				remove_idea = ATL_level_5_health
+				add_idea = ATL_level_4_health
+			}
+		}
+		else_if = {
+			limit = {
+				has_idea = ATL_level_6_health
+			}
+			custom_effect_tooltip = ATL_cannot_reduce_health_level_during_collapse_tt
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				ATL_military_spending_debt > 1999
+			}
+			NOT = {
+				OR = {
+					check_variable = {
+						ATL_military_spending_health = 5
+					}
+					check_variable = {
+						ATL_military_spending_health = 6
+					}
+				}
+			}
+		}
+		set_variable = { ATL_military_spending_health = 5 }
+		if = {
+			limit = {
+				has_idea = ATL_level_3_health
+				check_variable = {
+					ATL_military_spending_debt > 1999
+				}
+			}
+			swap_ideas = {
+				remove_idea = ATL_level_3_health
+				add_idea = ATL_level_5_health
+			}
+		}
+		else_if = {
+			limit = {
+				has_idea = ATL_level_4_health
+				check_variable = {
+					ATL_military_spending_debt > 1999
+				}
+			}
+			swap_ideas = {
+				remove_idea = ATL_level_4_health
+				add_idea = ATL_level_5_health
+			}
+		}
+		else_if = {
+			limit = {
+				has_idea = ATL_level_6_health
+				check_variable = {
+					ATL_military_spending_debt < 2500
+				}
+			}
+			custom_effect_tooltip = ATL_cannot_reduce_health_level_during_collapse_tt
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = {
+				ATL_military_spending_debt > 2499
+			}
+		}
+		set_variable = { ATL_military_spending_health = 6 }
+		set_global_flag = ATL_atlantian_economic_collapse
+		swap_ideas = {
+			remove_idea = ATL_level_5_health
+			add_idea = ATL_level_6_health
+		}
+	}
+}

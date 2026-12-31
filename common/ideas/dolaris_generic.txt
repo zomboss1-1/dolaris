@@ -1,0 +1,646 @@
+ideas = {
+	country = {
+		gen_monarchist_sentiments = {
+			#picture = 
+			modifier = {
+				monarchism_drift = 0.01
+			}
+		}
+		gen_limited_neutrality = {
+			#picture = 
+			modifier = {
+				stability_factor = 0.10
+				poltiical_power_gain_factor = 0.05
+				generate_wargoal_tension = 0.40
+				guarantee_tension = 0.40
+				join_faction_tension = 0.40
+				lend_lease_tension = 0.40
+			}
+		}
+		gen_truly_neutral = {
+			#picture = 
+			modifier = {
+				stability_factor = 0.20
+				poltiical_power_gain_factor = 0.15
+				generate_wargoal_tension = 0.80
+				guarantee_tension = 0.80
+				join_faction_tension = 0.80
+				lend_lease_tension = 0.80
+			}
+		}
+		gen_truly_neutral1 = {
+			#picture = 
+			modifier = {
+				stability_factor = 0.30
+				poltiical_power_gain_factor = 0.20
+				war_support_factor = -0.30
+				generate_wargoal_tension = 0.90
+				guarantee_tension = 0.90
+				join_faction_tension = 0.90
+				lend_lease_tension = 0.90
+			}
+		}
+		gen_a_defensive_military = {
+			#picture = 
+			modifier = {
+				defence = 0.15
+				army_org_factor = 0.10
+				offense = -0.15
+			}
+		}
+		gen_strike_first_strike_fast = {
+			modifier = {
+				offense = 0.15
+				initiative_factor = 0.15
+				army_speed_Factor = 0.15
+				defence = -0.20
+			}
+		}
+		gen_arnorianization = {
+			#picture = 
+			modifier = {
+				stability_weekly = -0.01
+				research_speed_factor = 0.05
+			}
+		}
+		gen_growing_goldist_following = {
+			#picture = 
+			modifier = {
+				monthly_population = 0.05
+				drift_defence_factor = 0.10
+				political_power_factor = -0.10
+			}
+		}
+		gen_socializing_the_economy = {
+			#picture = 
+			modifier = {
+				consumer_goods_factor = 0.15
+				production_factory_efficiency_gain_factor = -0.10
+				production_factory_max_efficiency_factor = 0.15
+			}
+		}
+		gen_our_way_forwards = {
+			#picture =
+			modifier = {
+				stability_weekly = 0.01
+				political_power_factor = 0.075
+			}
+		}
+		gen_moving_towards_neutrality = {
+			#picture = 
+			modifier = {
+				neutrality_drift = 0.01
+			}
+		}
+		gen_tealin = {
+			#picture = 
+			modifier = {
+				war_support = -0.10
+				research_speed = -0.10
+				stability = 0.10
+				monthly_population = 0.10
+				consumer_goods_factor = -0.10
+			}
+		}
+		gen_zaltism = {
+			#picture = 
+			modifier = {
+				
+			}
+		}
+		gen_state_atheism = {
+			#picture = 
+			modifier = {
+				research_speed_factor = 0.10
+				political_power_factor = 0.10
+				stability_factor = -0.15
+				war_support_factor = -0.15
+				drift_defence_factor = -0.10
+			}
+		}
+		gen_command_economy = {
+			#picture = 
+			modifier = {
+				production_factory_max_efficiency_factor = 0.075
+				industrial_capacity_factory = 0.05
+				consumer_goods_factor = 0.20
+			}
+		}
+		gen_free_market = {
+			#picture = 
+			modifier = {
+				production_factory_efficiency_gain_factor = -0.075
+				industrial_capacity_factory = -0.05
+				global_building_slots_factor = 0.10
+				consumer_goods_factor = -0.20
+			}
+		}
+		gen_carving_our_path = {
+			#picture = 
+			modifier = {
+				political_power_factor = -0.10
+				political_advisor_cost_factor = -0.10
+				consumer_goods_factor = 0.10
+				stability_weekly = 0.01
+			}
+		}
+		gen_carving_our_path1 = {
+			#picture = 
+			modifier = {
+				political_power_factor = -0.2
+				political_advisor_cost_factor = -0.15
+				consumer_goods_factor = 0.20
+				stability_weekly = 0.03
+				production_speed_buildings_factor = 0.05
+			}
+		}
+		gen_our_nation = {
+			#picture =
+			modifier = {
+				stability_factor = 0.20
+				political_power_factor = 0.10
+				consumer_goods_factor = 0.15
+			}
+		}
+		gen_joint_training = {
+			#picture =
+			modifier = {
+				experience_gain_army_factor = 0.10
+				land_maserty_gain_factor = 0.10
+				training_time_factor = -0.10
+			}
+		}
+		gen_arming_our_forces = {
+			#picture =
+			modifier = {
+				
+			}
+		}
+		gen_democratic_movements = {
+			#picture = 
+			modifier = {
+				democratic_drift = 0.01
+			}
+		}
+		gen_favorable_agreements = {
+			#picture =
+			modifier = {
+				consumer_goods_factor = 0.15
+				resource_trade_cost_bonus_per_factory = 1
+			}
+		}
+		gen_increased_investments = {
+			#picture = 
+			modifier = {
+				consumer_goods_factor = 0.15
+				production_speed_buildings_factor = 0.10
+			}
+		}
+		gen_writing_over_weapons = {
+			#picture = 
+			modifier = {
+				political_power_factor = 0.05
+				war_support_factor = -0.15
+			}
+		}
+		gen_writing_over_weapons1 = {
+			#picture =
+			modifier = {
+				political_power_factor = 0.10
+				consumer_goods_factor = -0.10
+				war_support_factor = -0.30
+				generate_wargoal_tension = 0.40
+				guarantee_tension = 0.40
+				join_faction_tension = 0.40
+				lend_lease_tension = 0.40
+			}
+		}
+		gen_writing_over_weapons2 = {
+			#picture =
+			modifier = {
+				political_power_factor = 0.15
+				consumer_goods_factor = -0.20
+				war_support_factor = -0.50
+				stability_factor = 0.20
+				generate_wargoal_tension = 0.90
+				guarantee_tension = 0.90
+				join_faction_tension = 0.90
+				lend_lease_tension = 0.90
+			}
+		}
+		gen_pax_nation = {
+			#picture =
+			modifier = {
+				political_power_factor = 0.20
+				consumer_goods_factor = -0.20
+				war_support_factor = -0.70
+				stability_factor = 0.30
+				stability_weekly = 0.01
+				generate_wargoal_tension = 0.90
+				guarantee_tension = 0.90
+				join_faction_tension = 0.90
+				lend_lease_tension = 0.90
+			}
+		}
+		gen_global_volunteers = {
+			#picture = 
+			modifier = {
+				excperience_gain_army_factor = 0.05
+				war_support_factor = 0.05
+				send_volunteer_size = 3
+			}
+		}
+		gen_industry_for_our_allies = {
+			#picture = 
+			modifier = {
+				#Increases the AI desires to lend-lease allies
+				production_speed_buildings_factor = 0.10
+			}
+		}
+		gen_revaluing_our_currency = {
+			#picture =
+			on_remove = {
+				add_ideas = gen_synonymous_currency
+			}
+			modifier = {
+				consumer_goods_factor = 0.30
+				political_power_factor = 0.10
+			}
+		}
+		gen_synonymous_currency = {
+			#picture = 
+			on_add = {
+				add_opinion_modifier = {
+					target = ATL
+					modifier = gen_trade_with_atlantis
+				}
+			}
+			on_remove = {
+				remove_opinion_modifier = {
+					target = ATL
+					modifier = gen_trade_with_atlantis
+				}
+			}
+			modifier = {
+				resource_trade_cost_bonus_per_factory = 1
+			}
+		}
+		gen_training_efforts = {
+			#icon =
+			modifier = {
+
+			}
+		}
+		gen_defensive_infantry = {
+			#icon = 
+			modifier = {
+				army_infantry_defence_factor = 0.10
+			}
+		}
+		gen_defensive_infantry1= {
+			#icon = 
+			modifier = {
+				army_infantry_defence_factor = 0.10
+				max_dig_in_factor = 0.10
+			}
+		}
+		gen_defensive_artillery = {
+			#icon = 
+			modifier = {
+				army_artillery_defence_factor = 0.10
+			}
+		}
+		gen_defensive_artillery1= {
+			#icon = 
+			modifier = {
+				army_artillery_defence_factor = 0.10
+				artillery_organization_factor = 0.10
+				artillery_coordination_bonus = 0.10
+			}
+		}
+		gen_stop_their_advance = {
+			#icon = 
+			modifier = {
+				army_infantry_defence_factor = 0.10
+				max_dig_in_factor = 0.10
+				artillery_organization_factor = 0.10
+				artillery_coordination_bonus = 0.10
+				army_core_defence_factor = 0.10
+				organization_factor = 0.05
+			}
+		}
+		gen_shock_infantry = {
+			#icon = 
+			modifier = {
+				coordination_bonus = 0.10
+				army_speed_factor = 0.10
+			}
+		}
+		gen_shock_infantry1 = {
+			#icon = 
+			modifier = {
+				coordination_bonus = 0.10
+				army_speed_factor = 0.10
+				army_infantry_attack_factor = 0.10
+			}
+		}
+		gen_shock_infantry2 = {
+			#picture = 
+			modifier = {
+				coordination_bonus = 0.10
+				army_speed_factor = 0.10
+				army_artillery_attack_factor = 0.10
+			}
+		}
+		gen_shock_infantry3 = {
+			#picture = 
+			modifier = {
+				coordination_bonus = 0.10
+				army_speed_factor = 0.10
+				army_infantry_attack_factor = 0.10
+				army_artillery_attack_factor = 0.10
+			}
+		}
+		gen_shock_infantry4 = {
+			#picture = 
+			modifier = {
+				coordination_bonus = 0.10
+				army_speed_factor = 0.10
+				army_infantry_attack_factor = 0.10
+				army_artillery_attack_factor = 0.10
+				recon_factor = 0.10
+			}
+		}
+		gen_improved_logistics = {
+			#icon =
+			modifier = {
+				supply_consumption_factor = -0.10
+			}
+		}
+		gen_controlled_operations = {
+			#icon = 
+			modifier = {
+				max_planning_factor = 0.10
+				planning_speed = 0.10
+			}
+		}
+		gen_controlled_operations1 = {
+			#icon = 
+			modifier = {
+				max_planning_factor = 0.20
+				planning_speed = 0.10
+				army_org_factor = -0.05
+			}
+		}
+		gen_controlled_operations2 = {
+			#icon = 
+			modifier = {
+				max_planning_factor = 0.10
+				planning_speed = 0.10
+				army_org_factor = 0.10
+				coordination_bonus = -0.05
+			}
+		}
+		gen_controlled_operations3 = {
+			#icon = 
+			modifier = {
+				max_planning_factor = 0.20
+				planning_speed = 0.10
+				army_org_factor = -0.05
+				supply_consumption_factor = -0.10
+			}
+		}
+		gen_controlled_operations4 = {
+			#icon = 
+			modifier = {
+				max_planning_factor = 0.10
+				planning_speed = 0.10
+				army_org_factor = 0.10
+				coordination_bonus = -0.05
+				supply_consumption_factor = 0.10
+			}
+		}
+		gen_screens_production = {
+			#icon = 
+			equipment_bonus = {
+				ship_hull_light = {
+					build_cost_ic = -0.10
+					instant = yes
+				}
+				ship_hull_heavy = {
+					build_cost_ic = 0.10
+					instant = yes
+				}
+			}
+		}
+		gen_screens_balance = {
+			#icon = 
+			equipment_bonus = {
+				ship_hull_light = {
+					build_cost_ic = -0.05
+					attack = 0.05
+					armor_value = 0.05
+					instant = yes
+				}
+				ship_hull_heavy = {
+					build_cost_ic = 0.10
+					instant = yes
+				}
+			}
+		}
+		gen_screens_performance = {
+			#icon = 
+			equipment_bonus = {
+				ship_hull_light = {
+					attack = 0.10
+					armor_value = 0.10
+					instant = yes
+				}
+				ship_hull_heavy = {
+					build_cost_ic = 0.10
+					instant = yes
+				}
+			}
+		}
+		gen_capitals_production = {
+			#icon = 
+			equipment_bonus = {
+				ship_hull_heavy = {
+					build_cost_ic = -0.10
+					instant = yes
+				}
+				ship_hull_light = {
+					build_cost_ic = 0.10
+					instant = yes
+				}
+			}
+		}
+		gen_capitals_balance = {
+			#icon = 
+			equipment_bonus = {
+				ship_hull_heavy = {
+					build_cost_ic = -0.05
+					attack = 0.05
+					armor_value = 0.05
+					instant = yes
+				}
+				ship_hull_light = {
+					build_cost_ic = 0.10
+					instant = yes
+				}
+			}
+
+		}
+		gen_capitals_performance = {
+			#icon = 
+			equipment_bonus = {
+				ship_hull_heavy = {
+					attack = 0.10
+					armor_value = 0.10
+					instant = yes
+				}
+				ship_hull_light = {
+					build_cost_ic = 0.10
+					instant = yes
+				}
+			}
+		}
+	}
+
+	tank_manufacturer = {
+		designer = yes
+		generic_tank_manufacturer = {
+			#picture = 
+			allowed = {
+				NOT = {
+					tag = ARL
+					tag = ATL
+				}
+				is_special_project_completed = sp_prototype_armor_tech
+			}
+
+			cost = 150
+			removal_cost = 10
+
+			research_bonus = {
+				armor_tech = 0.15
+			}
+
+			traits = { tank_manufacturer }
+		}
+	}
+
+	naval_manufacturer = {
+		designer = yes
+		generic_naval_manufacturer = {
+			#picture = 
+			allowed = {
+				NOT = {
+					tag = ARL
+					tag = ATL
+				}
+			}
+
+			cost = 150
+			removal_cost = 10
+
+			research_bonus = {
+				naval_equipment = 0.15
+			}
+
+			traits = { naval_manufacturer }
+		}
+	}
+
+	aircraft_manufacturer = {
+		designer = yes
+		generic_aircraft_manufacturer = {
+			#picture = 
+			allowed = {
+				NOT = {
+					tag = ARL
+					tag = ATL
+				}
+				is_special_project_completed = prototype_air_tech
+			}
+
+			cost = 150
+			removal_cost = 10
+
+			research_bonus = {
+				air_equipment  = 0.15
+			}
+
+			traits = { aircraft_manufacturer }
+		}
+	}
+
+	industrial_concern = {
+		designer = yes
+		generic_industrial_concern = {
+			#picture =
+			allowed = {
+				NOT = {
+					tag = ARL
+					tag = ATL
+				}
+			}
+
+			cost = 150
+			removal_cost = 10
+			
+			research_bonus = {
+				industry_tech = 0.15
+			}
+			modifier = {			
+				industrial_capacity_factory = 0.05
+				production_speed_buildings_factor = 0.05
+			}
+
+			traits = { industrial_concern }
+		}
+		generic_mining_company = {
+			#picture = 
+			allowed = {
+				NOT = {
+					tag = ATL
+					tag = ARL
+				}
+			}
+
+			cost = 150
+			removal_cost = 10
+
+			research_bonus = {
+				excavation_tech = 0.15
+			}
+			modifier = {
+				country_resource_coal = 6
+				local_resources_factor = 0.10
+			}
+
+			traits = { mining_company }
+		}
+		generic_electronics_company = {
+			#picture =
+			allowed = {
+				NOT = {
+					tag = ATL
+					tag = ARL
+				}
+			}
+
+			cost = 150
+			removal_cost = 10
+
+			research_bonus = {
+				electronics_tech = 0.15
+			}
+			modifier = {
+				factory_energy_consumption = -0.10
+			}
+
+			traits = { electronics_concern }
+		}
+	}
+}
