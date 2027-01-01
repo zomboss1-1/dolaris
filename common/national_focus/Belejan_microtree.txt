@@ -50,7 +50,7 @@ focus_tree = {
     completion_reward = {
       add_popularity = {
         ideology = fascism
-        popularity = 15
+        popularity = 0.15
       }
     }
   }

@@ -19,7 +19,7 @@ bookmarks = {
       }
       ideas = {
         ARL_treaty_of_atland
-        ARL_divided_nation
+        ARL_divided_politics
         ARL_birthplace_of_goldism
       }
     }

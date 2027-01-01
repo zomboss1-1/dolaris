@@ -1,0 +1,6 @@
+scripted_gui = {
+	ATL_military_spending_gui = {
+		context_type = decision_category
+		window_name = "ATL_military_spending_gui_window"
+	}
+}

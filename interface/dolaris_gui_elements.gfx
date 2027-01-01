@@ -1,0 +1,10 @@
+spriteTypes = {
+	spriteType = {
+		name = "ATL_GFX_military_spending_textbox_container"
+		textureFile = "gfx/interface/gui/ATL_military_spending_textbox_container.dds"
+	}
+	spriteType = {
+		name = "ATL_military_spending_background"
+		textureFile = "gfx/interface/gui/ATL_military_spending_background.dds"
+	}
+}

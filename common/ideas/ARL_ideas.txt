@@ -3,25 +3,77 @@ ideas = {
     ARL_treaty_of_atland = {
       picture = treaty_of_atland
       modifier = {
-        stability_factor = -0.20
-        consumer_goods_factor = 0.50
-        training_time_army_factor = 0.25
-        local_resources_factor = -0.20
+        custom_modifier_tooltip = no_training_editing_divs_tt
+        consumer_goods_factor = 0.5
         production_speed_buildings_factor = -0.20
+        industrial_capacity_dockyard = -0.20
+        industrial_capacity_factory = -0.20
       }
     }
-    ARL_divided_nation = {
+    ARL_divided_politics = {
       picture = divided_nation
       modifier = {
         stability_factor = -0.20
-        drift_defence_factor = -0.25
-        political_power_factor = -0.30
+        drift_defence_factor = -0.20
+        political_power_factor = -0.20
       }
     }
     ARL_birthplace_of_goldism = {
       picture = birthplace_of_goldism
       modifier = {
         stability_factor = 0.10
+        political_power_factor = 0.10
+      }
+    }
+    ARL_the_golden_army = {
+      #picture = 
+      modifier = {
+        experience_gain_army_unit = -0.20
+        army_attack_factor = 0.10
+        army_defence_factor = 0.10
+        consumer_goods_factor = 0.15
+      }
+      equipment_bonus = {
+        infantry_arms = {
+          build_cost_ic = 0.15
+        }
+        artillery = {
+          build_cost_ic = 0.15
+        }
+      }
+      research_bonus = {
+        army_tech = 0.10
+      }
+    }
+    ARL_the_golden_navy = {
+      #picture = 
+      modifier = {
+        experience_gain_navy_factor = -0.5
+        
+      }
+      equipment_bonus = {
+        navy_tech = {
+          attack = -0.20
+          defence = -0.20
+          build_cost_ic = 0.20
+        }
+        research_bonus = {
+          navy_tech = -0.15
+        }
+      }
+    }
+    ARL_a_fledgling_airforce = {
+      #picture = 
+      modifier = {
+        experience_gain_air_factor = 0.25
+        air_ace_generation_chance_factor = 0.25
+        air_accidents_factor = -0.15
+      }
+      equipment_bonus = {
+        air_tech = {
+          attack = 0.10
+          defence = 0.10
+        }
       }
     }
   }

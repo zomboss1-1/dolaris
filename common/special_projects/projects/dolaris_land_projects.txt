@@ -1,0 +1,23 @@
+sp_flame_tech = {
+	specialization = specialization_land
+	project_tags = sp_tag_flame
+	ai_will_do = {
+		base = 1
+	}
+	available = {
+
+	}
+	breakthrough_cost = {
+		specialization_land = 1
+	}
+	prototype_time = sp.time.prototype.short
+	complexity = sp_complexity.small
+	project_output = {
+		country_effects = {
+			custom_effect_tooltip = {
+				localization_key = SP_UNLOCK_TECH
+				TECH = sp_flame_tech
+			}
+		}
+	}
+}

@@ -1,5 +1,5 @@
 ideologies = {
-	fascism = {
+	fascism = { # Monarchism to remove errors
 		types = {
 			absolute_monarchy = {
 			}
@@ -65,7 +65,7 @@ ideologies = {
 		}
 		ai_neutral = yes
 	}
-	communism = {
+	communism = { # Anarchism to remove errors
 		types = {
 			disorganized_anarchism = {
 			}

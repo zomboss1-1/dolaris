@@ -1,0 +1,70 @@
+guiTypes = {
+	containerWindowType = {
+		name = "ATL_military_spending_gui_window"
+		position = { x = 0 y = 0 }
+		size = { width = 300 height = 150 }
+
+		# background = {
+		# 	name = "ATL_military_spending_background"
+		# 	spriteType = ATL_military_spending_background
+		# 	size = { width = 95% height = 200 }
+		# }
+
+		containerWindowType = {
+			name = "ATL_reserves_container"
+			position = { x = 10% y = 10% }
+
+			iconType = {
+				name = "ATL_GFX_military_spending_textbox_container_reserves"
+				spriteType = ATL_GFX_military_spending_textbox_container
+			}
+
+			instantTextBoxType = {
+				name = "ATL_reserves_textbox"
+				position = { x = 20 y = 10 }
+				text = "ATL_current_reserves"
+				pdx_tooltip = "ATL_current_reserves_tt"
+				format = center
+				maxwidth = 100%
+			}
+		}
+
+		containerWindowType = {
+			name = "ATL_debt_container"
+			position = { x = 110% y = 10% }
+
+			iconType = {
+				name = "ATL_GFX_military_spending_textbox_container_reserves"
+				spriteType = ATL_GFX_military_spending_textbox_container
+			}
+
+			instantTextBoxType = {
+				name = "ATL_debt_textbox"
+				position = { x = 25 y = 10 }
+				text = "ATL_current_debt"
+				pdx_tooltip = "ATL_current_debt_tt"
+				format = center
+				maxWidth = 100%
+			}
+		}
+
+		containerWindowType = {
+			name = "ATL_economic_health_container"
+			position = { x = 60% y = 50% }
+
+			iconType = {
+				name = "ATL_GFX_military_spending_textbox_container_reserves"
+				spriteType = ATL_GFX_military_spending_textbox_container
+			}
+
+			instantTextBoxType = {
+				name = "ATL_economic_health_textbox"
+				position = { x = 25% y = 10 }
+				text = "ATL_current_economic_health"
+				pdx_tooltip = "ATL_current_economic_health_tt"
+				format = center
+				maxwidth = 100%
+			}
+		}
+	}
+}

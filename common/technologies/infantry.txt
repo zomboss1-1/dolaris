@@ -5,7 +5,7 @@ technologies = {
 	@1905 = 8
 	@1907 = 12
 	@1911 = 18
-	@1913 = 24
+	@1913 = 21
 	@1915 = 25
 	@1920 = 29
 
@@ -31,7 +31,7 @@ technologies = {
 			position = { x = 0 y = @1890 }
 		}
 
-		categories = { infantry_weapons }
+		categories = { infantry_weapons army_tech }
 	}
 	basic_infantry_arms = {
 		enable_equipments = {
@@ -51,7 +51,7 @@ technologies = {
 			position = { x = 0 y = @1900 }
 		}
 
-		categories = { infantry_weapons }
+		categories = { infantry_weapons army_tech }
 	}
 	infantry_arms = {
 		enable_equipments = {
@@ -71,7 +71,7 @@ technologies = {
 			position = { x = 0 y = @1905 }
 		}
 
-		categories = { infantry_weapons }
+		categories = { infantry_weapons army_tech }
 	}
 	small_arms_improvement_I = {
 		category_all_infantry = {
@@ -91,7 +91,7 @@ technologies = {
 			position = { x = 0 y = 10 }
 		}
 
-		categories = { infantry_weapons }
+		categories = { infantry_weapons army_tech }
 	}
 	improved_infantry_arms_I = {
 		enable_equipments = {
@@ -110,7 +110,7 @@ technologies = {
 			position = { x = 0 y = @1907 }
 		}
 
-		categories = { infantry_weapons }
+		categories = { infantry_weapons army_tech }
 	}
 	small_arms_improvement_II = {
 		category_all_infantry = {
@@ -130,7 +130,7 @@ technologies = {
 			position = { x = 0 y = 14 }
 		}
 
-		categories = { infantry_weapons }
+		categories = { infantry_weapons army_tech }
 	}
 	small_arms_improvements_III = {
 		category_all_infantry = {
@@ -150,7 +150,7 @@ technologies = {
 			position = { x = 0 y = 16 }
 		}
 
-		categories = { infantry_weapons }
+		categories = { infantry_weapons army_tech }
 	}
 	improved_infantry_arms_II = {
 		enable_equipments = {
@@ -169,7 +169,7 @@ technologies = {
 			position = { x = 0 y = @1911 }
 		}
 
-		categories = { infantry_weapons }
+		categories = { infantry_weapons army_tech }
 	}
 	improved_infantry_arms_III = {
 		enable_equipments = {
@@ -188,7 +188,7 @@ technologies = {
 			position = { x = 0 y = @1915 }
 		}
 
-		categories = { infantry_weapons }
+		categories = { infantry_weapons army_tech }
 	}
 	modern_infantry_arms = {
 		enable_equipments = {
@@ -202,37 +202,201 @@ technologies = {
 			position = { x = 0 y = @1920 }
 		}
 
-		categories = { infantry_weapons }
+		categories = { infantry_weapons army_tech }
 	}
 	infantry_kit_I = {
+		category_all_infantry = {
+			
+		}
+		
+		research_cost = 1
+		start_year = 1905
 
+		path = {
+			leads_to_tech = infantry_kit_II
+			research_cost_coeff = 1
+		}
+
+		folder = {
+			name = infantry_folder
+			position = { x = 0 y = @1905 }
+		}
+
+		categories = { infantry_kits army_tech }
 	}
 	infantry_kit_II = {
+		category_all_infantry = {
+			
+		}
+		
+		research_cost = 1
+		start_year = 1907
 
+		path = {
+			leads_to_tech = infantry_kit_III
+			research_cost_coeff = 1
+		}
+
+		folder = {
+			name = infantry_folder
+			position = { x = 0 y = @1907 }
+		}
+
+		categories = { infantry_kits army_tech }
 	}
 	infantry_kit_III = {
+		category_all_infantry = {
+			
+		}
+		
+		research_cost = 1
+		start_year = 1911
 
+		path = {
+			leads_to_tech = infantry_kit_IV
+			research_cost_coeff = 1
+		}
+
+		folder = {
+			name = infantry_folder
+			position = { x = 0 y = @1911 }
+		}
+
+		categories = { infantry_kits army_tech }
 	}
 	infantry_kit_IV = {
+		category_all_infantry = {
+			
+		}
+		
+		research_cost = 1
+		start_year = 1915
+		
+		folder = {
+			name = infantry_folder
+			position = { x = 0 y = @1915 }
+		}
 
+		categories = { infantry_kits army_tech }
 	}
 	support_I = {
+		category_all_infantry = {
+			
+		}
+		
+		research_cost = 1
+		start_year = 1905
 
+		path = {
+			leads_to_tech = support_II
+			research_cost_coeff = 1
+		}
+
+		folder = {
+			name = infantry_folder
+			position = { x = 0 y = @1905 }
+		}
+
+		categories = { support_weapons infantry_weapons army_tech }
 	}
 	support_II = {
+		category_all_infantry = {
+			
+		}
+		
+		research_cost = 1
+		start_year = 1906
 
+		path = {
+			leads_to_tech = support_III
+			research_cost_coeff = 1
+		}
+
+		folder = {
+			name = infantry_folder
+			position = { x = 0 y = 10 }
+		}
+
+		categories = { support_weapons infantry_weapons army_tech }
 	}
 	support_III = {
+		category_all_infantry = {
+			
+		}
+		
+		research_cost = 1
+		start_year = 1907
 
+		path = {
+			leads_to_tech = support_IV
+			research_cost_coeff = 1
+		}
+
+		folder = {
+			name = infantry_folder
+			position = { x = 0 y = @1907 }
+		}
+
+		categories = { support_weapons infantry_weapons army_tech }
 	}
 	support_IV = {
+		category_all_infantry = {
+			
+		}
+		
+		research_cost = 1
+		start_year = 1909
 
+		path = {
+			leads_to_tech = support_V
+			research_cost_coeff = 1
+		}
+
+		folder = {
+			name = infantry_folder
+			position = { x = 0 y = 15 }
+		}
+
+		categories = { support_weapons infantry_weapons army_tech }
 	}
 	support_V = {
+		category_all_infantry = {
+			
+		}
+		
+		research_cost = 1
+		start_year = 1911
 
+		path = {
+			leads_to_tech = support_VI
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = mobile_flamethrower
+			research_cost_coeff = 1
+		}
+
+		folder = {
+			name = infantry_folder
+			position = { x = 0 y = @1911 }
+		}
+
+		categories = { support_weapons infantry_weapons army_tech }
 	}
 	support_VI = {
+		category_all_infantry = {
+			
+		}
+		
+		research_cost = 1
+		start_year = 1913
 
+		folder = {
+			name = infantry_folder
+			position = { x = 0 y = @1913 }
+		}
+
+		categories = { support_weapons infantry_weapons army_tech }
 	}
 	mobile_flamethrower = {
 		allow = {
@@ -240,6 +404,24 @@ technologies = {
 				is_special_project_completed = sp:sp_flame_tech
 			}
 		}
+		category_all_infantry = {
+			
+		}
+		
+		research_cost = 1
+		start_year = 1913
+
+		path = {
+			leads_to_tech = improved_flamethrower
+			research_cost_coeff = 1
+		}
+
+		folder = {
+			name = infantry_folder
+			position = { x = -1 y = @1913 }
+		}
+
+		categories = { support_weapons infantry_weapons flame_weapons army_tech }
 	}
 	improved_flamethrower = {
 		allow = {
@@ -247,5 +429,23 @@ technologies = {
 				is_special_project_completed = sp:sp_flame_tech
 			}
 		}
+		category_all_infantry = {
+			
+		}
+		
+		research_cost = 1
+		start_year = 1915
+
+		path = {
+			leads_to_tech = improved_flamethrower
+			research_cost_coeff = 1
+		}
+		
+		folder = {
+			name = infantry_folder
+			position = { x = -1 y = @1915 }
+		}
+
+		categories = { support_weapons infantry_weapons flame_weapons army_tech }
 	}
 }

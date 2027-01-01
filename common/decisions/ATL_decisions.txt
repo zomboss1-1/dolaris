@@ -1,0 +1,79 @@
+ATL_spending_cat = {
+	ATL_fight_debt_small = {
+		allowed = {
+			original_tag = ATL
+		}
+		visible = {
+			always = yes
+		}
+		available = {
+			check_variable = {
+				ATL_military_spending_reserves > 249
+			}
+			check_variable = {
+				ATL_military_spending_debt > 249
+			}
+			NOT = {
+				check_variable = {
+					ATL_military_spending_health > 4
+				}
+			}
+		}
+		custom_cost_trigger = {
+			check_variable = {
+				ATL_military_spending_reserves > 249
+			}
+		}
+		custom_cost_text = fight_debt_small_cost_250
+		complete_effect = {
+			add_to_variable = {
+				ATL_military_spending_reserves = -250
+			}
+			add_to_variable = {
+				ATL_military_spending_debt = -250
+			}
+			hidden_effect = {
+				ATL_check_current_health = yes
+			}
+		}
+	}
+
+	ATL_fight_debt_large = {
+		allowed = {
+			original_tag = ATL
+		}
+		visible = {
+			always = yes
+		}
+		available = {
+			check_variable = {
+				ATL_military_spending_reserves > 499
+			}
+			check_variable = {
+				ATL_military_spending_debt > 499
+			}
+			NOT = {
+				check_variable = {
+					ATL_military_spending_health > 4
+				}
+			}
+		}
+		custom_cost_trigger = {
+			check_variable = {
+				ATL_military_spending_reserves > 499
+			}
+		}
+		custom_cost_text = fight_debt_large_cost_500
+		complete_effect = {
+			add_to_variable = {
+				ATL_military_spending_reserves = -500
+			}
+			add_to_variable = {
+				ATL_military_spending_debt = -500
+			}
+			hidden_effect = {
+				ATL_check_current_health = yes
+			}
+		}
+	}
+}

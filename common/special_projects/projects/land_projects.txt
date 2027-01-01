@@ -5,12 +5,10 @@ sp_land_flamethrower_tank = {
 		base = 1
 	}
 	allowed = {
-		has_dlc = "No Step Back"
+		always = no
 	}
 	available = {
-		FROM = {
-			has_tech = tech_engineers
-		}
+		always = no
 	}
 	breakthrough_cost = {
 		specialization_land = 1
@@ -56,9 +54,7 @@ sp_land_military_engineering_vehicles = {
 	specialization = specialization_land
 	project_tags = sp_tag_tank
 	available = {
-		FROM = {
-			has_tech = tech_engineers
-		}
+		always = no
 	}
 	prototype_time = sp_time.prototype.short
 	complexity = sp_complexity.small
@@ -99,22 +95,10 @@ sp_land_land_cruiser = {
 	specialization = specialization_land
 	project_tags = sp_tag_tank
 	allowed = {
-		has_dlc = "Gotterdammerung"
+		always = no
 	}
 	available = {
-		if = {
-			limit = {
-				has_dlc = "No Step Back"
-			}
-			FROM = {
-				has_tech = super_heavy_tank_chassis
-			}
-		}
-		else = {
-			FROM = {
-				has_tech = super_heavy_tank
-			}
-		}
+		always = no
 	}
 	prototype_time = sp_time.prototype.medium
 	complexity = sp_complexity.insane
@@ -613,12 +597,10 @@ sp_land_super_heavy_howitzer = {
 	specialization = specialization_land
 	project_tags = sp_tag_artillery
 	allowed = {
-		has_dlc = "Gotterdammerung"
+		always = no
 	}
 	available = {
-		FROM = {
-			has_tech = gw_artillery
-		}
+		always = no
 	}
 	prototype_time = sp_time.prototype.short
 	complexity = sp_complexity.medium
@@ -697,7 +679,7 @@ sp_land_self_propelled_super_heavy_howitzer = {
 	specialization = specialization_land
 	project_tags = sp_tag_artillery
 	allowed = {
-		has_dlc = "Gotterdammerung"
+		always = no
 	}
 	special_project_parent = { sp_land_military_engineering_vehicles sp_land_super_heavy_howitzer }
 	prototype_time = sp_time.prototype.medium
@@ -775,12 +757,10 @@ sp_land_super_heavy_railway_gun = {
 	specialization = specialization_land
 	project_tags = sp_tag_artillery
 	allowed = {
-		has_dlc = "No Step Back"
+		always = no
 	}
 	available = {
-		FROM = {
-			has_tech = railway_gun
-		}
+		always = no
 	}
 	prototype_time = sp_time.prototype.long
 	complexity = sp_complexity.medium
@@ -815,7 +795,7 @@ sp_land_multi_charge_large_caliber_gun = {
 	specialization = specialization_land
 	project_tags = sp_tag_artillery
 	allowed = {
-		has_dlc = "Gotterdammerung"
+		always = no
 	}
 	special_project_parent = { sp_land_super_heavy_howitzer }
 	prototype_time = sp_time.prototype.medium
@@ -986,12 +966,10 @@ sp_land_stronghold_network = {
 	specialization = specialization_land
 	project_tags = sp_tag_artillery
 	allowed = {
-		has_dlc = "Gotterdammerung"
+		always = no
 	}
 	available = {
-		FROM = {
-			has_tech = basic_fortification_tech
-		}
+		always = no
 	}
 	prototype_time = sp_time.prototype.medium
 	complexity = sp_complexity.large
@@ -1456,12 +1434,10 @@ sp_land_large_caliber_kinetic_energy_sabot = {
 		}
 	}
 	allowed = {
-		has_dlc = "Peace For Our Time"
+		always = no
 	}
 	available = {
-		FROM = {
-			has_tech = interwar_antitank
-		}
+		always = no
 	}
 	prototype_time = sp_time.prototype.short
 	complexity = sp_complexity.small
